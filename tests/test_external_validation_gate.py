@@ -1,5 +1,13 @@
 import copy
+import io
+import json
+import tempfile
 import unittest
+from contextlib import redirect_stdout
+from pathlib import Path
+from unittest.mock import patch
+
+from factory import external_validation_gate as gate
 
 from factory.external_validation_gate import build_report, validate_entry
 
@@ -80,6 +88,24 @@ class ExternalValidationGateTests(unittest.TestCase):
         self.assertEqual(build_report({"validations": [None, "bad"]})["status"], "UNVERIFIED")
         with self.assertRaises(ValueError):
             build_report({"validations": {}})
+
+    def test_nonempty_registry_never_written_to_public_report(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            default = root / "default.json"
+            other = root / "other.json"
+            report = root / "public"
+            for source in (default, other):
+                source.write_text(json.dumps({"validations": [{"private_note": "fixture"}]}))
+            with patch.object(gate, "DEFAULT_INPUT", default), patch.object(gate, "REPORT_DIR", report):
+                for source in (default, other):
+                    with patch("sys.argv", ["gate", "--input", str(source)]), redirect_stdout(io.StringIO()):
+                        self.assertEqual(gate.main(), 0)
+                    self.assertFalse(report.exists())
+                default.write_text(json.dumps({"validations": []}))
+                with patch("sys.argv", ["gate"]), redirect_stdout(io.StringIO()):
+                    self.assertEqual(gate.main(), 0)
+                self.assertTrue((report / "latest.json").is_file())
 
 
 if __name__ == "__main__":
