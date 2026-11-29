@@ -1,0 +1,119 @@
+{
+  "schema": "ASTRA-070/structured-science-audit/1",
+  "date": "2026-11-29",
+  "origin": "INTERACTIVE",
+  "sourceBlob": "eff2fd64765cedbb301e7bf74d20afd5cdc24457",
+  "auditBlob": "23980e36b4e310861fdd89a448b747a3878ad0b5",
+  "engineBlob": "65d8ea287853520d9981ea857ed5392dc03a902f",
+  "engineRef": "4c8bb180c38b849e95794e6db9a1a26146347cb6",
+  "source": "https://github.com/Dr-starck66/bio-mimic-x-discovery-factory/blob/astra/godmode-scientific-receipt-20261129/validation/data/individual-regeneration-phenotype-2026-10-18.json",
+  "code": "https://github.com/Dr-starck66/bio-mimic-x-discovery-factory/blob/astra/godmode-scientific-receipt-20261129/validation/acomys_claim_audit.mjs",
+  "tests": [
+    {
+      "id": "valid",
+      "findings": []
+    },
+    {
+      "id": "bad-unit",
+      "findings": [
+        "UNIT_MISMATCH",
+        "N_MISMATCH"
+      ]
+    },
+    {
+      "id": "bad-n",
+      "findings": [
+        "N_MISMATCH"
+      ]
+    },
+    {
+      "id": "bad-inference",
+      "findings": [
+        "INSUFFICIENT_GROUP_REPLICATION"
+      ]
+    },
+    {
+      "id": "bad-rna",
+      "findings": [
+        "UNLINKED_COHORTS"
+      ]
+    },
+    {
+      "id": "bad-pooling",
+      "findings": [
+        "MIXED_TIMEPOINTS"
+      ]
+    },
+    {
+      "id": "bad-clinical",
+      "findings": [
+        "CLINICAL_OVERCLAIM"
+      ]
+    },
+    {
+      "id": "bad-analysis",
+      "findings": [
+        "ANALYSIS_UNKNOWN"
+      ]
+    }
+  ],
+  "operatorCalls": [
+    "valid"
+  ],
+  "chain": {
+    "status": "PARTIAL",
+    "reason": null,
+    "invoked": 1,
+    "records": [
+      {
+        "id": "valid",
+        "status": "PASS",
+        "evidence": {
+          "ref": "https://github.com/Dr-starck66/bio-mimic-x-discovery-factory/blob/astra/godmode-scientific-receipt-20261129/validation/data/individual-regeneration-phenotype-2026-10-18.json",
+          "type": "GITHUB_SOURCE_READBACK"
+        },
+        "reason": null
+      }
+    ],
+    "blockers": [
+      {
+        "id": "bad-unit",
+        "reason": "BLOCKING_FINDING"
+      },
+      {
+        "id": "bad-n",
+        "reason": "BLOCKING_FINDING"
+      },
+      {
+        "id": "bad-inference",
+        "reason": "BLOCKING_FINDING"
+      },
+      {
+        "id": "bad-rna",
+        "reason": "BLOCKING_FINDING"
+      },
+      {
+        "id": "bad-pooling",
+        "reason": "BLOCKING_FINDING"
+      },
+      {
+        "id": "bad-clinical",
+        "reason": "BLOCKING_FINDING"
+      },
+      {
+        "id": "bad-analysis",
+        "reason": "BLOCKING_FINDING"
+      }
+    ],
+    "nextActionId": null,
+    "scope": "CURRENT_RUN_ONLY_NO_BACKGROUND_EXECUTION"
+  },
+  "limitations": [
+    "V8 evaluation, no native Node run this turn",
+    "Existing curated animal-level archive, not raw spreadsheet reread",
+    "Structured synthetic claims, no arbitrary natural language discovery",
+    "Verifier checks source blob, not new biological result",
+    "No scheduled execution verified"
+  ],
+  "costEur": 0
+}
