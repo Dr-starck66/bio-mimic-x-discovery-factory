@@ -44,7 +44,7 @@ def validate_entry(entry: Mapping[str, Any]) -> Dict[str, Any]:
     if missing:
         return {"status": "UNVERIFIED", "reason": f"missing fields: {', '.join(missing)}"}
 
-    if entry["verdict"] not in ALLOWED_VERDICTS:
+    if not isinstance(entry["verdict"], str) or entry["verdict"] not in ALLOWED_VERDICTS:
         return {"status": "UNVERIFIED", "reason": "verdict not in allowed set"}
 
     if entry.get("self_reported") is not True:
@@ -121,7 +121,8 @@ def main() -> int:
     registry = json.loads(Path(args.input).read_text(encoding="utf-8"))
     report = build_report(registry)
 
-    if not args.no_write:
+    # Non-default input may contain confidential correspondence; never write it to the public report path.
+    if not args.no_write and Path(args.input).resolve() == DEFAULT_INPUT.resolve():
         REPORT_DIR.mkdir(parents=True, exist_ok=True)
         (REPORT_DIR / "latest.json").write_text(
             json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
