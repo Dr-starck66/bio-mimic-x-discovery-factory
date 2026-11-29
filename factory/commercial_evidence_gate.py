@@ -12,6 +12,7 @@ provider-backed verification adapter is built and audited. No fake PASS.
 """
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import re
@@ -48,7 +49,7 @@ def validate_entry(entry: Mapping[str, Any]) -> Dict[str, Any]:
     if missing:
         return {"status": "UNVERIFIED", "metadata_complete": False,
                 "reason": f"missing fields: {', '.join(missing)}"}
-    if entry["evidence_type"] not in ALLOWED_TYPES:
+    if not isinstance(entry["evidence_type"], str) or entry["evidence_type"] not in ALLOWED_TYPES:
         return {"status": "UNVERIFIED", "metadata_complete": False,
                 "reason": "unsupported evidence type"}
     try:
@@ -106,7 +107,10 @@ def build_report(registry: Mapping[str, Any]) -> Dict[str, Any]:
 
 
 def main() -> int:
-    registry = json.loads(DEFAULT_INPUT.read_text(encoding="utf-8"))
+    parser = argparse.ArgumentParser(description="Local commercial metadata check; private inputs are never published by this CLI.")
+    parser.add_argument("--input", type=Path, default=DEFAULT_INPUT)
+    args = parser.parse_args()
+    registry = json.loads(args.input.read_text(encoding="utf-8"))
     report = build_report(registry)
     print(json.dumps({
         "status": report["status"],
