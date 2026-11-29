@@ -138,6 +138,13 @@ class MillionEuroEvidenceTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "PRIVATE_EVIDENCE_EXPORT_BLOCKED"):
                 write_outputs(pkg)
 
+    def test_curated_dossier_does_not_prove_product_or_replication(self):
+        gates = {g["gate"]: g["status"] for g in self.package["valuation_readiness"]["gates"]}
+        self.assertEqual(gates["working_product"], "UNVERIFIED")
+        self.assertEqual(gates["reproducible_provenance"], "PARTIAL")
+        self.assertEqual(gates["replicated_flagship_literature"], "PARTIAL")
+        self.assertEqual(gates["recent_independent_support"], "PARTIAL")
+
     def test_report_fingerprint_reproducible(self):
         self.assertEqual(self.package["sha256"], build_package(self.programs, self.memory, self.registry)["sha256"])
 
