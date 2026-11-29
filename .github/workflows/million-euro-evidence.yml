@@ -19,7 +19,7 @@ on:
       - 'state/factory/long_term_memory.json'
       - '.github/workflows/million-euro-evidence.yml'
   push:
-    branches: [main]
+    branches: [main, 'astra/evidence-integrity-20261129']
     paths:
       - 'factory/million_euro_evidence.py'
       - 'factory/million_euro_validation_registry.json'
@@ -91,7 +91,7 @@ jobs:
           print("PASS: diligence artifact is evidence-first and does not fabricate a 1M cash-exit proof")
           PY
       - name: Persist diligence artifacts
-        if: github.event_name != 'pull_request'
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         run: |
           git config user.name "BIO-MIMIC-X-DILIGENCE"
           git config user.email "biomimic-x-diligence@users.noreply.github.com"
