@@ -395,7 +395,7 @@ def markdown_ip_register(pkg: Mapping[str, Any]) -> str:
         "- Patentability: **UNVERIFIED**",
         "- Freedom to operate: **UNVERIFIED**",
         "- External inventor/lab contribution: **NONE RECORDED IN THIS PACKAGE**",
-        "- Repository is private; no public-source-code license was found during the diligence build.",
+        "- Repository visibility and licensing must be checked independently; do not infer confidentiality from this report.",
         "",
         "This register preserves provenance and questions for counsel. It is not legal advice and must not be represented as a patentability opinion.",
         "",
@@ -403,6 +403,9 @@ def markdown_ip_register(pkg: Mapping[str, Any]) -> str:
 
 
 def write_outputs(pkg: Mapping[str, Any]) -> None:
+    # This function also writes public/data. Never export private evidence rows.
+    if pkg.get("commercial_evidence", {}).get("evidence") or pkg.get("external_validation", {}).get("validations"):
+        raise ValueError("PRIVATE_EVIDENCE_EXPORT_BLOCKED: use --no-write for nonempty evidence registries")
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     PUBLIC_DIR.mkdir(parents=True, exist_ok=True)
 
