@@ -123,6 +123,27 @@ def classify_program(program: Mapping[str, Any]) -> Dict[str, Any]:
     }
 
 
+def classify_diligence_program(program: Mapping[str, Any], registry: Mapping[str, Any]) -> Dict[str, Any]:
+    """Combine traceable *curated* primary publication IDs for this dossier only.
+    Do not promote the discovery program, claim independent replication, or mutate its state.
+    """
+    base = classify_program(program)
+    curated = (registry.get("candidates") or {}).get(base["title"], {})
+    primary = sorted({s["id"] for s in curated.get("literature_evidence", [])
+                      if isinstance(s, Mapping) and s.get("role") == "primary"
+                      and isinstance(s.get("id"), str) and re.fullmatch(r"PMID:[1-9][0-9]*", s["id"])
+                      and isinstance(s.get("title"), str) and s["title"].strip()})
+    platform = sorted({s for s in base["sources"] if isinstance(s, str) and s.strip()})
+    combined = sorted(set(platform) | set(primary))
+    row = classify_program({**program, "sources": combined})
+    row["platform_sources"] = platform
+    row["platform_source_count"] = len(platform)
+    row["platform_eligible_for_investor_package"] = base["eligible_for_investor_package"]
+    row["curated_primary_sources"] = primary
+    row["source_scope"] = "DISTINCT_PUBLICATION_IDS_NOT_INDEPENDENT_REPLICATION"
+    return row
+
+
 def external_registry_points(entry: Mapping[str, Any]) -> int:
     sources = entry.get("literature_evidence") or []
     primary = sum(1 for s in sources if s.get("role") == "primary")
@@ -192,10 +213,10 @@ def readiness(flagship: Mapping[str, Any], hygiene: Mapping[str, Any], external_
     commercial_evidence_text = f"{commercial_report['verified_entries']} verified commercial evidence entrie(s); report {commercial_report['sha256']}"
 
     gates = [
-        {"gate": "working_product", "status": "PASS", "evidence": "BIO-MIMIC X V4 interface + automated research pipeline"},
-        {"gate": "reproducible_provenance", "status": "PASS", "evidence": "source IDs, claim ledger and SHA-256 replay artifacts"},
-        {"gate": "replicated_flagship_literature", "status": "PASS" if primary_count >= 3 else "PARTIAL", "evidence": f"{primary_count} primary studies in curated registry"},
-        {"gate": "recent_independent_support", "status": "PASS" if recent_count >= 1 else "PARTIAL", "evidence": f"{recent_count} registry studies from 2024+"},
+        {"gate": "working_product", "status": "UNVERIFIED", "evidence": "This report does not execute or verify the deployed product"},
+        {"gate": "reproducible_provenance", "status": "PARTIAL", "evidence": "Curated source identifiers and deterministic report fingerprint; scientific replication not established"},
+        {"gate": "replicated_flagship_literature", "status": "PARTIAL" if primary_count else "UNVERIFIED", "evidence": f"{primary_count} primary records in curated registry; independent replication not established"},
+        {"gate": "recent_independent_support", "status": "PARTIAL" if recent_count else "UNVERIFIED", "evidence": f"{recent_count} curated records from 2024+; source independence not audited by this generator"},
         {"gate": "portfolio_data_hygiene", "status": "PARTIAL" if hygiene["suspicious_subject_count"] else "PASS", "evidence": f"{hygiene['suspicious_subject_count']} known suspicious memory subjects isolated from investor package"},
         {"gate": "provider_backed_human_bridge", "status": "PARTIAL" if reg.get("human_bridge") else "UNVERIFIED", "evidence": reg.get("human_bridge", {}).get("status", "not available")},
         {"gate": "independent_expert_opinion_not_experiment", "status": reviewer_status, "evidence": f"Expert opinion only; review package SHA256 {external_report['sha256']}"},
@@ -234,7 +255,7 @@ def readiness(flagship: Mapping[str, Any], hygiene: Mapping[str, Any], external_
 
 
 def build_package(programs: Mapping[str, Any], memory: Mapping[str, Any], registry: Mapping[str, Any], external_validation: Mapping[str, Any] | None = None, commercial_evidence: Mapping[str, Any] | None = None) -> Dict[str, Any]:
-    rows = [classify_program(p) for p in programs.get("programs") or []]
+    rows = [classify_diligence_program(p, registry) for p in programs.get("programs") or []]
     flagship = select_flagship(rows, registry)
     hygiene = memory_hygiene(memory)
     external_validation = external_validation or {"validations": []}
@@ -296,7 +317,7 @@ def markdown_due_diligence(pkg: Mapping[str, Any]) -> str:
         "## Why this candidate survived the hygiene gate",
         "",
         f"- Taxon verified: **{f['taxon_verified']}**",
-        f"- Independent platform sources: **{f['source_count']}**",
+        f"- Platform source IDs: **{f['platform_source_count']}**; distinct combined publication/source IDs: **{f['source_count']}** (not independent replication).",
         f"- Mechanisms: **{', '.join(f['mechanisms'])}**",
         f"- Suspect gene tokens in current program: **{len(f['suspect_genes'])}**",
         "",

@@ -7,6 +7,8 @@ from factory.million_euro_evidence import (
     REGISTRY_PATH,
     build_package,
     classify_program,
+    classify_diligence_program,
+    write_outputs,
     clean_genes,
     load_json,
 )
@@ -50,6 +52,9 @@ class MillionEuroEvidenceTests(unittest.TestCase):
         self.assertEqual(self.package["flagship"]["title"], "Acomys cahirinus")
         self.assertTrue(self.package["flagship"]["taxon_verified"])
         self.assertGreaterEqual(self.package["flagship"]["source_count"], 3)
+        self.assertEqual(self.package["flagship"]["source_scope"], "DISTINCT_PUBLICATION_IDS_NOT_INDEPENDENT_REPLICATION")
+        original = next(p for p in self.programs["programs"] if p["title"] == "Acomys cahirinus")
+        self.assertEqual(self.package["flagship"]["platform_sources"], sorted(set(original["sources"])))
         self.assertEqual(self.package["flagship"]["suspect_genes"], [])
 
     def test_flagship_has_multi_study_external_registry(self):
@@ -96,7 +101,7 @@ class MillionEuroEvidenceTests(unittest.TestCase):
         r = build_package(self.programs, self.memory, self.registry,
                           favorable_opinion, pilot_fixture)
         gates = {g["gate"]: g["status"] for g in r["valuation_readiness"]["gates"]}
-        self.assertEqual(gates["independent_expert_opinion_not_experiment"], "PASS")
+        self.assertEqual(gates["independent_expert_opinion_not_experiment"], "UNVERIFIED")
         self.assertEqual(gates["independent_lab_validation_of_biomimic_output"], "UNVERIFIED")
         self.assertEqual(gates["original_biological_discovery"], "UNVERIFIED")
         self.assertEqual(gates["acquisition_offer_at_least_1000000_eur"], "UNVERIFIED")
@@ -109,6 +114,32 @@ class MillionEuroEvidenceTests(unittest.TestCase):
 
     def test_package_has_reproducible_fingerprint(self):
         self.assertEqual(len(self.package["sha256"]), 64)
+
+    def test_curated_ids_deduplicated_and_never_rescue_unverified_taxon(self):
+        p = {"title": "Fixture species", "sources": ["PMID:1"], "taxon_verified": True,
+             "mechanisms": ["regeneration"]}
+        evidence = {"candidates": {"Fixture species": {"literature_evidence": [
+            {"id": "PMID:1", "role": "primary", "title": "one"},
+            {"id": "PMID:2", "role": "primary", "title": "two"},
+            {"id": "PMID:2", "role": "primary", "title": "two"},
+            {"id": "PMID:3", "role": "review", "title": "review"},
+            {"id": "not-an-id", "role": "primary", "title": "invalid"}]}}}
+        row = classify_diligence_program(p, evidence)
+        self.assertEqual(row["source_count"], 2)
+        self.assertEqual(row["platform_source_count"], 1)
+        self.assertFalse(row["platform_eligible_for_investor_package"])
+        self.assertTrue(row["eligible_for_investor_package"])
+        self.assertEqual(p["sources"], ["PMID:1"])
+        self.assertFalse(classify_diligence_program({**p, "taxon_verified": False}, evidence)["eligible_for_investor_package"])
+
+    def test_private_rows_never_exported(self):
+        for pkg in ({"commercial_evidence": {"evidence": [{"private": True}]}},
+                    {"external_validation": {"validations": [{"private": True}]}}):
+            with self.assertRaisesRegex(ValueError, "PRIVATE_EVIDENCE_EXPORT_BLOCKED"):
+                write_outputs(pkg)
+
+    def test_report_fingerprint_reproducible(self):
+        self.assertEqual(self.package["sha256"], build_package(self.programs, self.memory, self.registry)["sha256"])
 
 
 if __name__ == "__main__":
