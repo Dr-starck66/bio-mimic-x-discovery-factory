@@ -122,7 +122,7 @@ def main() -> int:
     report = build_report(registry)
 
     # Non-default input may contain confidential correspondence; never write it to the public report path.
-    if not args.no_write and Path(args.input).resolve() == DEFAULT_INPUT.resolve():
+    if not args.no_write and Path(args.input).resolve() == DEFAULT_INPUT.resolve() and not report["validations"]:
         REPORT_DIR.mkdir(parents=True, exist_ok=True)
         (REPORT_DIR / "latest.json").write_text(
             json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
