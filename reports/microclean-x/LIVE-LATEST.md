@@ -1,15 +1,15 @@
 # MICROCLEAN-X Live Evidence Radar
 
 - Status: **PASS**
-- Microplastic records: **72**
-- Material signals: **9**
+- Microplastic records: **67**
+- Material signals: **8**
 - Review queue signals: **5**
-- Source errors: **0**
-- Evidence fingerprint: `ae6cbd374e2b519c13ecec534e4daaed5a46497cce8f1cb31540d8d44fff9072`
+- Source errors: **1**
+- Evidence fingerprint: `da99c6dc18b6ba204b5408f5f8cf97aa3e96615667e65665f35473b07005b9a7`
 
 ## Highest-evidence material signals
 
-- **biochar** — REVIEW_QUEUE — 12 independent records, 3 magnetic-context records
+- **biochar** — REVIEW_QUEUE — 9 independent records, 2 magnetic-context records
 - **ferrite** — REVIEW_QUEUE — 5 independent records, 5 magnetic-context records
 - **MOF** — REVIEW_QUEUE — 5 independent records, 4 magnetic-context records
 - **chitosan** — REVIEW_QUEUE — 4 independent records, 1 magnetic-context records
