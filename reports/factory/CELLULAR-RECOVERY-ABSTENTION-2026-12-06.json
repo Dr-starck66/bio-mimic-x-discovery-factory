@@ -1,0 +1,99 @@
+{
+  "seed": 20261207,
+  "execution": "benchmark function executed in JS isolate; saved script not run from checkout",
+  "results": {
+    "homogeneous": {
+      "classic": {
+        "false_reassurance": null,
+        "uncertain_negative": null,
+        "negative_alarm": 0.0805,
+        "abstention": 0,
+        "n": 4000
+      },
+      "adaptive": {
+        "false_reassurance": null,
+        "uncertain_negative": null,
+        "negative_alarm": 0.01375,
+        "abstention": 0,
+        "n": 4000
+      },
+      "guard": {
+        "false_reassurance": null,
+        "uncertain_negative": null,
+        "negative_alarm": 0.0015,
+        "abstention": 0.7755,
+        "n": 4000
+      }
+    },
+    "heterogeneous": {
+      "classic": {
+        "false_reassurance": 0.132,
+        "uncertain_negative": 0,
+        "negative_alarm": 0.011,
+        "abstention": 0,
+        "n": 4000
+      },
+      "adaptive": {
+        "false_reassurance": 0.1695,
+        "uncertain_negative": 0,
+        "negative_alarm": 0.011,
+        "abstention": 0,
+        "n": 4000
+      },
+      "guard": {
+        "false_reassurance": 0.0015,
+        "uncertain_negative": 0.727,
+        "negative_alarm": 0.0005,
+        "abstention": 0.536,
+        "n": 4000
+      }
+    },
+    "one_failure": {
+      "classic": {
+        "false_reassurance": 0.082,
+        "uncertain_negative": 0,
+        "negative_alarm": 0.018666666666666668,
+        "abstention": 0,
+        "n": 4000
+      },
+      "adaptive": {
+        "false_reassurance": 0.295,
+        "uncertain_negative": 0,
+        "negative_alarm": 0.008666666666666666,
+        "abstention": 0,
+        "n": 4000
+      },
+      "guard": {
+        "false_reassurance": 0.001,
+        "uncertain_negative": 0.76,
+        "negative_alarm": 0.0003333333333333333,
+        "abstention": 0.60725,
+        "n": 4000
+      }
+    },
+    "null": {
+      "classic": {
+        "false_reassurance": null,
+        "uncertain_negative": null,
+        "negative_alarm": 0.50725,
+        "abstention": 0,
+        "n": 4000
+      },
+      "adaptive": {
+        "false_reassurance": null,
+        "uncertain_negative": null,
+        "negative_alarm": 0.50075,
+        "abstention": 0,
+        "n": 4000
+      },
+      "guard": {
+        "false_reassurance": null,
+        "uncertain_negative": null,
+        "negative_alarm": 0.02425,
+        "abstention": 0.9495,
+        "n": 4000
+      }
+    }
+  },
+  "limitations": "Guard uses conventional t interval for context mean and adaptive sign check. Post-first-test design; fresh synthetic seed, not independently preregistered or biological holdout. Abstention is not negative detection. Compare a standard interval-only rule in future; no innovation claim."
+}
