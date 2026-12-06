@@ -76,3 +76,7 @@ python -m unittest tests.test_million_euro_evidence -v
 
 
 </details>
+
+---
+
+**ASTRA Ω public research portfolio:** [Explore related public projects and reproducibility resources](https://github.com/Dr-starck66/library/blob/main/ASTRA-PROFILE-README.md).
