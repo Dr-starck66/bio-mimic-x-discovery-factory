@@ -5,11 +5,11 @@
 - Material signals: **9**
 - Review queue signals: **5**
 - Source errors: **0**
-- Evidence fingerprint: `d096ccd105088c638721e9e32fd260215d588c0ba4bdbe075dbae8d024b3bdb3`
+- Evidence fingerprint: `e53d9950cbdcc4d221e6c6eb260c543a31803000eea2c8558b8412b2df3f2340`
 
 ## Highest-evidence material signals
 
-- **biochar** — REVIEW_QUEUE — 14 independent records, 4 magnetic-context records
+- **biochar** — REVIEW_QUEUE — 13 independent records, 4 magnetic-context records
 - **ferrite** — REVIEW_QUEUE — 5 independent records, 5 magnetic-context records
 - **MOF** — REVIEW_QUEUE — 5 independent records, 4 magnetic-context records
 - **chitosan** — REVIEW_QUEUE — 4 independent records, 1 magnetic-context records
