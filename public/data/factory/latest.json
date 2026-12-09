@@ -167,8 +167,8 @@
       "output_ref": "human_translation_result",
       "stage": "TRANSLATE",
       "status": "PARTIAL",
-      "time": "2026-12-08T14:56:04.223402+00:00",
-      "value": 0.0
+      "time": "2026-12-09T17:22:58.248148+00:00",
+      "value": 0.5
     },
     {
       "brick_id": "experiment-forge",
@@ -302,14 +302,14 @@
     }
   ],
   "bridge_refresh": {
-    "previous_cycle_sha256": "70d4dd775c07f9e2ee75125da0fa74433703d34add06f172f6fc44f3f583d47a",
+    "previous_cycle_sha256": "afc751631de616c36497c9d45b2ca10e1fc20b35f730f887eba3297337db4086",
     "status": "PARTIAL",
     "strict_orthology_candidates": 0,
     "strict_orthology_coverage_ratio": 0.0,
     "supported_claims": 2,
-    "time": "2026-12-08T14:56:04.223402+00:00",
-    "translation_coverage_ratio": 0.0,
-    "translation_verified_candidates": 0
+    "time": "2026-12-09T17:22:58.248148+00:00",
+    "translation_coverage_ratio": 0.5,
+    "translation_verified_candidates": 1
   },
   "causal_plans": [
     {
@@ -434861,7 +434861,6 @@
     "bridged_candidates": 0,
     "bridges": [],
     "cached_bridged_candidates": 0,
-    "cached_subjects": [],
     "candidate_status": [
       {
         "bridges": 0,
@@ -434936,7 +434935,6 @@
       "Ensembl homology": "PARTIAL",
       "Ensembl species": "PASS",
       "Europe PMC annotations": "PASS",
-      "Last-known-good cache": "IDLE",
       "NCBI Ortholog": "PARTIAL",
       "OMA orthology": "PARTIAL",
       "Open Targets": "PARTIAL",
@@ -434970,12 +434968,43 @@
         "PMID:42169464",
         "PMID:42208364"
       ],
-      "remaining": [
-        "provider-verified orthology or a separately typed evidence-backed translation path"
-      ],
-      "status": "UNVERIFIED_HUMAN_BRIDGE",
+      "remaining": [],
+      "status": "HUMAN_TRANSLATION_PATH_VERIFIED",
       "subject": "Caenorhabditis elegans",
-      "translation_path": null
+      "translation_path": {
+        "animal_evidence": [
+          {
+            "pmid": "42169464",
+            "title": "Hyperactive ice-binding proteins stabilize cell membranes and improve resistance to dehydration stress in Caenorhabditis elegans."
+          }
+        ],
+        "caveat": "Exogenous intervention translation; an endogenous C. elegans orthologue would be scientifically inappropriate.",
+        "clinical_efficacy_claim": false,
+        "human_ensembl_id": null,
+        "human_evidence": [
+          {
+            "pmid": "31498594",
+            "title": "Extracellular Antifreeze Protein Significantly Enhances the Cryopreservation of Cell Monolayers."
+          },
+          {
+            "pmid": "40258546",
+            "title": "Unveiling the protective role of recombinant snow flea antifreeze protein expressed by Komagataella phaffii in cryopreservation of EA.hy926 cells."
+          }
+        ],
+        "human_symbol": null,
+        "intervention": [
+          "ice-binding protein",
+          "antifreeze protein"
+        ],
+        "path_type": "FUNCTIONAL_ICE_BINDING_PROTEIN_INTERVENTION",
+        "source_chain": [
+          "replicated species claim",
+          "species-specific intervention evidence",
+          "independent human-biomedical cryopreservation evidence"
+        ],
+        "status": "VERIFIED",
+        "subject": "Caenorhabditis elegans"
+      }
     }
   ],
   "human_translation_result": {
@@ -434989,28 +435018,60 @@
       {
         "candidate": "Caenorhabditis elegans",
         "path_type": "FUNCTIONAL_ICE_BINDING_PROTEIN_INTERVENTION",
-        "reason": "PMID 42169464 unavailable",
-        "status": "UNVERIFIED"
+        "status": "VERIFIED"
       }
     ],
     "errors": [
       {
         "candidate": "Ambystoma mexicanum",
         "error": "no typed fallback translation seed"
-      },
-      {
-        "candidate": "Caenorhabditis elegans",
-        "error": "PMID 42169464 unavailable"
       }
     ],
-    "fallback_verified_candidates": 0,
-    "path_type_counts": {},
-    "paths": [],
+    "fallback_verified_candidates": 1,
+    "path_type_counts": {
+      "FUNCTIONAL_ICE_BINDING_PROTEIN_INTERVENTION": 1
+    },
+    "paths": [
+      {
+        "animal_evidence": [
+          {
+            "pmid": "42169464",
+            "title": "Hyperactive ice-binding proteins stabilize cell membranes and improve resistance to dehydration stress in Caenorhabditis elegans."
+          }
+        ],
+        "caveat": "Exogenous intervention translation; an endogenous C. elegans orthologue would be scientifically inappropriate.",
+        "clinical_efficacy_claim": false,
+        "human_ensembl_id": null,
+        "human_evidence": [
+          {
+            "pmid": "31498594",
+            "title": "Extracellular Antifreeze Protein Significantly Enhances the Cryopreservation of Cell Monolayers."
+          },
+          {
+            "pmid": "40258546",
+            "title": "Unveiling the protective role of recombinant snow flea antifreeze protein expressed by Komagataella phaffii in cryopreservation of EA.hy926 cells."
+          }
+        ],
+        "human_symbol": null,
+        "intervention": [
+          "ice-binding protein",
+          "antifreeze protein"
+        ],
+        "path_type": "FUNCTIONAL_ICE_BINDING_PROTEIN_INTERVENTION",
+        "source_chain": [
+          "replicated species claim",
+          "species-specific intervention evidence",
+          "independent human-biomedical cryopreservation evidence"
+        ],
+        "status": "VERIFIED",
+        "subject": "Caenorhabditis elegans"
+      }
+    ],
     "status": "PARTIAL",
     "strict_orthology_candidates": 0,
     "strict_orthology_coverage_ratio": 0.0,
-    "translation_coverage_ratio": 0.0,
-    "translation_verified_candidates": 0
+    "translation_coverage_ratio": 0.5,
+    "translation_verified_candidates": 1
   },
   "mission_graphs": [
     {
@@ -436283,7 +436344,7 @@
       "taxon_verified": true
     }
   ],
-  "sha256": "afc751631de616c36497c9d45b2ca10e1fc20b35f730f887eba3297337db4086",
+  "sha256": "bf3f976c7cf5a9f6a287801f9f12d55ab9258fe01dcc47a6e5472b6d59e26f2f",
   "status": "PASS",
   "telemetry": {
     "brick_observability_ratio": 1.0,
