@@ -15,9 +15,28 @@ from factory.million_euro_evidence import (
 class MillionEuroEvidenceTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.programs = load_json(PROGRAMS_PATH)
-        cls.memory = load_json(MEMORY_PATH)
+        # Unit tests must not depend on the mutable output of scheduled labs.
+        # This is explicitly a synthetic program fixture, not scientific evidence.
         cls.registry = load_json(REGISTRY_PATH)
+        cls.programs = {"programs": [{
+            "id": "TEST-FIXTURE-ACOMYS",
+            "title": "Acomys cahirinus",
+            "status": "ACTIVE",
+            "taxon_verified": True,
+            "sources": ["FIXTURE:A", "FIXTURE:B", "FIXTURE:C"],
+            "mechanisms": ["fixture mechanism"],
+            "genes": ["VEGF"],
+            "committee_score": 50,
+        }] + [{
+            "id": "TEST-FIXTURE-NOISE-" + str(i),
+            "title": title,
+            "taxon_verified": True,
+            "sources": ["FIXTURE:A", "FIXTURE:B"],
+            "mechanisms": ["fixture mechanism"],
+        } for i, title in enumerate(
+            ("This review", "These findings", "This study", "This narrative")
+        )]}
+        cls.memory = {"claims": {"Mechanisms and": {}}}
         cls.package = build_package(cls.programs, cls.memory, cls.registry)
 
     def test_text_fragments_are_excluded(self):
@@ -106,6 +125,30 @@ class MillionEuroEvidenceTests(unittest.TestCase):
         h = self.package["memory_hygiene"]
         self.assertGreaterEqual(h["suspicious_subject_count"], 1)
         self.assertIn("Mechanisms and", h["suspicious_subjects"])
+
+    def test_no_curated_eligible_candidate_fails_closed(self):
+        programs = {"programs": [{
+            **self.programs["programs"][0],
+            "sources": ["FIXTURE:A"],
+        }]}
+        with self.assertRaisesRegex(RuntimeError, "No investor-eligible candidate"):
+            build_package(programs, self.memory, self.registry)
+        with self.assertRaisesRegex(RuntimeError, "No investor-eligible candidate"):
+            build_package(self.programs, self.memory, {"candidates": {}})
+
+    def test_live_program_state_obeys_gate_without_pinning_candidate(self):
+        programs = load_json(PROGRAMS_PATH)
+        memory = load_json(MEMORY_PATH)
+        rows = [classify_program(p) for p in programs.get("programs", [])]
+        candidates = self.registry.get("candidates") or {}
+        eligible = [r for r in rows if r["eligible_for_investor_package"]
+                    and candidates.get(r["title"])]
+        if eligible:
+            package = build_package(programs, memory, self.registry)
+            self.assertIn(package["flagship"]["title"], {r["title"] for r in eligible})
+        else:
+            with self.assertRaisesRegex(RuntimeError, "No investor-eligible candidate"):
+                build_package(programs, memory, self.registry)
 
     def test_package_has_reproducible_fingerprint(self):
         self.assertEqual(len(self.package["sha256"]), 64)
