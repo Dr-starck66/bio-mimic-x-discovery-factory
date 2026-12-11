@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-06",
+  "status": "synthetic only",
+  "execution": "equivalent JavaScript loop executed in tool isolate; saved Node script read back, not executed from checkout",
+  "seed": 20261206,
+  "results": {
+    "homogeneous": {
+      "pooled": {
+        "rmse": 8.001,
+        "miss_rate": null,
+        "false_alarm_rate": 0.003,
+        "n": 4000
+      },
+      "interaction": {
+        "rmse": 9.974,
+        "miss_rate": null,
+        "false_alarm_rate": 0.077,
+        "n": 4000
+      },
+      "adaptive": {
+        "rmse": 8.31,
+        "miss_rate": null,
+        "false_alarm_rate": 0.015,
+        "n": 4000
+      }
+    },
+    "heterogeneous": {
+      "pooled": {
+        "rmse": 17.778,
+        "miss_rate": 0.931,
+        "false_alarm_rate": 0.069,
+        "n": 4000
+      },
+      "interaction": {
+        "rmse": 10.062,
+        "miss_rate": 0.138,
+        "false_alarm_rate": 0.009,
+        "n": 4000
+      },
+      "adaptive": {
+        "rmse": 10.12,
+        "miss_rate": 0.18,
+        "false_alarm_rate": 0.009,
+        "n": 4000
+      }
+    },
+    "one_failure": {
+      "pooled": {
+        "rmse": 13.429,
+        "miss_rate": 0.996,
+        "false_alarm_rate": 0.004,
+        "n": 4000
+      },
+      "interaction": {
+        "rmse": 9.877,
+        "miss_rate": 0.076,
+        "false_alarm_rate": 0.015,
+        "n": 4000
+      },
+      "adaptive": {
+        "rmse": 10.045,
+        "miss_rate": 0.276,
+        "false_alarm_rate": 0.006,
+        "n": 4000
+      }
+    },
+    "null": {
+      "pooled": {
+        "rmse": 8.006,
+        "miss_rate": null,
+        "false_alarm_rate": 0.517,
+        "n": 4000
+      },
+      "interaction": {
+        "rmse": 10.16,
+        "miss_rate": null,
+        "false_alarm_rate": 0.497,
+        "n": 4000
+      },
+      "adaptive": {
+        "rmse": 8.463,
+        "miss_rate": null,
+        "false_alarm_rate": 0.51,
+        "n": 4000
+      }
+    }
+  },
+  "limitations": "Gaussian synthetic contrasts; no empirical measurements. Adaptive shrinkage is a conventional empirical-Bayes-like heuristic, not HOPE or novel IP. No uncertainty intervals or formal interaction tests. No biological or industrial superiority."
+}
