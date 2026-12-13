@@ -14,6 +14,22 @@
         "human perturbation does not reproduce direction of effect",
         "unacceptable toxicity or contradictory evidence"
       ],
+      "program_id": "PRG-c73037fcfb"
+    },
+    {
+      "flags": [
+        "single-lab dependence",
+        "phylogeny confound",
+        "publication bias",
+        "correlation not causation",
+        "human functional divergence"
+      ],
+      "kill_criteria": [
+        "no reproducible phenotype",
+        "no conserved mechanism",
+        "human perturbation does not reproduce direction of effect",
+        "unacceptable toxicity or contradictory evidence"
+      ],
       "program_id": "PRG-4514111357"
     },
     {
@@ -31,22 +47,6 @@
         "unacceptable toxicity or contradictory evidence"
       ],
       "program_id": "PRG-5fdcf74e81"
-    },
-    {
-      "flags": [
-        "single-lab dependence",
-        "phylogeny confound",
-        "publication bias",
-        "correlation not causation",
-        "human functional divergence"
-      ],
-      "kill_criteria": [
-        "no reproducible phenotype",
-        "no conserved mechanism",
-        "human perturbation does not reproduce direction of effect",
-        "unacceptable toxicity or contradictory evidence"
-      ],
-      "program_id": "PRG-14c747bea5"
     },
     {
       "flags": [
@@ -80,11 +80,28 @@
         "unacceptable toxicity or contradictory evidence"
       ],
       "program_id": "PRG-70175ca5b4"
+    },
+    {
+      "flags": [
+        "single-lab dependence",
+        "phenotype without mechanism",
+        "phylogeny confound",
+        "publication bias",
+        "correlation not causation",
+        "human functional divergence"
+      ],
+      "kill_criteria": [
+        "no reproducible phenotype",
+        "no conserved mechanism",
+        "human perturbation does not reproduce direction of effect",
+        "unacceptable toxicity or contradictory evidence"
+      ],
+      "program_id": "PRG-28a10135e4"
     }
   ],
   "benchmark": {
     "cross_lab_diversity": 0.3286,
-    "falsification_depth": 0.65,
+    "falsification_depth": 0.6667,
     "provenance_ratio": 0.5
   },
   "brick_usage": [
@@ -95,7 +112,7 @@
       "output_ref": "cycle_plan",
       "stage": "CONTROL",
       "status": "PASS",
-      "time": "2026-12-12T18:27:16.027965+00:00",
+      "time": "2026-12-13T17:56:51.205090+00:00",
       "value": 15
     },
     {
@@ -105,8 +122,8 @@
       "output_ref": "state/factory/programs.json",
       "stage": "PLAN",
       "status": "PASS",
-      "time": "2026-12-12T18:27:16.030220+00:00",
-      "value": 5
+      "time": "2026-12-13T17:56:51.206494+00:00",
+      "value": 6
     },
     {
       "brick_id": "aion-nexus",
@@ -115,8 +132,8 @@
       "output_ref": "mission_graphs",
       "stage": "PLAN",
       "status": "PASS",
-      "time": "2026-12-12T18:27:16.030268+00:00",
-      "value": 5
+      "time": "2026-12-13T17:56:51.206552+00:00",
+      "value": 6
     },
     {
       "brick_id": "data-fusion",
@@ -125,7 +142,7 @@
       "output_ref": "normalized_bundle",
       "stage": "OBSERVE",
       "status": "PASS",
-      "time": "2026-12-12T18:27:16.030279+00:00",
+      "time": "2026-12-13T17:56:51.206563+00:00",
       "value": 1.0
     },
     {
@@ -135,7 +152,7 @@
       "output_ref": "trusted_bundle",
       "stage": "OBSERVE",
       "status": "PASS",
-      "time": "2026-12-12T18:27:16.030286+00:00",
+      "time": "2026-12-13T17:56:51.206568+00:00",
       "value": 0
     },
     {
@@ -145,8 +162,8 @@
       "output_ref": "committee.portfolio",
       "stage": "DISCOVER",
       "status": "PASS",
-      "time": "2026-12-12T18:27:16.030289+00:00",
-      "value": 8
+      "time": "2026-12-13T17:56:51.206570+00:00",
+      "value": 7
     },
     {
       "brick_id": "decision-engine",
@@ -155,7 +172,7 @@
       "output_ref": "committee.allocations",
       "stage": "DECIDE",
       "status": "PASS",
-      "time": "2026-12-12T18:27:16.030294+00:00",
+      "time": "2026-12-13T17:56:51.206574+00:00",
       "value": 100
     },
     {
@@ -165,7 +182,7 @@
       "output_ref": "claim_ledger",
       "stage": "VERIFY",
       "status": "PASS",
-      "time": "2026-12-12T18:29:39.022623+00:00",
+      "time": "2026-12-13T18:02:36.301870+00:00",
       "value": 1.0
     },
     {
@@ -175,8 +192,8 @@
       "output_ref": "committee.portfolio",
       "stage": "EVALUATE",
       "status": "PASS",
-      "time": "2026-12-12T18:29:39.022654+00:00",
-      "value": 5.625
+      "time": "2026-12-13T18:02:36.301899+00:00",
+      "value": 7.571
     },
     {
       "brick_id": "morpheus",
@@ -185,8 +202,8 @@
       "output_ref": "morpheus_audits",
       "stage": "FALSIFY",
       "status": "PASS",
-      "time": "2026-12-12T18:29:39.024075+00:00",
-      "value": 5.2
+      "time": "2026-12-13T18:02:36.303141+00:00",
+      "value": 5.333
     },
     {
       "brick_id": "omega-causal",
@@ -195,8 +212,8 @@
       "output_ref": "causal_plans",
       "stage": "FALSIFY",
       "status": "PASS",
-      "time": "2026-12-12T18:29:39.024082+00:00",
-      "value": 5
+      "time": "2026-12-13T18:02:36.303146+00:00",
+      "value": 6
     },
     {
       "brick_id": "negative-kg",
@@ -205,7 +222,7 @@
       "output_ref": "negative_filter",
       "stage": "MEMORY",
       "status": "PASS",
-      "time": "2026-12-12T18:29:39.024087+00:00",
+      "time": "2026-12-13T18:02:36.303149+00:00",
       "value": 0
     },
     {
@@ -215,7 +232,7 @@
       "output_ref": "human_bridge_result",
       "stage": "TRANSLATE",
       "status": "PARTIAL",
-      "time": "2026-12-12T18:29:39.024093+00:00",
+      "time": "2026-12-13T18:02:36.303153+00:00",
       "value": 0.7143
     },
     {
@@ -225,8 +242,8 @@
       "output_ref": "experiments",
       "stage": "EXPERIMENT",
       "status": "PASS",
-      "time": "2026-12-12T18:29:39.024097+00:00",
-      "value": 5
+      "time": "2026-12-13T18:02:36.303157+00:00",
+      "value": 6
     },
     {
       "brick_id": "scientific-reasoning",
@@ -235,8 +252,8 @@
       "output_ref": "scientific_reasoning",
       "stage": "REASON",
       "status": "PASS",
-      "time": "2026-12-12T18:29:39.024106+00:00",
-      "value": 5
+      "time": "2026-12-13T18:02:36.303163+00:00",
+      "value": 6
     },
     {
       "brick_id": "hypothesis-engine",
@@ -245,8 +262,8 @@
       "output_ref": "scientific_reasoning",
       "stage": "REASON",
       "status": "PASS",
-      "time": "2026-12-12T18:29:39.024109+00:00",
-      "value": 15
+      "time": "2026-12-13T18:02:36.303165+00:00",
+      "value": 18
     },
     {
       "brick_id": "debate-engine",
@@ -255,8 +272,8 @@
       "output_ref": "scientific_reasoning",
       "stage": "FALSIFY",
       "status": "PASS",
-      "time": "2026-12-12T18:29:39.024112+00:00",
-      "value": 10
+      "time": "2026-12-13T18:02:36.303168+00:00",
+      "value": 12
     },
     {
       "brick_id": "experiment-planner",
@@ -265,8 +282,8 @@
       "output_ref": "scientific_reasoning",
       "stage": "EXPERIMENT",
       "status": "PASS",
-      "time": "2026-12-12T18:29:39.024115+00:00",
-      "value": 10
+      "time": "2026-12-13T18:02:36.303170+00:00",
+      "value": 12
     },
     {
       "brick_id": "ecosystem-mimic",
@@ -275,7 +292,7 @@
       "output_ref": "ecosystem_mimic",
       "stage": "REASON",
       "status": "PASS",
-      "time": "2026-12-12T18:29:52.529916+00:00",
+      "time": "2026-12-13T18:02:44.632499+00:00",
       "value": 18
     },
     {
@@ -285,8 +302,8 @@
       "output_ref": "benchmark",
       "stage": "BENCHMARK",
       "status": "PASS",
-      "time": "2026-12-12T18:29:52.529971+00:00",
-      "value": 1.4786
+      "time": "2026-12-13T18:02:44.632551+00:00",
+      "value": 1.4953
     },
     {
       "brick_id": "omega-foundry",
@@ -295,7 +312,7 @@
       "output_ref": "policy_variants",
       "stage": "IMPROVE",
       "status": "PASS",
-      "time": "2026-12-12T18:29:52.530245+00:00",
+      "time": "2026-12-13T18:02:44.632803+00:00",
       "value": 8
     },
     {
@@ -305,7 +322,7 @@
       "output_ref": "policy_gate",
       "stage": "IMPROVE",
       "status": "PASS",
-      "time": "2026-12-12T18:29:52.530275+00:00",
+      "time": "2026-12-13T18:02:44.632827+00:00",
       "value": 1
     },
     {
@@ -315,7 +332,7 @@
       "output_ref": "state/factory/long_term_memory.json",
       "stage": "MEMORY",
       "status": "PASS",
-      "time": "2026-12-12T18:29:52.623685+00:00",
+      "time": "2026-12-13T18:02:44.699337+00:00",
       "value": 13
     },
     {
@@ -325,8 +342,8 @@
       "output_ref": "state/factory/scientific_reasoning_memory.json",
       "stage": "MEMORY",
       "status": "PASS",
-      "time": "2026-12-12T18:29:52.625518+00:00",
-      "value": 72
+      "time": "2026-12-13T18:02:44.700627+00:00",
+      "value": 78
     },
     {
       "brick_id": "omega-telemetry",
@@ -335,7 +352,7 @@
       "output_ref": "telemetry",
       "stage": "OBSERVE",
       "status": "PASS",
-      "time": "2026-12-12T18:29:52.625562+00:00",
+      "time": "2026-12-13T18:02:44.700665+00:00",
       "value": 1.0
     },
     {
@@ -345,7 +362,7 @@
       "output_ref": "validated_state",
       "stage": "OPERATE",
       "status": "PASS",
-      "time": "2026-12-12T18:29:52.625568+00:00",
+      "time": "2026-12-13T18:02:44.700669+00:00",
       "value": 1.0
     }
   ],
@@ -424,9 +441,64 @@
         "publication_bias": 0.35,
         "taxonomic": 0.55
       }
+    },
+    {
+      "association_only": true,
+      "counterfactual_tests": [
+        "compare a close species lacking the phenotype",
+        "perturb candidate mechanism and perform rescue",
+        "test same mechanism in an evolutionarily distant species with similar phenotype",
+        "test human orthologue/pathway in disease-relevant human cells"
+      ],
+      "uncertainty": {
+        "human_translation": 0.7,
+        "mechanistic": 0.75,
+        "publication_bias": 0.35,
+        "taxonomic": 0.55
+      }
     }
   ],
   "claims": [
+    {
+      "claim": "Acomys cahirinus is a replicated cross-species research candidate; this is not a human efficacy claim.",
+      "genes": [
+        "GO",
+        "KEGG",
+        "SIFT4G"
+      ],
+      "independent_source_count": 2,
+      "labs": [
+        "regeneration"
+      ],
+      "mechanisms": [
+        "extracellular matrix",
+        "fibrosis",
+        "regeneration"
+      ],
+      "pmid_sources": [
+        "PMID:41732917",
+        "PMID:43176526"
+      ],
+      "source_count": 2,
+      "sources": [
+        "PMID:41732917",
+        "PMID:43176526"
+      ],
+      "status": "SUPPORTED",
+      "subject": "Acomys cahirinus",
+      "taxon_proofs": [
+        {
+          "canonical_name": "Acomys cahirinus",
+          "kingdom": "Animalia",
+          "match_type": "EXACT",
+          "provider": "GBIF",
+          "rank": "SPECIES",
+          "status": "ACCEPTED",
+          "taxon_key": 9800308
+        }
+      ],
+      "taxon_verified": true
+    },
     {
       "claim": "Somniosus microcephalus is a replicated cross-species research candidate; this is not a human efficacy claim.",
       "genes": [],
@@ -442,14 +514,14 @@
       ],
       "pmid_sources": [
         "PMID:41491153",
-        "PMID:42154556",
-        "PMID:42402335"
+        "PMID:42402335",
+        "PMID:42939468"
       ],
       "source_count": 3,
       "sources": [
         "PMID:41491153",
-        "PMID:42154556",
-        "PMID:42402335"
+        "PMID:42402335",
+        "PMID:42939468"
       ],
       "status": "SUPPORTED",
       "subject": "Somniosus microcephalus",
@@ -484,13 +556,13 @@
         "regeneration"
       ],
       "pmid_sources": [
-        "PMID:42503323",
+        "PMID:42690612",
         "PMID:42755729",
         "PMID:42859172"
       ],
       "source_count": 3,
       "sources": [
-        "PMID:42503323",
+        "PMID:42690612",
         "PMID:42755729",
         "PMID:42859172"
       ],
@@ -505,48 +577,6 @@
           "rank": "SPECIES",
           "status": "ACCEPTED",
           "taxon_key": 9797255
-        }
-      ],
-      "taxon_verified": true
-    },
-    {
-      "claim": "Cynops pyrrhogaster is a replicated cross-species research candidate; this is not a human efficacy claim.",
-      "genes": [
-        "PBD",
-        "PCNA",
-        "PCNA-",
-        "RT-PCR"
-      ],
-      "independent_source_count": 3,
-      "labs": [
-        "regeneration"
-      ],
-      "mechanisms": [
-        "fibrosis",
-        "regeneration"
-      ],
-      "pmid_sources": [
-        "PMID:40230354",
-        "PMID:41751333",
-        "PMID:42702818"
-      ],
-      "source_count": 3,
-      "sources": [
-        "PMID:40230354",
-        "PMID:41751333",
-        "PMID:42702818"
-      ],
-      "status": "SUPPORTED",
-      "subject": "Cynops pyrrhogaster",
-      "taxon_proofs": [
-        {
-          "canonical_name": "Cynops pyrrhogaster",
-          "kingdom": "Animalia",
-          "match_type": "EXACT",
-          "provider": "GBIF",
-          "rank": "SPECIES",
-          "status": "ACCEPTED",
-          "taxon_key": 2431862
         }
       ],
       "taxon_verified": true
@@ -310552,6 +310582,35 @@
         "test same mechanism in an evolutionarily distant species with similar phenotype",
         "test human orthologue/pathway in disease-relevant human cells"
       ],
+      "hypothesis": "A mechanism associated with Acomys cahirinus may causally contribute to the target phenotype.",
+      "kill_criteria": [
+        "no reproducible phenotype",
+        "no conserved mechanism",
+        "human perturbation does not reproduce direction of effect",
+        "unacceptable toxicity or contradictory evidence"
+      ],
+      "program_id": "PRG-c73037fcfb",
+      "sha256": "7ad034c4708db64aa729ad3d8b957a3613706baa2f409c2ecc8c4de52afd8b83",
+      "sources": [
+        "PMID:41732917",
+        "PMID:43176526"
+      ],
+      "steps": [
+        "replicate phenotype under controlled conditions",
+        "perturb candidate mechanism",
+        "perform rescue experiment",
+        "test evolutionarily close negative control",
+        "test human-relevant model only after conservation check"
+      ],
+      "subject": "Acomys cahirinus"
+    },
+    {
+      "counterfactual_tests": [
+        "compare a close species lacking the phenotype",
+        "perturb candidate mechanism and perform rescue",
+        "test same mechanism in an evolutionarily distant species with similar phenotype",
+        "test human orthologue/pathway in disease-relevant human cells"
+      ],
       "hypothesis": "A mechanism associated with Somniosus microcephalus may causally contribute to the target phenotype.",
       "kill_criteria": [
         "no reproducible phenotype",
@@ -310560,11 +310619,11 @@
         "unacceptable toxicity or contradictory evidence"
       ],
       "program_id": "PRG-4514111357",
-      "sha256": "b2adaa65f8d6fa9db20f5601efb77e844459d7eb62a0c068366296b71a123acc",
+      "sha256": "44aad823187c1caa91c682c7cb3d455d11a4e3276380d90fff961401117be38c",
       "sources": [
         "PMID:41491153",
-        "PMID:42154556",
-        "PMID:42402335"
+        "PMID:42402335",
+        "PMID:42939468"
       ],
       "steps": [
         "replicate phenotype under controlled conditions",
@@ -310590,9 +310649,9 @@
         "unacceptable toxicity or contradictory evidence"
       ],
       "program_id": "PRG-5fdcf74e81",
-      "sha256": "d9c149fbed109af68ed3b2d314a6b704249e2debd5849c4e997a1dce2da624ca",
+      "sha256": "de110a252f78d418be5debd8d101120983840fcde210bbf54f019f0f37f23254",
       "sources": [
-        "PMID:42503323",
+        "PMID:42690612",
         "PMID:42755729",
         "PMID:42859172"
       ],
@@ -310604,36 +310663,6 @@
         "test human-relevant model only after conservation check"
       ],
       "subject": "Danio rerio"
-    },
-    {
-      "counterfactual_tests": [
-        "compare a close species lacking the phenotype",
-        "perturb candidate mechanism and perform rescue",
-        "test same mechanism in an evolutionarily distant species with similar phenotype",
-        "test human orthologue/pathway in disease-relevant human cells"
-      ],
-      "hypothesis": "A mechanism associated with Cynops pyrrhogaster may causally contribute to the target phenotype.",
-      "kill_criteria": [
-        "no reproducible phenotype",
-        "no conserved mechanism",
-        "human perturbation does not reproduce direction of effect",
-        "unacceptable toxicity or contradictory evidence"
-      ],
-      "program_id": "PRG-14c747bea5",
-      "sha256": "19ea64a90e02568043a96aae6da7334caa9046e861d566540a78544f34b6cbc0",
-      "sources": [
-        "PMID:40230354",
-        "PMID:41751333",
-        "PMID:42702818"
-      ],
-      "steps": [
-        "replicate phenotype under controlled conditions",
-        "perturb candidate mechanism",
-        "perform rescue experiment",
-        "test evolutionarily close negative control",
-        "test human-relevant model only after conservation check"
-      ],
-      "subject": "Cynops pyrrhogaster"
     },
     {
       "counterfactual_tests": [
@@ -310693,12 +310722,99 @@
         "test human-relevant model only after conservation check"
       ],
       "subject": "Drosophila melanogaster"
+    },
+    {
+      "counterfactual_tests": [
+        "compare a close species lacking the phenotype",
+        "perturb candidate mechanism and perform rescue",
+        "test same mechanism in an evolutionarily distant species with similar phenotype",
+        "test human orthologue/pathway in disease-relevant human cells"
+      ],
+      "hypothesis": "A mechanism associated with Paracentrotus lividus may causally contribute to the target phenotype.",
+      "kill_criteria": [
+        "no reproducible phenotype",
+        "no conserved mechanism",
+        "human perturbation does not reproduce direction of effect",
+        "unacceptable toxicity or contradictory evidence"
+      ],
+      "program_id": "PRG-28a10135e4",
+      "sha256": "7062f333dee6004c42a6bb701f8d0ff9356bf25dcd5dc29f711e633fead0750e",
+      "sources": [
+        "PMID:38622199",
+        "PMID:42208364",
+        "PMID:42738576"
+      ],
+      "steps": [
+        "replicate phenotype under controlled conditions",
+        "perturb candidate mechanism",
+        "perform rescue experiment",
+        "test evolutionarily close negative control",
+        "test human-relevant model only after conservation check"
+      ],
+      "subject": "Paracentrotus lividus"
     }
   ],
   "human_bridge_result": {
     "attempted_candidates": 7,
     "bridged_candidates": 5,
     "bridges": [
+      {
+        "animal_ensembl_species": null,
+        "animal_gene": "IL10",
+        "animal_orthodb_gene_id": "10068_0:001eb9",
+        "animal_species": "Acomys cahirinus",
+        "bridge_evidence_pmids": [
+          "31141508",
+          "32849592"
+        ],
+        "bridge_seed_rationale": "Acomys cahirinus regenerative wound healing shows strongly elevated Il10; published cross-species comparison reports substantial peptide similarity to human IL-10.",
+        "clinical_efficacy_claim": false,
+        "human_biotype": "protein_coding",
+        "human_ensembl_id": "ENSG00000136634",
+        "human_name": "interleukin 10",
+        "human_symbol": "IL10",
+        "orthology": {
+          "clade_id": 33208,
+          "human_gene_id": "9606_0:0009a3",
+          "provider": "OrthoDB v12",
+          "source_assembly": "GCA_004027535.1",
+          "source_gene_id": "10068_0:001eb9"
+        },
+        "source_chain": [
+          "replicated PMID species claim",
+          "literature-backed exact-species mechanism seed",
+          "OrthoDB exact species + gene resolution",
+          "OrthoDB ortholog to Homo sapiens",
+          "Open Targets human Ensembl target validation"
+        ],
+        "source_claim_pmids": [
+          "PMID:41732917",
+          "PMID:43176526"
+        ],
+        "tractability": [
+          {
+            "label": "Med-Quality Pocket",
+            "modality": "SM"
+          },
+          {
+            "label": "Advanced Clinical",
+            "modality": "AB"
+          },
+          {
+            "label": "GO CC high conf",
+            "modality": "AB"
+          },
+          {
+            "label": "UniProt loc med conf",
+            "modality": "AB"
+          },
+          {
+            "label": "UniProt SigP or TMHMM",
+            "modality": "AB"
+          }
+        ],
+        "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
+      },
       {
         "animal_ensembl_species": null,
         "animal_gene": "tp53",
@@ -310729,8 +310845,8 @@
         ],
         "source_claim_pmids": [
           "PMID:41491153",
-          "PMID:42154556",
-          "PMID:42402335"
+          "PMID:42402335",
+          "PMID:42939468"
         ],
         "tractability": [
           {
@@ -310795,7 +310911,7 @@
           "Open Targets human target annotation"
         ],
         "source_claim_pmids": [
-          "PMID:42503323",
+          "PMID:42690612",
           "PMID:42755729",
           "PMID:42859172"
         ],
@@ -310862,7 +310978,7 @@
           "Open Targets human target annotation"
         ],
         "source_claim_pmids": [
-          "PMID:42503323",
+          "PMID:42690612",
           "PMID:42755729",
           "PMID:42859172"
         ],
@@ -310926,7 +311042,7 @@
           "Open Targets human target annotation"
         ],
         "source_claim_pmids": [
-          "PMID:42503323",
+          "PMID:42690612",
           "PMID:42755729",
           "PMID:42859172"
         ],
@@ -310966,85 +311082,6 @@
           {
             "label": "Approved Drug",
             "modality": "OC"
-          }
-        ],
-        "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-      },
-      {
-        "animal_ensembl_species": null,
-        "animal_genbank_nucleotide": "D63339",
-        "animal_genbank_protein": "BAA09657.1",
-        "animal_gene": "SHH",
-        "animal_species": "Cynops pyrrhogaster",
-        "animal_taxon_id": 8330,
-        "animal_uniprot": "Q90385",
-        "bridge_evidence_pmids": [
-          "17318658",
-          "39595071"
-        ],
-        "bridge_seed_rationale": "Peer-reviewed Hedgehog-family phylogeny explicitly includes Cynops pyrrhogaster SHH Q90385 alongside human SHH, IHH and DHH, providing paralog discrimination. A 2024 Cynops regeneration study independently cloned the species' Shh transcript (PQ306330) from limb blastema.",
-        "clinical_efficacy_claim": false,
-        "human_biotype": "protein_coding",
-        "human_ensembl_id": "ENSG00000164690",
-        "human_name": "sonic hedgehog signaling molecule",
-        "human_symbol": "SHH",
-        "modern_transcript_genbank": "PQ306330",
-        "orthology": {
-          "exact_species_accession": "Q90385",
-          "human_target_in_phylogeny": "human SHH",
-          "method": "Neighbor-joining phylogeny of 21 Hedgehog-family proteins after Clustal X alignment; 500 bootstrap replicates; Poisson-corrected distances.",
-          "paralog_controls": [
-            "human IHH",
-            "human DHH"
-          ],
-          "phylogeny_doi": "10.1007/s00427-007-0139-2",
-          "phylogeny_pmid": "17318658",
-          "provider": "Peer-reviewed phylogenetic orthology"
-        },
-        "source_chain": [
-          "replicated PMID species claim",
-          "reviewed UniProt exact-species protein",
-          "peer-reviewed Hedgehog-family phylogeny with human SHH/IHH/DHH paralog discrimination",
-          "independent modern exact-species Shh transcript cloning in regenerative tissue",
-          "Open Targets human Ensembl target validation"
-        ],
-        "source_claim_pmids": [
-          "PMID:40230354",
-          "PMID:41751333",
-          "PMID:42702818"
-        ],
-        "tractability": [
-          {
-            "label": "Structure with Ligand",
-            "modality": "SM"
-          },
-          {
-            "label": "High-Quality Ligand",
-            "modality": "SM"
-          },
-          {
-            "label": "Druggable Family",
-            "modality": "SM"
-          },
-          {
-            "label": "UniProt loc high conf",
-            "modality": "AB"
-          },
-          {
-            "label": "GO CC high conf",
-            "modality": "AB"
-          },
-          {
-            "label": "UniProt loc med conf",
-            "modality": "AB"
-          },
-          {
-            "label": "UniProt SigP or TMHMM",
-            "modality": "AB"
-          },
-          {
-            "label": "Small Molecule Binder",
-            "modality": "PR"
           }
         ],
         "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
@@ -311536,6 +311573,34 @@
     "candidate_status": [
       {
         "bridges": 1,
+        "candidate": "Acomys cahirinus",
+        "direct_orthology_seed_records_checked": 0,
+        "direct_orthology_strict_bridges": 0,
+        "ensembl_species": null,
+        "functional_orthology_context_validated": 0,
+        "functional_orthology_evidence_validated": 0,
+        "functional_orthology_exact_genes": 0,
+        "functional_orthology_seed_records_checked": 0,
+        "functional_orthology_strict_bridges": 0,
+        "gene_candidates": 10,
+        "ncbi_exact_genes": 0,
+        "ncbi_human_orthologs": 0,
+        "ncbi_seed_genes_checked": 1,
+        "oma_species_matched": 0,
+        "oma_uniprots_checked": 10,
+        "orthodb_exact_genes": 1,
+        "orthodb_human_orthologs": 1,
+        "orthodb_seed_genes_checked": 1,
+        "phylogenetic_seed_records_checked": 0,
+        "phylogenetic_strict_bridges": 0,
+        "status": "BRIDGED",
+        "uniprot_annotation_candidates": 10,
+        "uniprot_candidates": 10,
+        "uniprot_species_gene_candidates": 0,
+        "validated_gene_candidates": []
+      },
+      {
+        "bridges": 1,
         "candidate": "Somniosus microcephalus",
         "direct_orthology_seed_records_checked": 0,
         "direct_orthology_strict_bridges": 0,
@@ -311592,34 +311657,6 @@
           "VEGF",
           "Bax"
         ]
-      },
-      {
-        "bridges": 1,
-        "candidate": "Cynops pyrrhogaster",
-        "direct_orthology_seed_records_checked": 0,
-        "direct_orthology_strict_bridges": 0,
-        "ensembl_species": null,
-        "functional_orthology_context_validated": 0,
-        "functional_orthology_evidence_validated": 0,
-        "functional_orthology_exact_genes": 0,
-        "functional_orthology_seed_records_checked": 0,
-        "functional_orthology_strict_bridges": 0,
-        "gene_candidates": 10,
-        "ncbi_exact_genes": 0,
-        "ncbi_human_orthologs": 0,
-        "ncbi_seed_genes_checked": 1,
-        "oma_species_matched": 0,
-        "oma_uniprots_checked": 10,
-        "orthodb_exact_genes": 0,
-        "orthodb_human_orthologs": 0,
-        "orthodb_seed_genes_checked": 1,
-        "phylogenetic_seed_records_checked": 1,
-        "phylogenetic_strict_bridges": 1,
-        "status": "BRIDGED",
-        "uniprot_annotation_candidates": 10,
-        "uniprot_candidates": 11,
-        "uniprot_species_gene_candidates": 1,
-        "validated_gene_candidates": []
       },
       {
         "bridges": 0,
@@ -311720,7 +311757,7 @@
         "ncbi_exact_genes": 1,
         "ncbi_human_orthologs": 0,
         "ncbi_seed_genes_checked": 1,
-        "oma_species_matched": 2,
+        "oma_species_matched": 1,
         "oma_uniprots_checked": 10,
         "orthodb_exact_genes": 0,
         "orthodb_human_orthologs": 0,
@@ -311742,9 +311779,9 @@
     "ncbi_orthologue_hits": 1,
     "oma_orthologue_hits": 7,
     "open_targets_hits": 11,
-    "orthodb_orthologue_hits": 0,
+    "orthodb_orthologue_hits": 1,
     "orthologue_hits": 12,
-    "phylogenetic_orthologue_hits": 1,
+    "phylogenetic_orthologue_hits": 0,
     "provider_status": {
       "Ensembl homology": "PASS",
       "Ensembl species": "PASS",
@@ -311752,15 +311789,84 @@
       "NCBI Ortholog": "PASS",
       "OMA orthology": "PASS",
       "Open Targets": "PASS",
-      "OrthoDB v12": "PARTIAL",
+      "OrthoDB v12": "PASS",
       "Peer-reviewed direct orthology": "PASS",
       "Peer-reviewed functional orthology": "PARTIAL",
-      "Peer-reviewed phylogenetic orthology": "PASS"
+      "Peer-reviewed phylogenetic orthology": "PARTIAL"
     },
     "resolved_species": 1,
     "status": "PARTIAL"
   },
   "human_translation": [
+    {
+      "animal_claim_not_promoted_to_human_efficacy": true,
+      "bridges": [
+        {
+          "animal_ensembl_species": null,
+          "animal_gene": "IL10",
+          "animal_orthodb_gene_id": "10068_0:001eb9",
+          "animal_species": "Acomys cahirinus",
+          "bridge_evidence_pmids": [
+            "31141508",
+            "32849592"
+          ],
+          "bridge_seed_rationale": "Acomys cahirinus regenerative wound healing shows strongly elevated Il10; published cross-species comparison reports substantial peptide similarity to human IL-10.",
+          "clinical_efficacy_claim": false,
+          "human_biotype": "protein_coding",
+          "human_ensembl_id": "ENSG00000136634",
+          "human_name": "interleukin 10",
+          "human_symbol": "IL10",
+          "orthology": {
+            "clade_id": 33208,
+            "human_gene_id": "9606_0:0009a3",
+            "provider": "OrthoDB v12",
+            "source_assembly": "GCA_004027535.1",
+            "source_gene_id": "10068_0:001eb9"
+          },
+          "source_chain": [
+            "replicated PMID species claim",
+            "literature-backed exact-species mechanism seed",
+            "OrthoDB exact species + gene resolution",
+            "OrthoDB ortholog to Homo sapiens",
+            "Open Targets human Ensembl target validation"
+          ],
+          "source_claim_pmids": [
+            "PMID:41732917",
+            "PMID:43176526"
+          ],
+          "tractability": [
+            {
+              "label": "Med-Quality Pocket",
+              "modality": "SM"
+            },
+            {
+              "label": "Advanced Clinical",
+              "modality": "AB"
+            },
+            {
+              "label": "GO CC high conf",
+              "modality": "AB"
+            },
+            {
+              "label": "UniProt loc med conf",
+              "modality": "AB"
+            },
+            {
+              "label": "UniProt SigP or TMHMM",
+              "modality": "AB"
+            }
+          ],
+          "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
+        }
+      ],
+      "remaining": [
+        "disease-specific human evidence",
+        "causal perturbation",
+        "toxicity check"
+      ],
+      "status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED",
+      "subject": "Acomys cahirinus"
+    },
     {
       "animal_claim_not_promoted_to_human_efficacy": true,
       "bridges": [
@@ -311794,8 +311900,8 @@
           ],
           "source_claim_pmids": [
             "PMID:41491153",
-            "PMID:42154556",
-            "PMID:42402335"
+            "PMID:42402335",
+            "PMID:42939468"
           ],
           "tractability": [
             {
@@ -311872,7 +311978,7 @@
             "Open Targets human target annotation"
           ],
           "source_claim_pmids": [
-            "PMID:42503323",
+            "PMID:42690612",
             "PMID:42755729",
             "PMID:42859172"
           ],
@@ -311939,7 +312045,7 @@
             "Open Targets human target annotation"
           ],
           "source_claim_pmids": [
-            "PMID:42503323",
+            "PMID:42690612",
             "PMID:42755729",
             "PMID:42859172"
           ],
@@ -312003,7 +312109,7 @@
             "Open Targets human target annotation"
           ],
           "source_claim_pmids": [
-            "PMID:42503323",
+            "PMID:42690612",
             "PMID:42755729",
             "PMID:42859172"
           ],
@@ -312055,97 +312161,6 @@
       ],
       "status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED",
       "subject": "Danio rerio"
-    },
-    {
-      "animal_claim_not_promoted_to_human_efficacy": true,
-      "bridges": [
-        {
-          "animal_ensembl_species": null,
-          "animal_genbank_nucleotide": "D63339",
-          "animal_genbank_protein": "BAA09657.1",
-          "animal_gene": "SHH",
-          "animal_species": "Cynops pyrrhogaster",
-          "animal_taxon_id": 8330,
-          "animal_uniprot": "Q90385",
-          "bridge_evidence_pmids": [
-            "17318658",
-            "39595071"
-          ],
-          "bridge_seed_rationale": "Peer-reviewed Hedgehog-family phylogeny explicitly includes Cynops pyrrhogaster SHH Q90385 alongside human SHH, IHH and DHH, providing paralog discrimination. A 2024 Cynops regeneration study independently cloned the species' Shh transcript (PQ306330) from limb blastema.",
-          "clinical_efficacy_claim": false,
-          "human_biotype": "protein_coding",
-          "human_ensembl_id": "ENSG00000164690",
-          "human_name": "sonic hedgehog signaling molecule",
-          "human_symbol": "SHH",
-          "modern_transcript_genbank": "PQ306330",
-          "orthology": {
-            "exact_species_accession": "Q90385",
-            "human_target_in_phylogeny": "human SHH",
-            "method": "Neighbor-joining phylogeny of 21 Hedgehog-family proteins after Clustal X alignment; 500 bootstrap replicates; Poisson-corrected distances.",
-            "paralog_controls": [
-              "human IHH",
-              "human DHH"
-            ],
-            "phylogeny_doi": "10.1007/s00427-007-0139-2",
-            "phylogeny_pmid": "17318658",
-            "provider": "Peer-reviewed phylogenetic orthology"
-          },
-          "source_chain": [
-            "replicated PMID species claim",
-            "reviewed UniProt exact-species protein",
-            "peer-reviewed Hedgehog-family phylogeny with human SHH/IHH/DHH paralog discrimination",
-            "independent modern exact-species Shh transcript cloning in regenerative tissue",
-            "Open Targets human Ensembl target validation"
-          ],
-          "source_claim_pmids": [
-            "PMID:40230354",
-            "PMID:41751333",
-            "PMID:42702818"
-          ],
-          "tractability": [
-            {
-              "label": "Structure with Ligand",
-              "modality": "SM"
-            },
-            {
-              "label": "High-Quality Ligand",
-              "modality": "SM"
-            },
-            {
-              "label": "Druggable Family",
-              "modality": "SM"
-            },
-            {
-              "label": "UniProt loc high conf",
-              "modality": "AB"
-            },
-            {
-              "label": "GO CC high conf",
-              "modality": "AB"
-            },
-            {
-              "label": "UniProt loc med conf",
-              "modality": "AB"
-            },
-            {
-              "label": "UniProt SigP or TMHMM",
-              "modality": "AB"
-            },
-            {
-              "label": "Small Molecule Binder",
-              "modality": "PR"
-            }
-          ],
-          "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-        }
-      ],
-      "remaining": [
-        "disease-specific human evidence",
-        "causal perturbation",
-        "toxicity check"
-      ],
-      "status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED",
-      "subject": "Cynops pyrrhogaster"
     },
     {
       "animal_claim_not_promoted_to_human_efficacy": true,
@@ -312599,9 +312614,196 @@
       ],
       "status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED",
       "subject": "Drosophila melanogaster"
+    },
+    {
+      "animal_claim_not_promoted_to_human_efficacy": true,
+      "bridges": [
+        {
+          "animal_ensembl_species": null,
+          "animal_gene": "WNT2",
+          "animal_species": "Paracentrotus lividus",
+          "animal_taxon_id": 7656,
+          "bridge_evidence_pmids": [
+            "31479176"
+          ],
+          "bridge_scope": "species-level strict orthology anchor only; the preservation/cryopreservation translation path remains the separate DMSO/trehalose functional bridge",
+          "bridge_seed_rationale": "Robert et al. 2019 explicitly identify a WNT2 ortholog in Paracentrotus lividus and report both Maximum Likelihood and Bayesian phylogenetic analyses with Homo sapiens WNT sequences included.",
+          "clinical_efficacy_claim": false,
+          "human_biotype": "protein_coding",
+          "human_ensembl_id": "ENSG00000105989",
+          "human_name": "Wnt family member 2",
+          "human_symbol": "WNT2",
+          "orthology": {
+            "human_in_phylogeny": true,
+            "orthology_doi": "10.1002/dvg.23331",
+            "orthology_pmid": "31479176",
+            "paralog_discrimination": "Bilaterian WNT subfamilies were resolved; P. lividus WNT2 was highlighted inside the WNT2 subfamily while Homo sapiens WNT sequences were included in the same analyses.",
+            "phylogeny_methods": [
+              "unrooted Maximum Likelihood WNT-family phylogeny",
+              "unrooted Bayesian Inference WNT-family phylogeny"
+            ],
+            "provider": "Peer-reviewed direct orthology",
+            "relation": "peer_reviewed_gene_family_orthology"
+          },
+          "source_chain": [
+            "replicated exact-species research claim",
+            "peer-reviewed exact-species orthology paper",
+            "Maximum Likelihood + Bayesian gene-family phylogenies",
+            "Homo sapiens sequences included in the same orthology analysis",
+            "Open Targets human Ensembl target validation"
+          ],
+          "source_claim_pmids": [
+            "PMID:38622199",
+            "PMID:42208364",
+            "PMID:42738576"
+          ],
+          "tractability": [
+            {
+              "label": "UniProt loc high conf",
+              "modality": "AB"
+            },
+            {
+              "label": "GO CC high conf",
+              "modality": "AB"
+            },
+            {
+              "label": "UniProt SigP or TMHMM",
+              "modality": "AB"
+            }
+          ],
+          "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
+        }
+      ],
+      "remaining": [
+        "disease-specific human evidence",
+        "causal perturbation",
+        "toxicity check"
+      ],
+      "status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED",
+      "subject": "Paracentrotus lividus"
     }
   ],
   "mission_graphs": [
+    {
+      "edges": [
+        {
+          "from": "PRG-c73037fcfb:PLAN",
+          "to": "PRG-c73037fcfb:OBSERVE"
+        },
+        {
+          "from": "PRG-c73037fcfb:OBSERVE",
+          "to": "PRG-c73037fcfb:DISCOVER"
+        },
+        {
+          "from": "PRG-c73037fcfb:DISCOVER",
+          "to": "PRG-c73037fcfb:VERIFY"
+        },
+        {
+          "from": "PRG-c73037fcfb:VERIFY",
+          "to": "PRG-c73037fcfb:EVALUATE"
+        },
+        {
+          "from": "PRG-c73037fcfb:EVALUATE",
+          "to": "PRG-c73037fcfb:FALSIFY"
+        },
+        {
+          "from": "PRG-c73037fcfb:FALSIFY",
+          "to": "PRG-c73037fcfb:TRANSLATE"
+        },
+        {
+          "from": "PRG-c73037fcfb:TRANSLATE",
+          "to": "PRG-c73037fcfb:EXPERIMENT"
+        },
+        {
+          "from": "PRG-c73037fcfb:EXPERIMENT",
+          "to": "PRG-c73037fcfb:BENCHMARK"
+        },
+        {
+          "from": "PRG-c73037fcfb:BENCHMARK",
+          "to": "PRG-c73037fcfb:IMPROVE"
+        },
+        {
+          "from": "PRG-c73037fcfb:IMPROVE",
+          "to": "PRG-c73037fcfb:MEMORY"
+        },
+        {
+          "from": "PRG-c73037fcfb:MEMORY",
+          "to": "PRG-c73037fcfb:DECIDE"
+        },
+        {
+          "from": "PRG-c73037fcfb:DECIDE",
+          "to": "PRG-c73037fcfb:OPERATE"
+        }
+      ],
+      "nodes": [
+        {
+          "id": "PRG-c73037fcfb:PLAN",
+          "stage": "PLAN",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-c73037fcfb:OBSERVE",
+          "stage": "OBSERVE",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-c73037fcfb:DISCOVER",
+          "stage": "DISCOVER",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-c73037fcfb:VERIFY",
+          "stage": "VERIFY",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-c73037fcfb:EVALUATE",
+          "stage": "EVALUATE",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-c73037fcfb:FALSIFY",
+          "stage": "FALSIFY",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-c73037fcfb:TRANSLATE",
+          "stage": "TRANSLATE",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-c73037fcfb:EXPERIMENT",
+          "stage": "EXPERIMENT",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-c73037fcfb:BENCHMARK",
+          "stage": "BENCHMARK",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-c73037fcfb:IMPROVE",
+          "stage": "IMPROVE",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-c73037fcfb:MEMORY",
+          "stage": "MEMORY",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-c73037fcfb:DECIDE",
+          "stage": "DECIDE",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-c73037fcfb:OPERATE",
+          "stage": "OPERATE",
+          "status": "PLANNED"
+        }
+      ],
+      "program_id": "PRG-c73037fcfb"
+    },
     {
       "edges": [
         {
@@ -312845,126 +313047,6 @@
     {
       "edges": [
         {
-          "from": "PRG-14c747bea5:PLAN",
-          "to": "PRG-14c747bea5:OBSERVE"
-        },
-        {
-          "from": "PRG-14c747bea5:OBSERVE",
-          "to": "PRG-14c747bea5:DISCOVER"
-        },
-        {
-          "from": "PRG-14c747bea5:DISCOVER",
-          "to": "PRG-14c747bea5:VERIFY"
-        },
-        {
-          "from": "PRG-14c747bea5:VERIFY",
-          "to": "PRG-14c747bea5:EVALUATE"
-        },
-        {
-          "from": "PRG-14c747bea5:EVALUATE",
-          "to": "PRG-14c747bea5:FALSIFY"
-        },
-        {
-          "from": "PRG-14c747bea5:FALSIFY",
-          "to": "PRG-14c747bea5:TRANSLATE"
-        },
-        {
-          "from": "PRG-14c747bea5:TRANSLATE",
-          "to": "PRG-14c747bea5:EXPERIMENT"
-        },
-        {
-          "from": "PRG-14c747bea5:EXPERIMENT",
-          "to": "PRG-14c747bea5:BENCHMARK"
-        },
-        {
-          "from": "PRG-14c747bea5:BENCHMARK",
-          "to": "PRG-14c747bea5:IMPROVE"
-        },
-        {
-          "from": "PRG-14c747bea5:IMPROVE",
-          "to": "PRG-14c747bea5:MEMORY"
-        },
-        {
-          "from": "PRG-14c747bea5:MEMORY",
-          "to": "PRG-14c747bea5:DECIDE"
-        },
-        {
-          "from": "PRG-14c747bea5:DECIDE",
-          "to": "PRG-14c747bea5:OPERATE"
-        }
-      ],
-      "nodes": [
-        {
-          "id": "PRG-14c747bea5:PLAN",
-          "stage": "PLAN",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-14c747bea5:OBSERVE",
-          "stage": "OBSERVE",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-14c747bea5:DISCOVER",
-          "stage": "DISCOVER",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-14c747bea5:VERIFY",
-          "stage": "VERIFY",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-14c747bea5:EVALUATE",
-          "stage": "EVALUATE",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-14c747bea5:FALSIFY",
-          "stage": "FALSIFY",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-14c747bea5:TRANSLATE",
-          "stage": "TRANSLATE",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-14c747bea5:EXPERIMENT",
-          "stage": "EXPERIMENT",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-14c747bea5:BENCHMARK",
-          "stage": "BENCHMARK",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-14c747bea5:IMPROVE",
-          "stage": "IMPROVE",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-14c747bea5:MEMORY",
-          "stage": "MEMORY",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-14c747bea5:DECIDE",
-          "stage": "DECIDE",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-14c747bea5:OPERATE",
-          "stage": "OPERATE",
-          "status": "PLANNED"
-        }
-      ],
-      "program_id": "PRG-14c747bea5"
-    },
-    {
-      "edges": [
-        {
           "from": "PRG-2420f4dcfa:PLAN",
           "to": "PRG-2420f4dcfa:OBSERVE"
         },
@@ -313201,6 +313283,126 @@
         }
       ],
       "program_id": "PRG-70175ca5b4"
+    },
+    {
+      "edges": [
+        {
+          "from": "PRG-28a10135e4:PLAN",
+          "to": "PRG-28a10135e4:OBSERVE"
+        },
+        {
+          "from": "PRG-28a10135e4:OBSERVE",
+          "to": "PRG-28a10135e4:DISCOVER"
+        },
+        {
+          "from": "PRG-28a10135e4:DISCOVER",
+          "to": "PRG-28a10135e4:VERIFY"
+        },
+        {
+          "from": "PRG-28a10135e4:VERIFY",
+          "to": "PRG-28a10135e4:EVALUATE"
+        },
+        {
+          "from": "PRG-28a10135e4:EVALUATE",
+          "to": "PRG-28a10135e4:FALSIFY"
+        },
+        {
+          "from": "PRG-28a10135e4:FALSIFY",
+          "to": "PRG-28a10135e4:TRANSLATE"
+        },
+        {
+          "from": "PRG-28a10135e4:TRANSLATE",
+          "to": "PRG-28a10135e4:EXPERIMENT"
+        },
+        {
+          "from": "PRG-28a10135e4:EXPERIMENT",
+          "to": "PRG-28a10135e4:BENCHMARK"
+        },
+        {
+          "from": "PRG-28a10135e4:BENCHMARK",
+          "to": "PRG-28a10135e4:IMPROVE"
+        },
+        {
+          "from": "PRG-28a10135e4:IMPROVE",
+          "to": "PRG-28a10135e4:MEMORY"
+        },
+        {
+          "from": "PRG-28a10135e4:MEMORY",
+          "to": "PRG-28a10135e4:DECIDE"
+        },
+        {
+          "from": "PRG-28a10135e4:DECIDE",
+          "to": "PRG-28a10135e4:OPERATE"
+        }
+      ],
+      "nodes": [
+        {
+          "id": "PRG-28a10135e4:PLAN",
+          "stage": "PLAN",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-28a10135e4:OBSERVE",
+          "stage": "OBSERVE",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-28a10135e4:DISCOVER",
+          "stage": "DISCOVER",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-28a10135e4:VERIFY",
+          "stage": "VERIFY",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-28a10135e4:EVALUATE",
+          "stage": "EVALUATE",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-28a10135e4:FALSIFY",
+          "stage": "FALSIFY",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-28a10135e4:TRANSLATE",
+          "stage": "TRANSLATE",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-28a10135e4:EXPERIMENT",
+          "stage": "EXPERIMENT",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-28a10135e4:BENCHMARK",
+          "stage": "BENCHMARK",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-28a10135e4:IMPROVE",
+          "stage": "IMPROVE",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-28a10135e4:MEMORY",
+          "stage": "MEMORY",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-28a10135e4:DECIDE",
+          "stage": "DECIDE",
+          "status": "PLANNED"
+        },
+        {
+          "id": "PRG-28a10135e4:OPERATE",
+          "stage": "OPERATE",
+          "status": "PLANNED"
+        }
+      ],
+      "program_id": "PRG-28a10135e4"
     }
   ],
   "policy_gate": {
@@ -313217,6 +313419,86 @@
     "reason": "no_measured_gain"
   },
   "programs": [
+    {
+      "age_days": 0,
+      "committee_score": 58,
+      "created_at": "2026-09-23T14:46:56.018630+00:00",
+      "credit_history": [],
+      "genes": [
+        "GO",
+        "KEGG",
+        "SIFT4G"
+      ],
+      "id": "PRG-c73037fcfb",
+      "independent_source_count": 2,
+      "key": "acomys cahirinus",
+      "labs": [
+        "regeneration"
+      ],
+      "mechanisms": [
+        "extracellular matrix",
+        "fibrosis",
+        "regeneration"
+      ],
+      "milestones": [
+        {
+          "id": "M1",
+          "kill": "<2 independent sources",
+          "name": "Replicate evidence",
+          "status": "PENDING"
+        },
+        {
+          "id": "M2",
+          "kill": "no causal mechanism candidate",
+          "name": "Resolve mechanism",
+          "status": "PENDING"
+        },
+        {
+          "id": "M3",
+          "kill": "no relevant conserved human context",
+          "name": "Human bridge",
+          "status": "PENDING"
+        },
+        {
+          "id": "M4",
+          "kill": "critical Morpheus failure unresolved",
+          "name": "Adversarial survival",
+          "status": "PENDING"
+        },
+        {
+          "id": "M5",
+          "kill": "no falsifiable perturbation test",
+          "name": "Experiment specification",
+          "status": "PENDING"
+        }
+      ],
+      "pmid_sources": [
+        "PMID:41732917",
+        "PMID:43176526"
+      ],
+      "priority_rank": 1,
+      "source_count": 2,
+      "sources": [
+        "PMID:41732917",
+        "PMID:43176526"
+      ],
+      "stage": "DISCOVERY",
+      "status": "ACTIVE",
+      "taxon_proofs": [
+        {
+          "canonical_name": "Acomys cahirinus",
+          "kingdom": "Animalia",
+          "match_type": "EXACT",
+          "provider": "GBIF",
+          "rank": "SPECIES",
+          "status": "ACCEPTED",
+          "taxon_key": 9800308
+        }
+      ],
+      "taxon_verified": true,
+      "title": "Acomys cahirinus",
+      "updated_at": "2026-12-13T17:56:51.205411+00:00"
+    },
     {
       "age_days": 0,
       "committee_score": 56,
@@ -313269,15 +313551,15 @@
       ],
       "pmid_sources": [
         "PMID:41491153",
-        "PMID:42154556",
-        "PMID:42402335"
+        "PMID:42402335",
+        "PMID:42939468"
       ],
-      "priority_rank": 1,
+      "priority_rank": 2,
       "source_count": 3,
       "sources": [
         "PMID:41491153",
-        "PMID:42154556",
-        "PMID:42402335"
+        "PMID:42402335",
+        "PMID:42939468"
       ],
       "stage": "DISCOVERY",
       "status": "ACTIVE",
@@ -313294,7 +313576,7 @@
       ],
       "taxon_verified": true,
       "title": "Somniosus microcephalus",
-      "updated_at": "2026-12-12T18:27:16.028431+00:00"
+      "updated_at": "2026-12-13T17:56:51.205423+00:00"
     },
     {
       "age_days": 0,
@@ -313351,14 +313633,14 @@
         }
       ],
       "pmid_sources": [
-        "PMID:42503323",
+        "PMID:42690612",
         "PMID:42755729",
         "PMID:42859172"
       ],
-      "priority_rank": 2,
+      "priority_rank": 3,
       "source_count": 3,
       "sources": [
-        "PMID:42503323",
+        "PMID:42690612",
         "PMID:42755729",
         "PMID:42859172"
       ],
@@ -313377,89 +313659,7 @@
       ],
       "taxon_verified": true,
       "title": "Danio rerio",
-      "updated_at": "2026-12-12T18:27:16.028462+00:00"
-    },
-    {
-      "age_days": 0,
-      "committee_score": 49,
-      "created_at": "2026-09-23T14:46:56.018651+00:00",
-      "credit_history": [],
-      "genes": [
-        "PBD",
-        "PCNA",
-        "PCNA-",
-        "RT-PCR"
-      ],
-      "id": "PRG-14c747bea5",
-      "independent_source_count": 3,
-      "key": "cynops pyrrhogaster",
-      "labs": [
-        "regeneration"
-      ],
-      "mechanisms": [
-        "fibrosis",
-        "regeneration"
-      ],
-      "milestones": [
-        {
-          "id": "M1",
-          "kill": "<2 independent sources",
-          "name": "Replicate evidence",
-          "status": "PENDING"
-        },
-        {
-          "id": "M2",
-          "kill": "no causal mechanism candidate",
-          "name": "Resolve mechanism",
-          "status": "PENDING"
-        },
-        {
-          "id": "M3",
-          "kill": "no relevant conserved human context",
-          "name": "Human bridge",
-          "status": "PENDING"
-        },
-        {
-          "id": "M4",
-          "kill": "critical Morpheus failure unresolved",
-          "name": "Adversarial survival",
-          "status": "PENDING"
-        },
-        {
-          "id": "M5",
-          "kill": "no falsifiable perturbation test",
-          "name": "Experiment specification",
-          "status": "PENDING"
-        }
-      ],
-      "pmid_sources": [
-        "PMID:40230354",
-        "PMID:41751333",
-        "PMID:42702818"
-      ],
-      "priority_rank": 4,
-      "source_count": 3,
-      "sources": [
-        "PMID:40230354",
-        "PMID:41751333",
-        "PMID:42702818"
-      ],
-      "stage": "DISCOVERY",
-      "status": "ACTIVE",
-      "taxon_proofs": [
-        {
-          "canonical_name": "Cynops pyrrhogaster",
-          "kingdom": "Animalia",
-          "match_type": "EXACT",
-          "provider": "GBIF",
-          "rank": "SPECIES",
-          "status": "ACCEPTED",
-          "taxon_key": 2431862
-        }
-      ],
-      "taxon_verified": true,
-      "title": "Cynops pyrrhogaster",
-      "updated_at": "2026-12-12T18:27:16.028479+00:00"
+      "updated_at": "2026-12-13T17:56:51.205429+00:00"
     },
     {
       "age_days": 0,
@@ -313517,7 +313717,7 @@
         "PMID:42731061",
         "PMID:43007699"
       ],
-      "priority_rank": 5,
+      "priority_rank": 4,
       "source_count": 2,
       "sources": [
         "PMID:42731061",
@@ -313538,7 +313738,7 @@
       ],
       "taxon_verified": true,
       "title": "Ambystoma mexicanum",
-      "updated_at": "2026-12-12T18:27:16.028484+00:00"
+      "updated_at": "2026-12-13T17:56:51.205434+00:00"
     },
     {
       "age_days": 0,
@@ -313593,7 +313793,7 @@
         "PMID:42686794",
         "PMID:42868151"
       ],
-      "priority_rank": 6,
+      "priority_rank": 5,
       "source_count": 3,
       "sources": [
         "PMID:42208364",
@@ -313615,7 +313815,84 @@
       ],
       "taxon_verified": true,
       "title": "Drosophila melanogaster",
-      "updated_at": "2026-12-12T18:27:16.028489+00:00"
+      "updated_at": "2026-12-13T17:56:51.205438+00:00"
+    },
+    {
+      "age_days": 0,
+      "committee_score": 45,
+      "created_at": "2026-09-28T09:55:36.544299+00:00",
+      "credit_history": [],
+      "genes": [
+        "NIH-",
+        "USDA"
+      ],
+      "id": "PRG-28a10135e4",
+      "independent_source_count": 3,
+      "key": "paracentrotus lividus",
+      "labs": [
+        "preservation"
+      ],
+      "mechanisms": [],
+      "milestones": [
+        {
+          "id": "M1",
+          "kill": "<2 independent sources",
+          "name": "Replicate evidence",
+          "status": "PENDING"
+        },
+        {
+          "id": "M2",
+          "kill": "no causal mechanism candidate",
+          "name": "Resolve mechanism",
+          "status": "PENDING"
+        },
+        {
+          "id": "M3",
+          "kill": "no relevant conserved human context",
+          "name": "Human bridge",
+          "status": "PENDING"
+        },
+        {
+          "id": "M4",
+          "kill": "critical Morpheus failure unresolved",
+          "name": "Adversarial survival",
+          "status": "PENDING"
+        },
+        {
+          "id": "M5",
+          "kill": "no falsifiable perturbation test",
+          "name": "Experiment specification",
+          "status": "PENDING"
+        }
+      ],
+      "pmid_sources": [
+        "PMID:38622199",
+        "PMID:42208364",
+        "PMID:42738576"
+      ],
+      "priority_rank": 6,
+      "source_count": 3,
+      "sources": [
+        "PMID:38622199",
+        "PMID:42208364",
+        "PMID:42738576"
+      ],
+      "stage": "DISCOVERY",
+      "status": "ACTIVE",
+      "taxon_proofs": [
+        {
+          "canonical_name": "Paracentrotus lividus",
+          "kingdom": "Animalia",
+          "match_type": "EXACT",
+          "provider": "GBIF",
+          "rank": "SPECIES",
+          "status": "ACCEPTED",
+          "taxon_key": 2278845
+        }
+      ],
+      "taxon_verified": true,
+      "title": "Paracentrotus lividus",
+      "updated_at": "2026-12-13T17:56:51.205441+00:00"
     }
   ],
   "schema": "biomimic-v7-factory-cycle-v1",
@@ -313640,7 +313917,331 @@
           "single-lab dependence"
         ],
         "blocked_or_pending_hypothesis_ids": [
-          "HYP-a69c3afc3bfe"
+          "HYP-19eabb51d1e8"
+        ],
+        "decision_rule": "fail closed on causal promotion; alternatives may survive only as hypotheses pending discriminating tests",
+        "ranked": [
+          {
+            "clinical_efficacy_claim": false,
+            "counter_tests": [
+              "compare a close species lacking the phenotype",
+              "perturb candidate mechanism and perform rescue",
+              "test same mechanism in an evolutionarily distant species with similar phenotype",
+              "test human orthologue/pathway in disease-relevant human cells"
+            ],
+            "evidence_priority_score": 0.465,
+            "evidence_support": [
+              "2 independent PMID-linked sources",
+              "3 recorded mechanisms",
+              "3 recorded gene/protein candidates"
+            ],
+            "hypothesis_id": "HYP-b79bde8ff5ef",
+            "kind": "CONTEXT_DEPENDENT_ALTERNATIVE",
+            "objections": [
+              "correlation not causation",
+              "human functional divergence",
+              "phylogeny confound",
+              "publication bias",
+              "single-lab dependence"
+            ],
+            "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
+            "status": "SURVIVES_AS_ALTERNATIVE"
+          },
+          {
+            "clinical_efficacy_claim": false,
+            "counter_tests": [
+              "compare a close species lacking the phenotype",
+              "perturb candidate mechanism and perform rescue",
+              "test same mechanism in an evolutionarily distant species with similar phenotype",
+              "test human orthologue/pathway in disease-relevant human cells"
+            ],
+            "evidence_priority_score": 0.465,
+            "evidence_support": [
+              "2 independent PMID-linked sources",
+              "3 recorded mechanisms",
+              "3 recorded gene/protein candidates"
+            ],
+            "hypothesis_id": "HYP-92fd06c92e81",
+            "kind": "MARKER_ONLY_ALTERNATIVE",
+            "objections": [
+              "correlation not causation",
+              "human functional divergence",
+              "phylogeny confound",
+              "publication bias",
+              "single-lab dependence"
+            ],
+            "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
+            "status": "SURVIVES_AS_ALTERNATIVE"
+          },
+          {
+            "clinical_efficacy_claim": false,
+            "counter_tests": [
+              "compare a close species lacking the phenotype",
+              "perturb candidate mechanism and perform rescue",
+              "test same mechanism in an evolutionarily distant species with similar phenotype",
+              "test human orthologue/pathway in disease-relevant human cells"
+            ],
+            "evidence_priority_score": 0.465,
+            "evidence_support": [
+              "2 independent PMID-linked sources",
+              "3 recorded mechanisms",
+              "3 recorded gene/protein candidates"
+            ],
+            "hypothesis_id": "HYP-19eabb51d1e8",
+            "kind": "PRIMARY_CAUSAL",
+            "objections": [
+              "association does not establish causation",
+              "correlation not causation",
+              "human functional divergence",
+              "phylogeny confound",
+              "publication bias",
+              "single-lab dependence"
+            ],
+            "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
+            "status": "NEEDS_CAUSAL_EVIDENCE"
+          }
+        ],
+        "surviving_hypothesis_ids": [
+          "HYP-b79bde8ff5ef",
+          "HYP-92fd06c92e81"
+        ]
+      },
+      "evidence_status": "SUPPORTED",
+      "experiment_plans": [
+        {
+          "clinical_efficacy_claim": false,
+          "counterfactual_tests": [
+            "compare a close species lacking the phenotype",
+            "perturb candidate mechanism and perform rescue",
+            "test same mechanism in an evolutionarily distant species with similar phenotype",
+            "test human orthologue/pathway in disease-relevant human cells"
+          ],
+          "design": [
+            "pre-register primary phenotype and exclusion criteria",
+            "include untreated/baseline and negative controls",
+            "perturb the nominated mechanism with an appropriate validated method",
+            "perform an orthogonal or rescue validation where feasible",
+            "repeat across independent biological replicates",
+            "analyze effect direction, uncertainty, and failure conditions"
+          ],
+          "falsifier": "The effect remains stable across relevant contexts and does not depend on plausible interacting pathways.",
+          "hypothesis_id": "HYP-b79bde8ff5ef",
+          "kill_criteria": [
+            "no reproducible phenotype change",
+            "effect disappears under independent replication",
+            "negative controls reproduce the claimed effect",
+            "an alternative hypothesis explains the observations with fewer unsupported assumptions"
+          ],
+          "null_hypothesis": "The nominated mechanism does not causally alter the phenotype under the tested conditions.",
+          "objective": "Distinguish the nominated causal explanation from marker-only and context-dependent alternatives.",
+          "predicted_if_supported": "The effect size should vary across context, lineage, tissue, developmental state, or pathway background.",
+          "program_id": "PRG-c73037fcfb",
+          "sha256": "4be113a7bd40bb718997208a84995f44fd86bad4e77e1ab90661302098411266",
+          "source_pmids": [
+            "PMID:41732917",
+            "PMID:43176526"
+          ],
+          "status": "PROPOSED_NOT_EXECUTED",
+          "subject": "Acomys cahirinus"
+        },
+        {
+          "clinical_efficacy_claim": false,
+          "counterfactual_tests": [
+            "compare a close species lacking the phenotype",
+            "perturb candidate mechanism and perform rescue",
+            "test same mechanism in an evolutionarily distant species with similar phenotype",
+            "test human orthologue/pathway in disease-relevant human cells"
+          ],
+          "design": [
+            "pre-register primary phenotype and exclusion criteria",
+            "include untreated/baseline and negative controls",
+            "perturb the nominated mechanism with an appropriate validated method",
+            "perform an orthogonal or rescue validation where feasible",
+            "repeat across independent biological replicates",
+            "analyze effect direction, uncertainty, and failure conditions"
+          ],
+          "falsifier": "Targeted perturbation of extracellular matrix reproducibly abolishes the phenotype and rescue restores it.",
+          "hypothesis_id": "HYP-92fd06c92e81",
+          "kill_criteria": [
+            "no reproducible phenotype change",
+            "effect disappears under independent replication",
+            "negative controls reproduce the claimed effect",
+            "an alternative hypothesis explains the observations with fewer unsupported assumptions"
+          ],
+          "null_hypothesis": "The nominated mechanism does not causally alter the phenotype under the tested conditions.",
+          "objective": "Distinguish the nominated causal explanation from marker-only and context-dependent alternatives.",
+          "predicted_if_supported": "The phenotype should persist when extracellular matrix changes, provided upstream drivers remain intact.",
+          "program_id": "PRG-c73037fcfb",
+          "sha256": "a12178d09494eae77dc86a3ba4aa96e803ba243800a9245cc3d1615068eb2d9f",
+          "source_pmids": [
+            "PMID:41732917",
+            "PMID:43176526"
+          ],
+          "status": "PROPOSED_NOT_EXECUTED",
+          "subject": "Acomys cahirinus"
+        }
+      ],
+      "experiments_executed": false,
+      "human_bridge_count": 1,
+      "hypotheses": [
+        {
+          "association_only": true,
+          "clinical_efficacy_claim": false,
+          "counterfactual_tests": [
+            "compare a close species lacking the phenotype",
+            "perturb candidate mechanism and perform rescue",
+            "test same mechanism in an evolutionarily distant species with similar phenotype",
+            "test human orthologue/pathway in disease-relevant human cells"
+          ],
+          "evidence_requirements": [
+            "independent replication",
+            "causal perturbation",
+            "rescue or orthogonal validation",
+            "negative control",
+            "human-relevant validation only after conservation checks"
+          ],
+          "falsifier": "Specific perturbation of extracellular matrix produces no reproducible phenotype change under adequate controls.",
+          "genes": [
+            "GO",
+            "KEGG",
+            "SIFT4G"
+          ],
+          "human_targets": [
+            "IL10"
+          ],
+          "id": "HYP-19eabb51d1e8",
+          "kind": "PRIMARY_CAUSAL",
+          "mechanisms": [
+            "extracellular matrix",
+            "fibrosis",
+            "regeneration"
+          ],
+          "prediction": "Perturbing extracellular matrix should change the phenotype in the predicted direction, and rescue should partially restore it.",
+          "program_id": "PRG-c73037fcfb",
+          "source_pmids": [
+            "PMID:41732917",
+            "PMID:43176526"
+          ],
+          "statement": "In Acomys cahirinus, extracellular matrix contributes causally to the reported phenotype rather than merely correlating with it.",
+          "status": "HYPOTHESIS",
+          "subject": "Acomys cahirinus"
+        },
+        {
+          "association_only": true,
+          "clinical_efficacy_claim": false,
+          "counterfactual_tests": [
+            "compare a close species lacking the phenotype",
+            "perturb candidate mechanism and perform rescue",
+            "test same mechanism in an evolutionarily distant species with similar phenotype",
+            "test human orthologue/pathway in disease-relevant human cells"
+          ],
+          "evidence_requirements": [
+            "independent replication",
+            "causal perturbation",
+            "rescue or orthogonal validation",
+            "negative control",
+            "human-relevant validation only after conservation checks"
+          ],
+          "falsifier": "Targeted perturbation of extracellular matrix reproducibly abolishes the phenotype and rescue restores it.",
+          "genes": [
+            "GO",
+            "KEGG",
+            "SIFT4G"
+          ],
+          "human_targets": [
+            "IL10"
+          ],
+          "id": "HYP-92fd06c92e81",
+          "kind": "MARKER_ONLY_ALTERNATIVE",
+          "mechanisms": [
+            "extracellular matrix",
+            "fibrosis",
+            "regeneration"
+          ],
+          "prediction": "The phenotype should persist when extracellular matrix changes, provided upstream drivers remain intact.",
+          "program_id": "PRG-c73037fcfb",
+          "source_pmids": [
+            "PMID:41732917",
+            "PMID:43176526"
+          ],
+          "statement": "In Acomys cahirinus, extracellular matrix is a downstream marker or correlate rather than a causal driver.",
+          "status": "HYPOTHESIS",
+          "subject": "Acomys cahirinus"
+        },
+        {
+          "association_only": true,
+          "clinical_efficacy_claim": false,
+          "counterfactual_tests": [
+            "compare a close species lacking the phenotype",
+            "perturb candidate mechanism and perform rescue",
+            "test same mechanism in an evolutionarily distant species with similar phenotype",
+            "test human orthologue/pathway in disease-relevant human cells"
+          ],
+          "evidence_requirements": [
+            "independent replication",
+            "causal perturbation",
+            "rescue or orthogonal validation",
+            "negative control",
+            "human-relevant validation only after conservation checks"
+          ],
+          "falsifier": "The effect remains stable across relevant contexts and does not depend on plausible interacting pathways.",
+          "genes": [
+            "GO",
+            "KEGG",
+            "SIFT4G"
+          ],
+          "human_targets": [
+            "IL10"
+          ],
+          "id": "HYP-b79bde8ff5ef",
+          "kind": "CONTEXT_DEPENDENT_ALTERNATIVE",
+          "mechanisms": [
+            "extracellular matrix",
+            "fibrosis",
+            "regeneration"
+          ],
+          "prediction": "The effect size should vary across context, lineage, tissue, developmental state, or pathway background.",
+          "program_id": "PRG-c73037fcfb",
+          "source_pmids": [
+            "PMID:41732917",
+            "PMID:43176526"
+          ],
+          "statement": "In Acomys cahirinus, the effect associated with extracellular matrix depends on biological context or interacting pathways.",
+          "status": "HYPOTHESIS",
+          "subject": "Acomys cahirinus"
+        }
+      ],
+      "program_id": "PRG-c73037fcfb",
+      "reasoning_status": "PROPOSED_AND_FALSIFIABLE",
+      "schema": "biomimic-scientific-reasoning-v1",
+      "sha256": "df68f7fc7c54f3f3bee5ad67238396a26bd5dd8da8291347778ab626d048c479",
+      "source_pmids": [
+        "PMID:41732917",
+        "PMID:43176526"
+      ],
+      "subject": "Acomys cahirinus"
+    },
+    {
+      "claims_established_truth": false,
+      "clinical_efficacy_claim": false,
+      "contradictions": [
+        "correlation not causation",
+        "human functional divergence",
+        "phylogeny confound",
+        "publication bias",
+        "single-lab dependence"
+      ],
+      "debate": {
+        "adversarial_flags": [
+          "association does not establish causation",
+          "correlation not causation",
+          "human functional divergence",
+          "phylogeny confound",
+          "publication bias",
+          "single-lab dependence"
+        ],
+        "blocked_or_pending_hypothesis_ids": [
+          "HYP-779c410a4be5"
         ],
         "decision_rule": "fail closed on causal promotion; alternatives may survive only as hypotheses pending discriminating tests",
         "ranked": [
@@ -313658,7 +314259,33 @@
               "4 recorded mechanisms",
               "0 recorded gene/protein candidates"
             ],
-            "hypothesis_id": "HYP-beae69173d53",
+            "hypothesis_id": "HYP-fa0ed9166e8a",
+            "kind": "MARKER_ONLY_ALTERNATIVE",
+            "objections": [
+              "correlation not causation",
+              "human functional divergence",
+              "phylogeny confound",
+              "publication bias",
+              "single-lab dependence"
+            ],
+            "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
+            "status": "SURVIVES_AS_ALTERNATIVE"
+          },
+          {
+            "clinical_efficacy_claim": false,
+            "counter_tests": [
+              "compare a close species lacking the phenotype",
+              "perturb candidate mechanism and perform rescue",
+              "test same mechanism in an evolutionarily distant species with similar phenotype",
+              "test human orthologue/pathway in disease-relevant human cells"
+            ],
+            "evidence_priority_score": 0.485,
+            "evidence_support": [
+              "3 independent PMID-linked sources",
+              "4 recorded mechanisms",
+              "0 recorded gene/protein candidates"
+            ],
+            "hypothesis_id": "HYP-8544e891d429",
             "kind": "CONTEXT_DEPENDENT_ALTERNATIVE",
             "objections": [
               "correlation not causation",
@@ -313684,7 +314311,7 @@
               "4 recorded mechanisms",
               "0 recorded gene/protein candidates"
             ],
-            "hypothesis_id": "HYP-a69c3afc3bfe",
+            "hypothesis_id": "HYP-779c410a4be5",
             "kind": "PRIMARY_CAUSAL",
             "objections": [
               "association does not establish causation",
@@ -313696,37 +314323,11 @@
             ],
             "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
             "status": "NEEDS_CAUSAL_EVIDENCE"
-          },
-          {
-            "clinical_efficacy_claim": false,
-            "counter_tests": [
-              "compare a close species lacking the phenotype",
-              "perturb candidate mechanism and perform rescue",
-              "test same mechanism in an evolutionarily distant species with similar phenotype",
-              "test human orthologue/pathway in disease-relevant human cells"
-            ],
-            "evidence_priority_score": 0.485,
-            "evidence_support": [
-              "3 independent PMID-linked sources",
-              "4 recorded mechanisms",
-              "0 recorded gene/protein candidates"
-            ],
-            "hypothesis_id": "HYP-2c72c51a4520",
-            "kind": "MARKER_ONLY_ALTERNATIVE",
-            "objections": [
-              "correlation not causation",
-              "human functional divergence",
-              "phylogeny confound",
-              "publication bias",
-              "single-lab dependence"
-            ],
-            "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
-            "status": "SURVIVES_AS_ALTERNATIVE"
           }
         ],
         "surviving_hypothesis_ids": [
-          "HYP-beae69173d53",
-          "HYP-2c72c51a4520"
+          "HYP-fa0ed9166e8a",
+          "HYP-8544e891d429"
         ]
       },
       "evidence_status": "SUPPORTED",
@@ -313747,8 +314348,8 @@
             "repeat across independent biological replicates",
             "analyze effect direction, uncertainty, and failure conditions"
           ],
-          "falsifier": "The effect remains stable across relevant contexts and does not depend on plausible interacting pathways.",
-          "hypothesis_id": "HYP-beae69173d53",
+          "falsifier": "Targeted perturbation of DNA repair reproducibly abolishes the phenotype and rescue restores it.",
+          "hypothesis_id": "HYP-fa0ed9166e8a",
           "kill_criteria": [
             "no reproducible phenotype change",
             "effect disappears under independent replication",
@@ -313757,13 +314358,13 @@
           ],
           "null_hypothesis": "The nominated mechanism does not causally alter the phenotype under the tested conditions.",
           "objective": "Distinguish the nominated causal explanation from marker-only and context-dependent alternatives.",
-          "predicted_if_supported": "The effect size should vary across context, lineage, tissue, developmental state, or pathway background.",
+          "predicted_if_supported": "The phenotype should persist when DNA repair changes, provided upstream drivers remain intact.",
           "program_id": "PRG-4514111357",
-          "sha256": "029c28a319f60410a678c4f26f086434624cfc8778c5a239c06739f5ea5b1a28",
+          "sha256": "091f39a918f034f239f72eb87704929ea804d1e0e4e0e8dbca09211bd7dc416c",
           "source_pmids": [
             "PMID:41491153",
-            "PMID:42154556",
-            "PMID:42402335"
+            "PMID:42402335",
+            "PMID:42939468"
           ],
           "status": "PROPOSED_NOT_EXECUTED",
           "subject": "Somniosus microcephalus"
@@ -313784,8 +314385,8 @@
             "repeat across independent biological replicates",
             "analyze effect direction, uncertainty, and failure conditions"
           ],
-          "falsifier": "Specific perturbation of DNA repair produces no reproducible phenotype change under adequate controls.",
-          "hypothesis_id": "HYP-a69c3afc3bfe",
+          "falsifier": "The effect remains stable across relevant contexts and does not depend on plausible interacting pathways.",
+          "hypothesis_id": "HYP-8544e891d429",
           "kill_criteria": [
             "no reproducible phenotype change",
             "effect disappears under independent replication",
@@ -313794,13 +314395,13 @@
           ],
           "null_hypothesis": "The nominated mechanism does not causally alter the phenotype under the tested conditions.",
           "objective": "Distinguish the nominated causal explanation from marker-only and context-dependent alternatives.",
-          "predicted_if_supported": "Perturbing DNA repair should change the phenotype in the predicted direction, and rescue should partially restore it.",
+          "predicted_if_supported": "The effect size should vary across context, lineage, tissue, developmental state, or pathway background.",
           "program_id": "PRG-4514111357",
-          "sha256": "fd0370f415c65057340f3b707187b796d7ac4839c388647d1cee1a5b8e858bb4",
+          "sha256": "a7d66a616ae8499a2f15e01a7e5da210bc009f148821cb02df6f5130c6b4c732",
           "source_pmids": [
             "PMID:41491153",
-            "PMID:42154556",
-            "PMID:42402335"
+            "PMID:42402335",
+            "PMID:42939468"
           ],
           "status": "PROPOSED_NOT_EXECUTED",
           "subject": "Somniosus microcephalus"
@@ -313830,7 +314431,7 @@
           "human_targets": [
             "TP53"
           ],
-          "id": "HYP-a69c3afc3bfe",
+          "id": "HYP-779c410a4be5",
           "kind": "PRIMARY_CAUSAL",
           "mechanisms": [
             "DNA repair",
@@ -313842,8 +314443,8 @@
           "program_id": "PRG-4514111357",
           "source_pmids": [
             "PMID:41491153",
-            "PMID:42154556",
-            "PMID:42402335"
+            "PMID:42402335",
+            "PMID:42939468"
           ],
           "statement": "In Somniosus microcephalus, DNA repair contributes causally to the reported phenotype rather than merely correlating with it.",
           "status": "HYPOTHESIS",
@@ -313870,7 +314471,7 @@
           "human_targets": [
             "TP53"
           ],
-          "id": "HYP-2c72c51a4520",
+          "id": "HYP-fa0ed9166e8a",
           "kind": "MARKER_ONLY_ALTERNATIVE",
           "mechanisms": [
             "DNA repair",
@@ -313882,8 +314483,8 @@
           "program_id": "PRG-4514111357",
           "source_pmids": [
             "PMID:41491153",
-            "PMID:42154556",
-            "PMID:42402335"
+            "PMID:42402335",
+            "PMID:42939468"
           ],
           "statement": "In Somniosus microcephalus, DNA repair is a downstream marker or correlate rather than a causal driver.",
           "status": "HYPOTHESIS",
@@ -313910,7 +314511,7 @@
           "human_targets": [
             "TP53"
           ],
-          "id": "HYP-beae69173d53",
+          "id": "HYP-8544e891d429",
           "kind": "CONTEXT_DEPENDENT_ALTERNATIVE",
           "mechanisms": [
             "DNA repair",
@@ -313922,8 +314523,8 @@
           "program_id": "PRG-4514111357",
           "source_pmids": [
             "PMID:41491153",
-            "PMID:42154556",
-            "PMID:42402335"
+            "PMID:42402335",
+            "PMID:42939468"
           ],
           "statement": "In Somniosus microcephalus, the effect associated with DNA repair depends on biological context or interacting pathways.",
           "status": "HYPOTHESIS",
@@ -313933,11 +314534,11 @@
       "program_id": "PRG-4514111357",
       "reasoning_status": "PROPOSED_AND_FALSIFIABLE",
       "schema": "biomimic-scientific-reasoning-v1",
-      "sha256": "a60e7cc2aa3118a559fcf2845af2a5cc8a4d34548480b8c7359786ce417b7447",
+      "sha256": "5101b249c72a79cb27ffbcbb2fcf59cd26f85f8b2397abd39a42a35a99b8f260",
       "source_pmids": [
         "PMID:41491153",
-        "PMID:42154556",
-        "PMID:42402335"
+        "PMID:42402335",
+        "PMID:42939468"
       ],
       "subject": "Somniosus microcephalus"
     },
@@ -313961,7 +314562,7 @@
           "single-lab dependence"
         ],
         "blocked_or_pending_hypothesis_ids": [
-          "HYP-47a818296c41"
+          "HYP-6c8448b9b69a"
         ],
         "decision_rule": "fail closed on causal promotion; alternatives may survive only as hypotheses pending discriminating tests",
         "ranked": [
@@ -313979,33 +314580,7 @@
               "2 recorded mechanisms",
               "5 recorded gene/protein candidates"
             ],
-            "hypothesis_id": "HYP-7ae944e5466f",
-            "kind": "MARKER_ONLY_ALTERNATIVE",
-            "objections": [
-              "correlation not causation",
-              "human functional divergence",
-              "phylogeny confound",
-              "publication bias",
-              "single-lab dependence"
-            ],
-            "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
-            "status": "SURVIVES_AS_ALTERNATIVE"
-          },
-          {
-            "clinical_efficacy_claim": false,
-            "counter_tests": [
-              "compare a close species lacking the phenotype",
-              "perturb candidate mechanism and perform rescue",
-              "test same mechanism in an evolutionarily distant species with similar phenotype",
-              "test human orthologue/pathway in disease-relevant human cells"
-            ],
-            "evidence_priority_score": 0.565,
-            "evidence_support": [
-              "3 independent PMID-linked sources",
-              "2 recorded mechanisms",
-              "5 recorded gene/protein candidates"
-            ],
-            "hypothesis_id": "HYP-4af468fb2847",
+            "hypothesis_id": "HYP-d1142ed208dc",
             "kind": "CONTEXT_DEPENDENT_ALTERNATIVE",
             "objections": [
               "correlation not causation",
@@ -314031,7 +314606,7 @@
               "2 recorded mechanisms",
               "5 recorded gene/protein candidates"
             ],
-            "hypothesis_id": "HYP-47a818296c41",
+            "hypothesis_id": "HYP-6c8448b9b69a",
             "kind": "PRIMARY_CAUSAL",
             "objections": [
               "association does not establish causation",
@@ -314043,11 +314618,37 @@
             ],
             "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
             "status": "NEEDS_CAUSAL_EVIDENCE"
+          },
+          {
+            "clinical_efficacy_claim": false,
+            "counter_tests": [
+              "compare a close species lacking the phenotype",
+              "perturb candidate mechanism and perform rescue",
+              "test same mechanism in an evolutionarily distant species with similar phenotype",
+              "test human orthologue/pathway in disease-relevant human cells"
+            ],
+            "evidence_priority_score": 0.565,
+            "evidence_support": [
+              "3 independent PMID-linked sources",
+              "2 recorded mechanisms",
+              "5 recorded gene/protein candidates"
+            ],
+            "hypothesis_id": "HYP-534a3fbc9c0c",
+            "kind": "MARKER_ONLY_ALTERNATIVE",
+            "objections": [
+              "correlation not causation",
+              "human functional divergence",
+              "phylogeny confound",
+              "publication bias",
+              "single-lab dependence"
+            ],
+            "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
+            "status": "SURVIVES_AS_ALTERNATIVE"
           }
         ],
         "surviving_hypothesis_ids": [
-          "HYP-7ae944e5466f",
-          "HYP-4af468fb2847"
+          "HYP-d1142ed208dc",
+          "HYP-534a3fbc9c0c"
         ]
       },
       "evidence_status": "SUPPORTED",
@@ -314068,8 +314669,8 @@
             "repeat across independent biological replicates",
             "analyze effect direction, uncertainty, and failure conditions"
           ],
-          "falsifier": "Targeted perturbation of Wnt reproducibly abolishes the phenotype and rescue restores it.",
-          "hypothesis_id": "HYP-7ae944e5466f",
+          "falsifier": "The effect remains stable across relevant contexts and does not depend on plausible interacting pathways.",
+          "hypothesis_id": "HYP-d1142ed208dc",
           "kill_criteria": [
             "no reproducible phenotype change",
             "effect disappears under independent replication",
@@ -314078,11 +314679,11 @@
           ],
           "null_hypothesis": "The nominated mechanism does not causally alter the phenotype under the tested conditions.",
           "objective": "Distinguish the nominated causal explanation from marker-only and context-dependent alternatives.",
-          "predicted_if_supported": "The phenotype should persist when Wnt changes, provided upstream drivers remain intact.",
+          "predicted_if_supported": "The effect size should vary across context, lineage, tissue, developmental state, or pathway background.",
           "program_id": "PRG-5fdcf74e81",
-          "sha256": "b3a010f2e91d122c4ff99ccb78fb3b73b1ea358cfcda8e4dadd8c31c559c29c4",
+          "sha256": "30f266a1ffceb83bfe35e4eb49cf13bdd3e7bd859e661f83472c9e31c63ec322",
           "source_pmids": [
-            "PMID:42503323",
+            "PMID:42690612",
             "PMID:42755729",
             "PMID:42859172"
           ],
@@ -314105,8 +314706,8 @@
             "repeat across independent biological replicates",
             "analyze effect direction, uncertainty, and failure conditions"
           ],
-          "falsifier": "The effect remains stable across relevant contexts and does not depend on plausible interacting pathways.",
-          "hypothesis_id": "HYP-4af468fb2847",
+          "falsifier": "Specific perturbation of Wnt produces no reproducible phenotype change under adequate controls.",
+          "hypothesis_id": "HYP-6c8448b9b69a",
           "kill_criteria": [
             "no reproducible phenotype change",
             "effect disappears under independent replication",
@@ -314115,11 +314716,11 @@
           ],
           "null_hypothesis": "The nominated mechanism does not causally alter the phenotype under the tested conditions.",
           "objective": "Distinguish the nominated causal explanation from marker-only and context-dependent alternatives.",
-          "predicted_if_supported": "The effect size should vary across context, lineage, tissue, developmental state, or pathway background.",
+          "predicted_if_supported": "Perturbing Wnt should change the phenotype in the predicted direction, and rescue should partially restore it.",
           "program_id": "PRG-5fdcf74e81",
-          "sha256": "875ff56cce25882b1075d5040456857ffb9ed8e5e8bd04128b761379bbde5ea2",
+          "sha256": "fb6b4c6caa963e36828975b154272f6f0eef715e1b9f71ec3108582be6006c64",
           "source_pmids": [
-            "PMID:42503323",
+            "PMID:42690612",
             "PMID:42755729",
             "PMID:42859172"
           ],
@@ -314158,7 +314759,7 @@
             "BAX",
             "VEGFA"
           ],
-          "id": "HYP-47a818296c41",
+          "id": "HYP-6c8448b9b69a",
           "kind": "PRIMARY_CAUSAL",
           "mechanisms": [
             "Wnt",
@@ -314167,7 +314768,7 @@
           "prediction": "Perturbing Wnt should change the phenotype in the predicted direction, and rescue should partially restore it.",
           "program_id": "PRG-5fdcf74e81",
           "source_pmids": [
-            "PMID:42503323",
+            "PMID:42690612",
             "PMID:42755729",
             "PMID:42859172"
           ],
@@ -314203,7 +314804,7 @@
             "BAX",
             "VEGFA"
           ],
-          "id": "HYP-7ae944e5466f",
+          "id": "HYP-534a3fbc9c0c",
           "kind": "MARKER_ONLY_ALTERNATIVE",
           "mechanisms": [
             "Wnt",
@@ -314212,7 +314813,7 @@
           "prediction": "The phenotype should persist when Wnt changes, provided upstream drivers remain intact.",
           "program_id": "PRG-5fdcf74e81",
           "source_pmids": [
-            "PMID:42503323",
+            "PMID:42690612",
             "PMID:42755729",
             "PMID:42859172"
           ],
@@ -314248,7 +314849,7 @@
             "BAX",
             "VEGFA"
           ],
-          "id": "HYP-4af468fb2847",
+          "id": "HYP-d1142ed208dc",
           "kind": "CONTEXT_DEPENDENT_ALTERNATIVE",
           "mechanisms": [
             "Wnt",
@@ -314257,7 +314858,7 @@
           "prediction": "The effect size should vary across context, lineage, tissue, developmental state, or pathway background.",
           "program_id": "PRG-5fdcf74e81",
           "source_pmids": [
-            "PMID:42503323",
+            "PMID:42690612",
             "PMID:42755729",
             "PMID:42859172"
           ],
@@ -314269,343 +314870,13 @@
       "program_id": "PRG-5fdcf74e81",
       "reasoning_status": "PROPOSED_AND_FALSIFIABLE",
       "schema": "biomimic-scientific-reasoning-v1",
-      "sha256": "36a9890cb397cb8926cb523576f0c2e367a49a5b2282cb2f7756d3859a24758d",
+      "sha256": "c87e034cbe835e07a999227d798823166ba61606659fb62322a0632610da7abb",
       "source_pmids": [
-        "PMID:42503323",
+        "PMID:42690612",
         "PMID:42755729",
         "PMID:42859172"
       ],
       "subject": "Danio rerio"
-    },
-    {
-      "claims_established_truth": false,
-      "clinical_efficacy_claim": false,
-      "contradictions": [
-        "correlation not causation",
-        "human functional divergence",
-        "phylogeny confound",
-        "publication bias",
-        "single-lab dependence"
-      ],
-      "debate": {
-        "adversarial_flags": [
-          "association does not establish causation",
-          "correlation not causation",
-          "human functional divergence",
-          "phylogeny confound",
-          "publication bias",
-          "single-lab dependence"
-        ],
-        "blocked_or_pending_hypothesis_ids": [
-          "HYP-4b05af7c9323"
-        ],
-        "decision_rule": "fail closed on causal promotion; alternatives may survive only as hypotheses pending discriminating tests",
-        "ranked": [
-          {
-            "clinical_efficacy_claim": false,
-            "counter_tests": [
-              "compare a close species lacking the phenotype",
-              "perturb candidate mechanism and perform rescue",
-              "test same mechanism in an evolutionarily distant species with similar phenotype",
-              "test human orthologue/pathway in disease-relevant human cells"
-            ],
-            "evidence_priority_score": 0.565,
-            "evidence_support": [
-              "3 independent PMID-linked sources",
-              "2 recorded mechanisms",
-              "4 recorded gene/protein candidates"
-            ],
-            "hypothesis_id": "HYP-eb10cff9de04",
-            "kind": "MARKER_ONLY_ALTERNATIVE",
-            "objections": [
-              "correlation not causation",
-              "human functional divergence",
-              "phylogeny confound",
-              "publication bias",
-              "single-lab dependence"
-            ],
-            "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
-            "status": "SURVIVES_AS_ALTERNATIVE"
-          },
-          {
-            "clinical_efficacy_claim": false,
-            "counter_tests": [
-              "compare a close species lacking the phenotype",
-              "perturb candidate mechanism and perform rescue",
-              "test same mechanism in an evolutionarily distant species with similar phenotype",
-              "test human orthologue/pathway in disease-relevant human cells"
-            ],
-            "evidence_priority_score": 0.565,
-            "evidence_support": [
-              "3 independent PMID-linked sources",
-              "2 recorded mechanisms",
-              "4 recorded gene/protein candidates"
-            ],
-            "hypothesis_id": "HYP-c42f51c8d06e",
-            "kind": "CONTEXT_DEPENDENT_ALTERNATIVE",
-            "objections": [
-              "correlation not causation",
-              "human functional divergence",
-              "phylogeny confound",
-              "publication bias",
-              "single-lab dependence"
-            ],
-            "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
-            "status": "SURVIVES_AS_ALTERNATIVE"
-          },
-          {
-            "clinical_efficacy_claim": false,
-            "counter_tests": [
-              "compare a close species lacking the phenotype",
-              "perturb candidate mechanism and perform rescue",
-              "test same mechanism in an evolutionarily distant species with similar phenotype",
-              "test human orthologue/pathway in disease-relevant human cells"
-            ],
-            "evidence_priority_score": 0.565,
-            "evidence_support": [
-              "3 independent PMID-linked sources",
-              "2 recorded mechanisms",
-              "4 recorded gene/protein candidates"
-            ],
-            "hypothesis_id": "HYP-4b05af7c9323",
-            "kind": "PRIMARY_CAUSAL",
-            "objections": [
-              "association does not establish causation",
-              "correlation not causation",
-              "human functional divergence",
-              "phylogeny confound",
-              "publication bias",
-              "single-lab dependence"
-            ],
-            "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
-            "status": "NEEDS_CAUSAL_EVIDENCE"
-          }
-        ],
-        "surviving_hypothesis_ids": [
-          "HYP-eb10cff9de04",
-          "HYP-c42f51c8d06e"
-        ]
-      },
-      "evidence_status": "SUPPORTED",
-      "experiment_plans": [
-        {
-          "clinical_efficacy_claim": false,
-          "counterfactual_tests": [
-            "compare a close species lacking the phenotype",
-            "perturb candidate mechanism and perform rescue",
-            "test same mechanism in an evolutionarily distant species with similar phenotype",
-            "test human orthologue/pathway in disease-relevant human cells"
-          ],
-          "design": [
-            "pre-register primary phenotype and exclusion criteria",
-            "include untreated/baseline and negative controls",
-            "perturb the nominated mechanism with an appropriate validated method",
-            "perform an orthogonal or rescue validation where feasible",
-            "repeat across independent biological replicates",
-            "analyze effect direction, uncertainty, and failure conditions"
-          ],
-          "falsifier": "Targeted perturbation of fibrosis reproducibly abolishes the phenotype and rescue restores it.",
-          "hypothesis_id": "HYP-eb10cff9de04",
-          "kill_criteria": [
-            "no reproducible phenotype change",
-            "effect disappears under independent replication",
-            "negative controls reproduce the claimed effect",
-            "an alternative hypothesis explains the observations with fewer unsupported assumptions"
-          ],
-          "null_hypothesis": "The nominated mechanism does not causally alter the phenotype under the tested conditions.",
-          "objective": "Distinguish the nominated causal explanation from marker-only and context-dependent alternatives.",
-          "predicted_if_supported": "The phenotype should persist when fibrosis changes, provided upstream drivers remain intact.",
-          "program_id": "PRG-14c747bea5",
-          "sha256": "167a6bbf09c9ee95f57856f52a1713144c6245a7e20d1235db422fab358f0bdd",
-          "source_pmids": [
-            "PMID:40230354",
-            "PMID:41751333",
-            "PMID:42702818"
-          ],
-          "status": "PROPOSED_NOT_EXECUTED",
-          "subject": "Cynops pyrrhogaster"
-        },
-        {
-          "clinical_efficacy_claim": false,
-          "counterfactual_tests": [
-            "compare a close species lacking the phenotype",
-            "perturb candidate mechanism and perform rescue",
-            "test same mechanism in an evolutionarily distant species with similar phenotype",
-            "test human orthologue/pathway in disease-relevant human cells"
-          ],
-          "design": [
-            "pre-register primary phenotype and exclusion criteria",
-            "include untreated/baseline and negative controls",
-            "perturb the nominated mechanism with an appropriate validated method",
-            "perform an orthogonal or rescue validation where feasible",
-            "repeat across independent biological replicates",
-            "analyze effect direction, uncertainty, and failure conditions"
-          ],
-          "falsifier": "The effect remains stable across relevant contexts and does not depend on plausible interacting pathways.",
-          "hypothesis_id": "HYP-c42f51c8d06e",
-          "kill_criteria": [
-            "no reproducible phenotype change",
-            "effect disappears under independent replication",
-            "negative controls reproduce the claimed effect",
-            "an alternative hypothesis explains the observations with fewer unsupported assumptions"
-          ],
-          "null_hypothesis": "The nominated mechanism does not causally alter the phenotype under the tested conditions.",
-          "objective": "Distinguish the nominated causal explanation from marker-only and context-dependent alternatives.",
-          "predicted_if_supported": "The effect size should vary across context, lineage, tissue, developmental state, or pathway background.",
-          "program_id": "PRG-14c747bea5",
-          "sha256": "ff8d964f5b0794c87ffd457f270052b1e7426aa82eb78f6278fab3591313e1ba",
-          "source_pmids": [
-            "PMID:40230354",
-            "PMID:41751333",
-            "PMID:42702818"
-          ],
-          "status": "PROPOSED_NOT_EXECUTED",
-          "subject": "Cynops pyrrhogaster"
-        }
-      ],
-      "experiments_executed": false,
-      "human_bridge_count": 1,
-      "hypotheses": [
-        {
-          "association_only": true,
-          "clinical_efficacy_claim": false,
-          "counterfactual_tests": [
-            "compare a close species lacking the phenotype",
-            "perturb candidate mechanism and perform rescue",
-            "test same mechanism in an evolutionarily distant species with similar phenotype",
-            "test human orthologue/pathway in disease-relevant human cells"
-          ],
-          "evidence_requirements": [
-            "independent replication",
-            "causal perturbation",
-            "rescue or orthogonal validation",
-            "negative control",
-            "human-relevant validation only after conservation checks"
-          ],
-          "falsifier": "Specific perturbation of fibrosis produces no reproducible phenotype change under adequate controls.",
-          "genes": [
-            "PBD",
-            "PCNA",
-            "PCNA-",
-            "RT-PCR"
-          ],
-          "human_targets": [
-            "SHH"
-          ],
-          "id": "HYP-4b05af7c9323",
-          "kind": "PRIMARY_CAUSAL",
-          "mechanisms": [
-            "fibrosis",
-            "regeneration"
-          ],
-          "prediction": "Perturbing fibrosis should change the phenotype in the predicted direction, and rescue should partially restore it.",
-          "program_id": "PRG-14c747bea5",
-          "source_pmids": [
-            "PMID:40230354",
-            "PMID:41751333",
-            "PMID:42702818"
-          ],
-          "statement": "In Cynops pyrrhogaster, fibrosis contributes causally to the reported phenotype rather than merely correlating with it.",
-          "status": "HYPOTHESIS",
-          "subject": "Cynops pyrrhogaster"
-        },
-        {
-          "association_only": true,
-          "clinical_efficacy_claim": false,
-          "counterfactual_tests": [
-            "compare a close species lacking the phenotype",
-            "perturb candidate mechanism and perform rescue",
-            "test same mechanism in an evolutionarily distant species with similar phenotype",
-            "test human orthologue/pathway in disease-relevant human cells"
-          ],
-          "evidence_requirements": [
-            "independent replication",
-            "causal perturbation",
-            "rescue or orthogonal validation",
-            "negative control",
-            "human-relevant validation only after conservation checks"
-          ],
-          "falsifier": "Targeted perturbation of fibrosis reproducibly abolishes the phenotype and rescue restores it.",
-          "genes": [
-            "PBD",
-            "PCNA",
-            "PCNA-",
-            "RT-PCR"
-          ],
-          "human_targets": [
-            "SHH"
-          ],
-          "id": "HYP-eb10cff9de04",
-          "kind": "MARKER_ONLY_ALTERNATIVE",
-          "mechanisms": [
-            "fibrosis",
-            "regeneration"
-          ],
-          "prediction": "The phenotype should persist when fibrosis changes, provided upstream drivers remain intact.",
-          "program_id": "PRG-14c747bea5",
-          "source_pmids": [
-            "PMID:40230354",
-            "PMID:41751333",
-            "PMID:42702818"
-          ],
-          "statement": "In Cynops pyrrhogaster, fibrosis is a downstream marker or correlate rather than a causal driver.",
-          "status": "HYPOTHESIS",
-          "subject": "Cynops pyrrhogaster"
-        },
-        {
-          "association_only": true,
-          "clinical_efficacy_claim": false,
-          "counterfactual_tests": [
-            "compare a close species lacking the phenotype",
-            "perturb candidate mechanism and perform rescue",
-            "test same mechanism in an evolutionarily distant species with similar phenotype",
-            "test human orthologue/pathway in disease-relevant human cells"
-          ],
-          "evidence_requirements": [
-            "independent replication",
-            "causal perturbation",
-            "rescue or orthogonal validation",
-            "negative control",
-            "human-relevant validation only after conservation checks"
-          ],
-          "falsifier": "The effect remains stable across relevant contexts and does not depend on plausible interacting pathways.",
-          "genes": [
-            "PBD",
-            "PCNA",
-            "PCNA-",
-            "RT-PCR"
-          ],
-          "human_targets": [
-            "SHH"
-          ],
-          "id": "HYP-c42f51c8d06e",
-          "kind": "CONTEXT_DEPENDENT_ALTERNATIVE",
-          "mechanisms": [
-            "fibrosis",
-            "regeneration"
-          ],
-          "prediction": "The effect size should vary across context, lineage, tissue, developmental state, or pathway background.",
-          "program_id": "PRG-14c747bea5",
-          "source_pmids": [
-            "PMID:40230354",
-            "PMID:41751333",
-            "PMID:42702818"
-          ],
-          "statement": "In Cynops pyrrhogaster, the effect associated with fibrosis depends on biological context or interacting pathways.",
-          "status": "HYPOTHESIS",
-          "subject": "Cynops pyrrhogaster"
-        }
-      ],
-      "program_id": "PRG-14c747bea5",
-      "reasoning_status": "PROPOSED_AND_FALSIFIABLE",
-      "schema": "biomimic-scientific-reasoning-v1",
-      "sha256": "ec6f1ce7631003a9b39a3013d00772dd6879c90b0cd7b15fbbdb5a9df8910632",
-      "source_pmids": [
-        "PMID:40230354",
-        "PMID:41751333",
-        "PMID:42702818"
-      ],
-      "subject": "Cynops pyrrhogaster"
     },
     {
       "claims_established_truth": false,
@@ -315260,47 +315531,330 @@
         "PMID:42868151"
       ],
       "subject": "Drosophila melanogaster"
-    }
-  ],
-  "scout_observations": [
+    },
     {
-      "genes": [],
-      "independent_source_count": 1,
-      "labs": [
-        "regeneration"
+      "claims_established_truth": false,
+      "clinical_efficacy_claim": false,
+      "contradictions": [
+        "correlation not causation",
+        "human functional divergence",
+        "phenotype without mechanism",
+        "phylogeny confound",
+        "publication bias",
+        "single-lab dependence"
       ],
-      "mechanisms": [
-        "extracellular matrix",
-        "fibrosis",
-        "regeneration"
-      ],
-      "observation": "Acomys cahirinus is a single-source observation awaiting independent replication.",
-      "pmid_sources": [
-        "PMID:41732917"
-      ],
-      "replication_needed": 1,
-      "source_count": 2,
-      "sources": [
-        "PMC:PMC13859230",
-        "PMID:41732917"
-      ],
-      "status": "SCOUT",
-      "subject": "Acomys cahirinus",
-      "taxon_proofs": [
+      "debate": {
+        "adversarial_flags": [
+          "association does not establish causation",
+          "correlation not causation",
+          "human functional divergence",
+          "phenotype without mechanism",
+          "phylogeny confound",
+          "publication bias",
+          "single-lab dependence"
+        ],
+        "blocked_or_pending_hypothesis_ids": [
+          "HYP-34b5b85952ae"
+        ],
+        "decision_rule": "fail closed on causal promotion; alternatives may survive only as hypotheses pending discriminating tests",
+        "ranked": [
+          {
+            "clinical_efficacy_claim": false,
+            "counter_tests": [
+              "compare a close species lacking the phenotype",
+              "perturb candidate mechanism and perform rescue",
+              "test same mechanism in an evolutionarily distant species with similar phenotype",
+              "test human orthologue/pathway in disease-relevant human cells"
+            ],
+            "evidence_priority_score": 0.37,
+            "evidence_support": [
+              "3 independent PMID-linked sources",
+              "0 recorded mechanisms",
+              "2 recorded gene/protein candidates"
+            ],
+            "hypothesis_id": "HYP-e0e8f6f5a1b5",
+            "kind": "MARKER_ONLY_ALTERNATIVE",
+            "objections": [
+              "correlation not causation",
+              "human functional divergence",
+              "phenotype without mechanism",
+              "phylogeny confound",
+              "publication bias",
+              "single-lab dependence"
+            ],
+            "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
+            "status": "SURVIVES_AS_ALTERNATIVE"
+          },
+          {
+            "clinical_efficacy_claim": false,
+            "counter_tests": [
+              "compare a close species lacking the phenotype",
+              "perturb candidate mechanism and perform rescue",
+              "test same mechanism in an evolutionarily distant species with similar phenotype",
+              "test human orthologue/pathway in disease-relevant human cells"
+            ],
+            "evidence_priority_score": 0.37,
+            "evidence_support": [
+              "3 independent PMID-linked sources",
+              "0 recorded mechanisms",
+              "2 recorded gene/protein candidates"
+            ],
+            "hypothesis_id": "HYP-941996f585fa",
+            "kind": "CONTEXT_DEPENDENT_ALTERNATIVE",
+            "objections": [
+              "correlation not causation",
+              "human functional divergence",
+              "phenotype without mechanism",
+              "phylogeny confound",
+              "publication bias",
+              "single-lab dependence"
+            ],
+            "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
+            "status": "SURVIVES_AS_ALTERNATIVE"
+          },
+          {
+            "clinical_efficacy_claim": false,
+            "counter_tests": [
+              "compare a close species lacking the phenotype",
+              "perturb candidate mechanism and perform rescue",
+              "test same mechanism in an evolutionarily distant species with similar phenotype",
+              "test human orthologue/pathway in disease-relevant human cells"
+            ],
+            "evidence_priority_score": 0.37,
+            "evidence_support": [
+              "3 independent PMID-linked sources",
+              "0 recorded mechanisms",
+              "2 recorded gene/protein candidates"
+            ],
+            "hypothesis_id": "HYP-34b5b85952ae",
+            "kind": "PRIMARY_CAUSAL",
+            "objections": [
+              "association does not establish causation",
+              "correlation not causation",
+              "human functional divergence",
+              "phenotype without mechanism",
+              "phylogeny confound",
+              "publication bias",
+              "single-lab dependence"
+            ],
+            "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
+            "status": "NEEDS_CAUSAL_EVIDENCE"
+          }
+        ],
+        "surviving_hypothesis_ids": [
+          "HYP-e0e8f6f5a1b5",
+          "HYP-941996f585fa"
+        ]
+      },
+      "evidence_status": "SUPPORTED",
+      "experiment_plans": [
         {
-          "canonical_name": "Acomys cahirinus",
-          "kingdom": "Animalia",
-          "match_type": "EXACT",
-          "provider": "GBIF",
-          "rank": "SPECIES",
-          "status": "ACCEPTED",
-          "taxon_key": 9800308
+          "clinical_efficacy_claim": false,
+          "counterfactual_tests": [
+            "compare a close species lacking the phenotype",
+            "perturb candidate mechanism and perform rescue",
+            "test same mechanism in an evolutionarily distant species with similar phenotype",
+            "test human orthologue/pathway in disease-relevant human cells"
+          ],
+          "design": [
+            "pre-register primary phenotype and exclusion criteria",
+            "include untreated/baseline and negative controls",
+            "perturb the nominated mechanism with an appropriate validated method",
+            "perform an orthogonal or rescue validation where feasible",
+            "repeat across independent biological replicates",
+            "analyze effect direction, uncertainty, and failure conditions"
+          ],
+          "falsifier": "Targeted perturbation of NIH- reproducibly abolishes the phenotype and rescue restores it.",
+          "hypothesis_id": "HYP-e0e8f6f5a1b5",
+          "kill_criteria": [
+            "no reproducible phenotype change",
+            "effect disappears under independent replication",
+            "negative controls reproduce the claimed effect",
+            "an alternative hypothesis explains the observations with fewer unsupported assumptions"
+          ],
+          "null_hypothesis": "The nominated mechanism does not causally alter the phenotype under the tested conditions.",
+          "objective": "Distinguish the nominated causal explanation from marker-only and context-dependent alternatives.",
+          "predicted_if_supported": "The phenotype should persist when NIH- changes, provided upstream drivers remain intact.",
+          "program_id": "PRG-28a10135e4",
+          "sha256": "01ad146a4b0e1820e576c178c92e707b0a132801115aed65f328268dacd73e69",
+          "source_pmids": [
+            "PMID:38622199",
+            "PMID:42208364",
+            "PMID:42738576"
+          ],
+          "status": "PROPOSED_NOT_EXECUTED",
+          "subject": "Paracentrotus lividus"
+        },
+        {
+          "clinical_efficacy_claim": false,
+          "counterfactual_tests": [
+            "compare a close species lacking the phenotype",
+            "perturb candidate mechanism and perform rescue",
+            "test same mechanism in an evolutionarily distant species with similar phenotype",
+            "test human orthologue/pathway in disease-relevant human cells"
+          ],
+          "design": [
+            "pre-register primary phenotype and exclusion criteria",
+            "include untreated/baseline and negative controls",
+            "perturb the nominated mechanism with an appropriate validated method",
+            "perform an orthogonal or rescue validation where feasible",
+            "repeat across independent biological replicates",
+            "analyze effect direction, uncertainty, and failure conditions"
+          ],
+          "falsifier": "The effect remains stable across relevant contexts and does not depend on plausible interacting pathways.",
+          "hypothesis_id": "HYP-941996f585fa",
+          "kill_criteria": [
+            "no reproducible phenotype change",
+            "effect disappears under independent replication",
+            "negative controls reproduce the claimed effect",
+            "an alternative hypothesis explains the observations with fewer unsupported assumptions"
+          ],
+          "null_hypothesis": "The nominated mechanism does not causally alter the phenotype under the tested conditions.",
+          "objective": "Distinguish the nominated causal explanation from marker-only and context-dependent alternatives.",
+          "predicted_if_supported": "The effect size should vary across context, lineage, tissue, developmental state, or pathway background.",
+          "program_id": "PRG-28a10135e4",
+          "sha256": "c6990c7f9150b5f5f1727ae2804ae93fe889a305f379e46ea1848a7335ba832e",
+          "source_pmids": [
+            "PMID:38622199",
+            "PMID:42208364",
+            "PMID:42738576"
+          ],
+          "status": "PROPOSED_NOT_EXECUTED",
+          "subject": "Paracentrotus lividus"
         }
       ],
-      "taxon_verified": true
+      "experiments_executed": false,
+      "human_bridge_count": 1,
+      "hypotheses": [
+        {
+          "association_only": true,
+          "clinical_efficacy_claim": false,
+          "counterfactual_tests": [
+            "compare a close species lacking the phenotype",
+            "perturb candidate mechanism and perform rescue",
+            "test same mechanism in an evolutionarily distant species with similar phenotype",
+            "test human orthologue/pathway in disease-relevant human cells"
+          ],
+          "evidence_requirements": [
+            "independent replication",
+            "causal perturbation",
+            "rescue or orthogonal validation",
+            "negative control",
+            "human-relevant validation only after conservation checks"
+          ],
+          "falsifier": "Specific perturbation of NIH- produces no reproducible phenotype change under adequate controls.",
+          "genes": [
+            "NIH-",
+            "USDA"
+          ],
+          "human_targets": [
+            "WNT2"
+          ],
+          "id": "HYP-34b5b85952ae",
+          "kind": "PRIMARY_CAUSAL",
+          "mechanisms": [],
+          "prediction": "Perturbing NIH- should change the phenotype in the predicted direction, and rescue should partially restore it.",
+          "program_id": "PRG-28a10135e4",
+          "source_pmids": [
+            "PMID:38622199",
+            "PMID:42208364",
+            "PMID:42738576"
+          ],
+          "statement": "In Paracentrotus lividus, NIH- contributes causally to the reported phenotype rather than merely correlating with it.",
+          "status": "HYPOTHESIS",
+          "subject": "Paracentrotus lividus"
+        },
+        {
+          "association_only": true,
+          "clinical_efficacy_claim": false,
+          "counterfactual_tests": [
+            "compare a close species lacking the phenotype",
+            "perturb candidate mechanism and perform rescue",
+            "test same mechanism in an evolutionarily distant species with similar phenotype",
+            "test human orthologue/pathway in disease-relevant human cells"
+          ],
+          "evidence_requirements": [
+            "independent replication",
+            "causal perturbation",
+            "rescue or orthogonal validation",
+            "negative control",
+            "human-relevant validation only after conservation checks"
+          ],
+          "falsifier": "Targeted perturbation of NIH- reproducibly abolishes the phenotype and rescue restores it.",
+          "genes": [
+            "NIH-",
+            "USDA"
+          ],
+          "human_targets": [
+            "WNT2"
+          ],
+          "id": "HYP-e0e8f6f5a1b5",
+          "kind": "MARKER_ONLY_ALTERNATIVE",
+          "mechanisms": [],
+          "prediction": "The phenotype should persist when NIH- changes, provided upstream drivers remain intact.",
+          "program_id": "PRG-28a10135e4",
+          "source_pmids": [
+            "PMID:38622199",
+            "PMID:42208364",
+            "PMID:42738576"
+          ],
+          "statement": "In Paracentrotus lividus, NIH- is a downstream marker or correlate rather than a causal driver.",
+          "status": "HYPOTHESIS",
+          "subject": "Paracentrotus lividus"
+        },
+        {
+          "association_only": true,
+          "clinical_efficacy_claim": false,
+          "counterfactual_tests": [
+            "compare a close species lacking the phenotype",
+            "perturb candidate mechanism and perform rescue",
+            "test same mechanism in an evolutionarily distant species with similar phenotype",
+            "test human orthologue/pathway in disease-relevant human cells"
+          ],
+          "evidence_requirements": [
+            "independent replication",
+            "causal perturbation",
+            "rescue or orthogonal validation",
+            "negative control",
+            "human-relevant validation only after conservation checks"
+          ],
+          "falsifier": "The effect remains stable across relevant contexts and does not depend on plausible interacting pathways.",
+          "genes": [
+            "NIH-",
+            "USDA"
+          ],
+          "human_targets": [
+            "WNT2"
+          ],
+          "id": "HYP-941996f585fa",
+          "kind": "CONTEXT_DEPENDENT_ALTERNATIVE",
+          "mechanisms": [],
+          "prediction": "The effect size should vary across context, lineage, tissue, developmental state, or pathway background.",
+          "program_id": "PRG-28a10135e4",
+          "source_pmids": [
+            "PMID:38622199",
+            "PMID:42208364",
+            "PMID:42738576"
+          ],
+          "statement": "In Paracentrotus lividus, the effect associated with NIH- depends on biological context or interacting pathways.",
+          "status": "HYPOTHESIS",
+          "subject": "Paracentrotus lividus"
+        }
+      ],
+      "program_id": "PRG-28a10135e4",
+      "reasoning_status": "PROPOSED_AND_FALSIFIABLE",
+      "schema": "biomimic-scientific-reasoning-v1",
+      "sha256": "840814f9d51383a56d2192893d5851f5b4cc27fe0a16feea854d933f63d4f26b",
+      "source_pmids": [
+        "PMID:38622199",
+        "PMID:42208364",
+        "PMID:42738576"
+      ],
+      "subject": "Paracentrotus lividus"
     }
   ],
-  "sha256": "f8d9e04508822f222b3c903f858636bf82ab36b5435b602d456c9608b7049428",
+  "scout_observations": [],
+  "sha256": "69bf4a4e5e73153138c1e656a8837a251cf8ddfae306c3dedf175f35c9eb7b32",
   "status": "PASS",
   "telemetry": {
     "brick_observability_ratio": 1.0,
@@ -315309,10 +315863,10 @@
     "false_positive_rate": 0.0,
     "fragile_claim_rate": 0.0,
     "provider_success_ratio": 1.0,
-    "replication_backlog": 1,
-    "scout_count": 1,
+    "replication_backlog": 0,
+    "scout_count": 0,
     "verified_ratio": 1.0
   },
-  "time": "2026-12-12T18:29:52.530278+00:00",
+  "time": "2026-12-13T18:02:44.632828+00:00",
   "unused_active_bricks": []
 }

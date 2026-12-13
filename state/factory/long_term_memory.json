@@ -2,8 +2,12 @@
   "claims": {
     "Acomys cahirinus": {
       "claim": "Acomys cahirinus is a replicated cross-species research candidate; this is not a human efficacy claim.",
-      "genes": [],
-      "independent_source_count": 3,
+      "genes": [
+        "GO",
+        "KEGG",
+        "SIFT4G"
+      ],
+      "independent_source_count": 2,
       "labs": [
         "regeneration"
       ],
@@ -14,14 +18,12 @@
       ],
       "pmid_sources": [
         "PMID:41732917",
-        "PMID:42194064",
-        "PMID:42792965"
+        "PMID:43176526"
       ],
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
         "PMID:41732917",
-        "PMID:42194064",
-        "PMID:42792965"
+        "PMID:43176526"
       ],
       "status": "SUPPORTED",
       "subject": "Acomys cahirinus",
@@ -199,13 +201,13 @@
         "regeneration"
       ],
       "pmid_sources": [
-        "PMID:42503323",
+        "PMID:42690612",
         "PMID:42755729",
         "PMID:42859172"
       ],
       "source_count": 3,
       "sources": [
-        "PMID:42503323",
+        "PMID:42690612",
         "PMID:42755729",
         "PMID:42859172"
       ],
@@ -1132,14 +1134,14 @@
       ],
       "pmid_sources": [
         "PMID:41491153",
-        "PMID:42154556",
-        "PMID:42402335"
+        "PMID:42402335",
+        "PMID:42939468"
       ],
       "source_count": 3,
       "sources": [
         "PMID:41491153",
-        "PMID:42154556",
-        "PMID:42402335"
+        "PMID:42402335",
+        "PMID:42939468"
       ],
       "status": "SUPPORTED",
       "subject": "Somniosus microcephalus",
@@ -1744,7 +1746,7 @@
       "subject": "Wound healing"
     }
   },
-  "cycles": 62,
+  "cycles": 63,
   "experiments": {
     "PRG-0e95826bc8": {
       "counterfactual_tests": [
@@ -1945,11 +1947,11 @@
         "unacceptable toxicity or contradictory evidence"
       ],
       "program_id": "PRG-4514111357",
-      "sha256": "b2adaa65f8d6fa9db20f5601efb77e844459d7eb62a0c068366296b71a123acc",
+      "sha256": "44aad823187c1caa91c682c7cb3d455d11a4e3276380d90fff961401117be38c",
       "sources": [
         "PMID:41491153",
-        "PMID:42154556",
-        "PMID:42402335"
+        "PMID:42402335",
+        "PMID:42939468"
       ],
       "steps": [
         "replicate phenotype under controlled conditions",
@@ -2049,9 +2051,9 @@
         "unacceptable toxicity or contradictory evidence"
       ],
       "program_id": "PRG-5fdcf74e81",
-      "sha256": "d9c149fbed109af68ed3b2d314a6b704249e2debd5849c4e997a1dce2da624ca",
+      "sha256": "de110a252f78d418be5debd8d101120983840fcde210bbf54f019f0f37f23254",
       "sources": [
-        "PMID:42503323",
+        "PMID:42690612",
         "PMID:42755729",
         "PMID:42859172"
       ],
@@ -2389,11 +2391,10 @@
         "unacceptable toxicity or contradictory evidence"
       ],
       "program_id": "PRG-c73037fcfb",
-      "sha256": "6f84535311f825b24c271ac7b3a42f2b77f81d36899a9480ebca6dbf235124e1",
+      "sha256": "7ad034c4708db64aa729ad3d8b957a3613706baa2f409c2ecc8c4de52afd8b83",
       "sources": [
         "PMID:41732917",
-        "PMID:42194064",
-        "PMID:42792965"
+        "PMID:43176526"
       ],
       "steps": [
         "replicate phenotype under controlled conditions",
@@ -3223,6 +3224,18 @@
         "PRG-70175ca5b4"
       ],
       "time": "2026-12-12T18:29:52.530278+00:00"
+    },
+    {
+      "cycle_sha256": "83378fcf6610fc7667cdfe2555d821d300e2e6a3e5ac2401e1b88094ae870b51",
+      "programs": [
+        "PRG-c73037fcfb",
+        "PRG-4514111357",
+        "PRG-5fdcf74e81",
+        "PRG-2420f4dcfa",
+        "PRG-70175ca5b4",
+        "PRG-28a10135e4"
+      ],
+      "time": "2026-12-13T18:02:44.632828+00:00"
     }
   ]
 }
