@@ -1,8 +1,8 @@
-# BIO-MIMIC X V6 Scientific Investment Committee — 2026-12-12T18:27:15.902227+00:00
+# BIO-MIMIC X V6 Scientific Investment Committee — 2026-12-13T17:51:22.240226+00:00
 
 **Scientific status:** PASS (not an efficacy claim)
 **Upstream provider failures:** 0
-**Organization replay SHA-256:** `db31e32e9b25063539229fafef52f3930edd818800969871041df3d0e15443b3`
+**Organization replay SHA-256:** `12f1987cf6a9e6a4d0a715cd01f204005aebc717ab2bd36664449d0d3070f5a2`
 
 ## Laboratory status
 - ONCO-X Lab: PASS · 35 papers · 0 candidates
@@ -11,9 +11,14 @@
 - METABOLIC-X Lab: PASS · 35 papers · 0 candidates
 - NEURO-X Lab: PASS · 35 papers · 0 candidates
 - PRESERVE-X Lab: PASS · 35 papers · 3 candidates
-- REGEN-X Lab: PASS · 35 papers · 4 candidates
+- REGEN-X Lab: PASS · 35 papers · 3 candidates
 
 ## Top portfolio
+### Acomys cahirinus — Committee 58/100
+- Labs: regeneration
+- Sources: 2 · mechanisms: extracellular matrix, fibrosis, regeneration
+- Challenge flags: correlation does not prove causation, developmental-stage confounding, fibrosis tradeoffs, human functional divergence remains possible, regeneration-vs-repair ambiguity
+
 ### Somniosus microcephalus — Committee 56/100
 - Labs: longevity
 - Sources: 3 · mechanisms: DNA repair, genome maintenance, proteostasis, senescence
@@ -23,16 +28,6 @@
 - Labs: regeneration
 - Sources: 3 · mechanisms: Wnt, regeneration
 - Challenge flags: correlation does not prove causation, developmental-stage confounding, fibrosis tradeoffs, human functional divergence remains possible, regeneration-vs-repair ambiguity
-
-### Acomys cahirinus — Committee 51/100
-- Labs: regeneration
-- Sources: 2 · mechanisms: extracellular matrix, fibrosis, regeneration
-- Challenge flags: correlation does not prove causation, developmental-stage confounding, fibrosis tradeoffs, human functional divergence remains possible, no gene symbol candidate, regeneration-vs-repair ambiguity
-
-### Cynops pyrrhogaster — Committee 49/100
-- Labs: regeneration
-- Sources: 3 · mechanisms: fibrosis, regeneration
-- Challenge flags: correlation does not prove causation, developmental-stage confounding, fibrosis tradeoffs, human functional divergence remains possible, regeneration-vs-repair ambiguity, taxonomy not annotation-supported
 
 ### Ambystoma mexicanum — Committee 49/100
 - Labs: regeneration
@@ -55,14 +50,13 @@
 - Challenge flags: correlation does not prove causation, cryoprotectant toxicity, human functional divergence remains possible, phenotype without extracted mechanism, reperfusion injury, whole-animal vs isolated-organ mismatch
 
 ## Research-credit allocation
-- Somniosus microcephalus: 14 credits
-- Danio rerio: 14 credits
-- Acomys cahirinus: 13 credits
-- Cynops pyrrhogaster: 13 credits
-- Ambystoma mexicanum: 13 credits
-- Drosophila melanogaster: 12 credits
-- Paracentrotus lividus: 12 credits
-- Caenorhabditis elegans: 9 credits
+- Acomys cahirinus: 17 credits
+- Somniosus microcephalus: 16 credits
+- Danio rerio: 16 credits
+- Ambystoma mexicanum: 14 credits
+- Drosophila melanogaster: 13 credits
+- Paracentrotus lividus: 13 credits
+- Caenorhabditis elegans: 11 credits
 
 ## Cross-lab challenge plan
 - immunology challenges cancer: Re-audit the top hypothesis using the challenger lab's confounders and require at least one falsifiable counter-test.
