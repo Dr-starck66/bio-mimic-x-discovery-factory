@@ -1,17 +1,25 @@
-# BIO-MIMIC X Daily Lab — 20261212T180935Z
+# BIO-MIMIC X Daily Lab — 20261213T173901Z
 
-**SHA-256:** `8e160617738b3932a95126db07aec5e64da64f9b9c0febed67d0f45c76168877`
+**SHA-256:** `18bcdff1acad3fd486c3532ed0d81386ef2c864cc2cbf562136707883c239e1b`
 
 ## Run
-- Tracks: organ_preservation, cancer_resistance, pain_neuro, longevity_dna
-- Papers: 60
+- Tracks: pain_neuro, cancer_resistance, regeneration, hypoxia_ischemia
+- Papers: 90
 - Novel candidates: 100
 - Verified candidates: 0
 - Plausible candidates: 0
-- Knowledge graph: 2662 nodes / 11141 edges
-- Mean Arbiter score: 29.23
+- Knowledge graph: 2711 nodes / 11352 edges
+- Mean Arbiter score: 31.27
 
 ## Top candidates
+### Future research — UNVERIFIED_CANDIDATE — Arbiter 48
+- Papers: 3 | citations signal: 0
+- Annotation support: False | Ensembl verified: False
+- Mechanisms: inflammation, ion channel, stem cell
+- Genes: GABA, II, KCC2, LDH, NKCC1, PF-, TRPV1
+- Sources: PMID:42864324, PMID:43095266, PMID:43136019
+- Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
+
 ### Increasing evidence — UNVERIFIED_CANDIDATE — Arbiter 48
 - Papers: 3 | citations signal: 0
 - Annotation support: False | Ensembl verified: False
@@ -26,14 +34,6 @@
 - Mechanisms: genome maintenance, immune, inflammation, mitochondria, senescence, telomere
 - Genes: AAV, AAV-, ADP-, CRISPR, EMP, EMT, EV, EV-
 - Sources: PMID:42923116, PMID:43026915, PMID:43087766
-- Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
-
-### Future research — UNVERIFIED_CANDIDATE — Arbiter 48
-- Papers: 3 | citations signal: 0
-- Annotation support: False | Ensembl verified: False
-- Mechanisms: inflammation, ion channel, stem cell
-- Genes: GABA, II, KCC2, LDH, NKCC1, PF-, TRPV1
-- Sources: PMID:42864324, PMID:43095266, PMID:43136019
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
 
 ### Tityus serrulatus — UNVERIFIED_CANDIDATE — Arbiter 45
@@ -60,21 +60,29 @@
 - Sources: PMID:41888060, PMID:43136019
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
 
-### Particular attention — UNVERIFIED_CANDIDATE — Arbiter 42
-- Papers: 2 | citations signal: 0
+### Despite the — UNVERIFIED_CANDIDATE — Arbiter 44
+- Papers: 2 | citations signal: 1
 - Annotation support: False | Ensembl verified: False
-- Mechanisms: angiogenesis, antioxidant, apoptosis, immune, inflammation, mitochondria, stem cell
-- Genes: L1, OXPHOS, STAT3-NF-
-- Sources: PMID:42938994, PMID:43169596
+- Mechanisms: DNA repair, immune, ion channel, p53
+- Genes: APOBEC-, CCNE1, CDKN2A, CNA, ESM, FDA-, FGFR1, ICOSLG
+- Sources: PMID:42164994, PMID:43085151
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
 
-### Its consequences — UNVERIFIED_CANDIDATE — Arbiter 42
-- Papers: 2 | citations signal: 0
+### Nitric oxide — UNVERIFIED_CANDIDATE — Arbiter 44
+- Papers: 2 | citations signal: 1
 - Annotation support: False | Ensembl verified: False
-- Mechanisms: genome maintenance, immune, inflammation, mitochondria, senescence, telomere
-- Genes: NOP2, NSUN2, NSUN5, NSUN6, SASP
-- Sources: PMID:42923116, PMID:42924611
+- Mechanisms: antioxidant, hypoxia, immune, oxidative stress
+- Genes: CRISPR, ERF-, ERF-VII, N-, VII
+- Sources: PMID:42734464, PMID:42836022
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
+
+### Ischemic heart — UNVERIFIED_CANDIDATE — Arbiter 44
+- Papers: 1 | citations signal: 0
+- Annotation support: True | Ensembl verified: False
+- Mechanisms: antioxidant, heat shock, immune, inflammation, mitochondria, oxidative stress
+- Genes: SGLT2
+- Sources: PMID:43092014
+- Morpheus: single-paper dependence, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
 
 ### Mechanisms and — UNVERIFIED_CANDIDATE — Arbiter 42
 - Papers: 2 | citations signal: 0
@@ -84,12 +92,12 @@
 - Sources: PMID:42352053, PMID:43141573
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
 
-### Although the — UNVERIFIED_CANDIDATE — Arbiter 42
+### Scorpion venom — UNVERIFIED_CANDIDATE — Arbiter 42
 - Papers: 2 | citations signal: 0
 - Annotation support: False | Ensembl verified: False
-- Mechanisms: DNA repair, genome maintenance, inflammation, oxidative stress
-- Genes: ADP-, DDR, PARP, R-
-- Sources: PMID:42646476, PMID:43035716
+- Mechanisms: antioxidant, fibrosis, immune, inflammation, ion channel, neuroprotection, oxidative stress
+- Genes: AI-, ALD, HBV, HCV, IND, M1, MASH, SVHRSP
+- Sources: PMID:42352053, PMID:42699082
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
 
 ### Within this — UNVERIFIED_CANDIDATE — Arbiter 42
@@ -98,12 +106,4 @@
 - Mechanisms: apoptosis, ion channel, mitochondria, stem cell
 - Genes: L1, OXPHOS
 - Sources: PMID:41745735, PMID:42938994
-- Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
-
-### Scorpion venom — UNVERIFIED_CANDIDATE — Arbiter 42
-- Papers: 2 | citations signal: 0
-- Annotation support: False | Ensembl verified: False
-- Mechanisms: antioxidant, fibrosis, immune, inflammation, ion channel, neuroprotection, oxidative stress
-- Genes: AI-, ALD, HBV, HCV, IND, M1, MASH, SVHRSP
-- Sources: PMID:42352053, PMID:42699082
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
