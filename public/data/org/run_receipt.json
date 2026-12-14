@@ -1,20 +1,30 @@
 {
   "allocations": [
     {
+      "committee_score": 64,
+      "labs": [
+        "longevity",
+        "preservation"
+      ],
+      "name": "Caenorhabditis elegans",
+      "research_credits": 17
+    },
+    {
       "committee_score": 58,
       "labs": [
         "regeneration"
       ],
       "name": "Acomys cahirinus",
-      "research_credits": 17
+      "research_credits": 16
     },
     {
-      "committee_score": 56,
+      "committee_score": 57,
       "labs": [
-        "longevity"
+        "longevity",
+        "preservation"
       ],
-      "name": "Somniosus microcephalus",
-      "research_credits": 16
+      "name": "Drosophila melanogaster",
+      "research_credits": 15
     },
     {
       "committee_score": 55,
@@ -22,7 +32,7 @@
         "regeneration"
       ],
       "name": "Danio rerio",
-      "research_credits": 16
+      "research_credits": 15
     },
     {
       "committee_score": 49,
@@ -30,14 +40,6 @@
         "regeneration"
       ],
       "name": "Ambystoma mexicanum",
-      "research_credits": 14
-    },
-    {
-      "committee_score": 45,
-      "labs": [
-        "preservation"
-      ],
-      "name": "Drosophila melanogaster",
       "research_credits": 13
     },
     {
@@ -46,15 +48,15 @@
         "preservation"
       ],
       "name": "Paracentrotus lividus",
-      "research_credits": 13
+      "research_credits": 12
     },
     {
-      "committee_score": 41,
+      "committee_score": 40,
       "labs": [
-        "preservation"
+        "longevity"
       ],
-      "name": "Caenorhabditis elegans",
-      "research_credits": 11
+      "name": "Pogonomyrmex occidentalis",
+      "research_credits": 12
     }
   ],
   "committee_rules": {
@@ -112,7 +114,7 @@
       "id": "cancer",
       "name": "ONCO-X Lab",
       "paper_count": 35,
-      "sha256": "5be1af6510aac474c971a3b5007018330a0e83e07e091a047933ff596985dc9a",
+      "sha256": "3ab028142299704ef845bb737cbcbb07601674b6d59ae663669da1b9f3428c7a",
       "status": "PASS"
     },
     {
@@ -120,31 +122,31 @@
       "id": "immunology",
       "name": "IMMUNO-X Lab",
       "paper_count": 35,
-      "sha256": "47fe123a15d4af0855eba639806298dda1228dab72263fa2a8c8335ee679716e",
+      "sha256": "a11281382600489ab27844815129a596e9be5bd41ed597c5bb6696cc6d2b9a64",
       "status": "PASS"
     },
     {
-      "candidate_count": 1,
+      "candidate_count": 3,
       "id": "longevity",
       "name": "LONGEVITY-X Lab",
       "paper_count": 35,
-      "sha256": "9c61e6cc099b615fc43e45f41561d5b3b36c64973736ec8a094706dfa84745eb",
-      "status": "PASS"
+      "sha256": "682447b9ec7f51a254b115b89dfb1f7e5de6bda4496e698efb18386a90918a32",
+      "status": "PARTIAL"
     },
     {
       "candidate_count": 0,
       "id": "metabolism",
       "name": "METABOLIC-X Lab",
-      "paper_count": 35,
-      "sha256": "fc2fb2791ce185b76ca762205bfc0d11e8fcad447199a3ed51f0fc872cb8cdc5",
-      "status": "PASS"
+      "paper_count": 0,
+      "sha256": "c42e00633c14bed2de1401d804e132df0098bc1feb5f5ac45e273719a9229bd1",
+      "status": "FAIL"
     },
     {
       "candidate_count": 0,
       "id": "neuro",
       "name": "NEURO-X Lab",
       "paper_count": 35,
-      "sha256": "91298db2fce3a5ab8ec1bd4fefe1badf7c9cdcc86416e59db249b9c6d9934879",
+      "sha256": "7fb2dcc21bcedea4241d27014f25ef2ae5c629bae35e7c93d7b5ff0f61b738e2",
       "status": "PASS"
     },
     {
@@ -152,7 +154,7 @@
       "id": "preservation",
       "name": "PRESERVE-X Lab",
       "paper_count": 35,
-      "sha256": "5a69cb3fd742b2e76ead900f0dc1592d13aeabdae368e44275759bffd48d2cae",
+      "sha256": "2a5707976733b7a0c7ba680a05ef6f7825c590af25f3e6fb080430fe219a170c",
       "status": "PASS"
     },
     {
@@ -160,11 +162,101 @@
       "id": "regeneration",
       "name": "REGEN-X Lab",
       "paper_count": 35,
-      "sha256": "a268ab603d9450578fd31e3eb68168160c1474371cf969aed9d007bbe7787533",
+      "sha256": "dfe9280dfbd11e6dbf019158c57edc592ff95954236908ca3e98aa7d1029470f",
       "status": "PASS"
     }
   ],
   "portfolio": [
+    {
+      "annotation_support": true,
+      "challenges": [
+        "body-size confounding",
+        "correlation does not prove causation",
+        "cryoprotectant toxicity",
+        "human functional divergence remains possible",
+        "lifespan data quality",
+        "phenotype without extracted mechanism",
+        "phylogeny confounding",
+        "reperfusion injury",
+        "whole-animal vs isolated-organ mismatch"
+      ],
+      "committee_score": 64,
+      "genes": [
+        "ABCD1",
+        "ACAA1",
+        "ACOX-3",
+        "ACOX1",
+        "AML12",
+        "AMPK",
+        "DAF-16-",
+        "DR",
+        "DR-",
+        "EGCG",
+        "EGCG-",
+        "EHHADH",
+        "ERK",
+        "HO-1",
+        "HSD17B4",
+        "IBP",
+        "IGF-1",
+        "JH",
+        "NF-",
+        "NHANES",
+        "NIH-",
+        "PEX19",
+        "USDA"
+      ],
+      "independent_source_count": 6,
+      "lab_count": 2,
+      "labs": [
+        "longevity",
+        "preservation"
+      ],
+      "mean_arbiter": 61.5,
+      "mechanisms": [
+        "autophagy",
+        "proteostasis"
+      ],
+      "name": "Caenorhabditis elegans",
+      "pmid_sources": [
+        "PMID:42169464",
+        "PMID:42208364",
+        "PMID:42578070",
+        "PMID:42948917",
+        "PMID:42971933",
+        "PMID:43029061"
+      ],
+      "source_count": 6,
+      "sources": [
+        "PMID:42169464",
+        "PMID:42208364",
+        "PMID:42578070",
+        "PMID:42948917",
+        "PMID:42971933",
+        "PMID:43029061"
+      ],
+      "taxon_proofs": [
+        {
+          "canonical_name": "Caenorhabditis elegans",
+          "kingdom": "Animalia",
+          "match_type": "EXACT",
+          "provider": "GBIF",
+          "rank": "SPECIES",
+          "status": "ACCEPTED",
+          "taxon_key": 2283683
+        },
+        {
+          "canonical_name": "Caenorhabditis elegans",
+          "kingdom": "Animalia",
+          "match_type": "EXACT",
+          "provider": "GBIF",
+          "rank": "SPECIES",
+          "status": "ACCEPTED",
+          "taxon_key": 2283683
+        }
+      ],
+      "taxon_verified": true
+    },
     {
       "annotation_support": true,
       "challenges": [
@@ -215,51 +307,73 @@
       "taxon_verified": true
     },
     {
-      "annotation_support": false,
+      "annotation_support": true,
       "challenges": [
         "body-size confounding",
         "correlation does not prove causation",
+        "cryoprotectant toxicity",
         "human functional divergence remains possible",
         "lifespan data quality",
-        "no gene symbol candidate",
+        "phenotype without extracted mechanism",
         "phylogeny confounding",
-        "taxonomy not annotation-supported"
+        "reperfusion injury",
+        "taxonomy not annotation-supported",
+        "whole-animal vs isolated-organ mismatch"
       ],
-      "committee_score": 56,
-      "genes": [],
-      "independent_source_count": 3,
-      "lab_count": 1,
+      "committee_score": 57,
+      "genes": [
+        "DR",
+        "DR-",
+        "IGF-1",
+        "NIH-",
+        "USDA"
+      ],
+      "independent_source_count": 6,
+      "lab_count": 2,
       "labs": [
-        "longevity"
+        "longevity",
+        "preservation"
       ],
-      "mean_arbiter": 55.0,
+      "mean_arbiter": 51.0,
       "mechanisms": [
-        "DNA repair",
-        "genome maintenance",
-        "proteostasis",
-        "senescence"
+        "autophagy"
       ],
-      "name": "Somniosus microcephalus",
+      "name": "Drosophila melanogaster",
       "pmid_sources": [
-        "PMID:41491153",
-        "PMID:42402335",
-        "PMID:42939468"
+        "PMID:42208364",
+        "PMID:42578070",
+        "PMID:42686794",
+        "PMID:42820823",
+        "PMID:42863534",
+        "PMID:42868151"
       ],
-      "source_count": 3,
+      "source_count": 6,
       "sources": [
-        "PMID:41491153",
-        "PMID:42402335",
-        "PMID:42939468"
+        "PMID:42208364",
+        "PMID:42578070",
+        "PMID:42686794",
+        "PMID:42820823",
+        "PMID:42863534",
+        "PMID:42868151"
       ],
       "taxon_proofs": [
         {
-          "canonical_name": "Somniosus microcephalus",
+          "canonical_name": "Drosophila melanogaster",
           "kingdom": "Animalia",
           "match_type": "EXACT",
           "provider": "GBIF",
           "rank": "SPECIES",
           "status": "ACCEPTED",
-          "taxon_key": 2421162
+          "taxon_key": 5073713
+        },
+        {
+          "canonical_name": "Drosophila melanogaster",
+          "kingdom": "Animalia",
+          "match_type": "EXACT",
+          "provider": "GBIF",
+          "rank": "SPECIES",
+          "status": "ACCEPTED",
+          "taxon_key": 5073713
         }
       ],
       "taxon_verified": true
@@ -387,53 +501,6 @@
       ],
       "mean_arbiter": 54.0,
       "mechanisms": [],
-      "name": "Drosophila melanogaster",
-      "pmid_sources": [
-        "PMID:42208364",
-        "PMID:42686794",
-        "PMID:42868151"
-      ],
-      "source_count": 3,
-      "sources": [
-        "PMID:42208364",
-        "PMID:42686794",
-        "PMID:42868151"
-      ],
-      "taxon_proofs": [
-        {
-          "canonical_name": "Drosophila melanogaster",
-          "kingdom": "Animalia",
-          "match_type": "EXACT",
-          "provider": "GBIF",
-          "rank": "SPECIES",
-          "status": "ACCEPTED",
-          "taxon_key": 5073713
-        }
-      ],
-      "taxon_verified": true
-    },
-    {
-      "annotation_support": true,
-      "challenges": [
-        "correlation does not prove causation",
-        "cryoprotectant toxicity",
-        "human functional divergence remains possible",
-        "phenotype without extracted mechanism",
-        "reperfusion injury",
-        "whole-animal vs isolated-organ mismatch"
-      ],
-      "committee_score": 45,
-      "genes": [
-        "NIH-",
-        "USDA"
-      ],
-      "independent_source_count": 3,
-      "lab_count": 1,
-      "labs": [
-        "preservation"
-      ],
-      "mean_arbiter": 54.0,
-      "mechanisms": [],
       "name": "Paracentrotus lividus",
       "pmid_sources": [
         "PMID:38622199",
@@ -462,53 +529,66 @@
     {
       "annotation_support": true,
       "challenges": [
+        "body-size confounding",
         "correlation does not prove causation",
-        "cryoprotectant toxicity",
         "human functional divergence remains possible",
-        "phenotype without extracted mechanism",
-        "reperfusion injury",
-        "whole-animal vs isolated-organ mismatch"
+        "lifespan data quality",
+        "no gene symbol candidate",
+        "phylogeny confounding",
+        "single-paper dependence"
       ],
-      "committee_score": 41,
-      "genes": [
-        "IBP",
-        "NIH-",
-        "USDA"
-      ],
-      "independent_source_count": 2,
+      "committee_score": 40,
+      "genes": [],
+      "independent_source_count": 1,
       "lab_count": 1,
       "labs": [
-        "preservation"
+        "longevity"
       ],
-      "mean_arbiter": 48.0,
-      "mechanisms": [],
-      "name": "Caenorhabditis elegans",
+      "mean_arbiter": 43.0,
+      "mechanisms": [
+        "senescence"
+      ],
+      "name": "Pogonomyrmex occidentalis",
       "pmid_sources": [
-        "PMID:42169464",
-        "PMID:42208364"
+        "PMID:43002670"
       ],
-      "source_count": 2,
+      "source_count": 1,
       "sources": [
-        "PMID:42169464",
-        "PMID:42208364"
+        "PMID:43002670"
       ],
       "taxon_proofs": [
         {
-          "canonical_name": "Caenorhabditis elegans",
+          "canonical_name": "Pogonomyrmex occidentalis",
           "kingdom": "Animalia",
           "match_type": "EXACT",
           "provider": "GBIF",
           "rank": "SPECIES",
           "status": "ACCEPTED",
-          "taxon_key": 2283683
+          "taxon_key": 1325380
         }
       ],
       "taxon_verified": true
     }
   ],
   "schema": "biomimic-v6-org-run-v1",
-  "sha256": "97932cbcd94f0858199a352784f2bccad609b85a33a9dced917e0eb75b45fae4",
-  "status": "PASS",
-  "time": "2026-12-13T17:56:51.119978+00:00",
-  "upstream_failures": []
+  "sha256": "7f7ff55dd65c1da42345abd44562b01688da92cc521e8c3b1e43760b69aa7981",
+  "status": "PARTIAL",
+  "time": "2026-12-14T19:26:33.092487+00:00",
+  "upstream_failures": [
+    {
+      "failures": [
+        "primary Europe PMC: The read operation timed out",
+        "fallback query used"
+      ],
+      "lab": "longevity",
+      "status": "PARTIAL"
+    },
+    {
+      "failures": [
+        "primary Europe PMC: The read operation timed out"
+      ],
+      "lab": "metabolism",
+      "status": "FAIL"
+    }
+  ]
 }
