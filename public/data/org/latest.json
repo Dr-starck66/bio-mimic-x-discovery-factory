@@ -9,19 +9,11 @@
       "research_credits": 17
     },
     {
-      "committee_score": 56,
+      "committee_score": 52,
       "labs": [
         "longevity"
       ],
       "name": "Somniosus microcephalus",
-      "research_credits": 16
-    },
-    {
-      "committee_score": 55,
-      "labs": [
-        "regeneration"
-      ],
-      "name": "Danio rerio",
       "research_credits": 16
     },
     {
@@ -30,7 +22,7 @@
         "regeneration"
       ],
       "name": "Ambystoma mexicanum",
-      "research_credits": 14
+      "research_credits": 15
     },
     {
       "committee_score": 45,
@@ -49,12 +41,20 @@
       "research_credits": 13
     },
     {
+      "committee_score": 45,
+      "labs": [
+        "regeneration"
+      ],
+      "name": "Danio rerio",
+      "research_credits": 13
+    },
+    {
       "committee_score": 41,
       "labs": [
         "preservation"
       ],
       "name": "Caenorhabditis elegans",
-      "research_credits": 11
+      "research_credits": 13
     }
   ],
   "committee_rules": {
@@ -112,7 +112,7 @@
       "id": "cancer",
       "name": "ONCO-X Lab",
       "paper_count": 35,
-      "sha256": "5be1af6510aac474c971a3b5007018330a0e83e07e091a047933ff596985dc9a",
+      "sha256": "878307ddc30e6f670e06aa6294e72d47c7247fd5aae872345dde6cfa99b4e52c",
       "status": "PASS"
     },
     {
@@ -120,7 +120,7 @@
       "id": "immunology",
       "name": "IMMUNO-X Lab",
       "paper_count": 35,
-      "sha256": "47fe123a15d4af0855eba639806298dda1228dab72263fa2a8c8335ee679716e",
+      "sha256": "03d744dc66efa323a5f287746dbe251fd70520d974c27316445d9d8092693100",
       "status": "PASS"
     },
     {
@@ -128,7 +128,7 @@
       "id": "longevity",
       "name": "LONGEVITY-X Lab",
       "paper_count": 35,
-      "sha256": "9c61e6cc099b615fc43e45f41561d5b3b36c64973736ec8a094706dfa84745eb",
+      "sha256": "0cb0deb5a09b48c667486c8657d3ee9f4f60018e0171287f3bfa25d46ea1488f",
       "status": "PASS"
     },
     {
@@ -136,7 +136,7 @@
       "id": "metabolism",
       "name": "METABOLIC-X Lab",
       "paper_count": 35,
-      "sha256": "fc2fb2791ce185b76ca762205bfc0d11e8fcad447199a3ed51f0fc872cb8cdc5",
+      "sha256": "bb57aea63a27e8356fe952e5da51fb8463f6b76dba9f9a50ef6cf8977eb4057a",
       "status": "PASS"
     },
     {
@@ -144,7 +144,7 @@
       "id": "neuro",
       "name": "NEURO-X Lab",
       "paper_count": 35,
-      "sha256": "91298db2fce3a5ab8ec1bd4fefe1badf7c9cdcc86416e59db249b9c6d9934879",
+      "sha256": "c211cd328c2e6386eacb0bbf93c0111299021b4ecd554589548e4a0bb8a78af7",
       "status": "PASS"
     },
     {
@@ -152,7 +152,7 @@
       "id": "preservation",
       "name": "PRESERVE-X Lab",
       "paper_count": 35,
-      "sha256": "5a69cb3fd742b2e76ead900f0dc1592d13aeabdae368e44275759bffd48d2cae",
+      "sha256": "0fcbf0482d7cc8f4cdabaf43d00abc80904a5ad0061ca2c290e5044640fe3462",
       "status": "PASS"
     },
     {
@@ -160,7 +160,7 @@
       "id": "regeneration",
       "name": "REGEN-X Lab",
       "paper_count": 35,
-      "sha256": "a268ab603d9450578fd31e3eb68168160c1474371cf969aed9d007bbe7787533",
+      "sha256": "5be4ad1a2171ca134a1b67afbef1ea65ec489fb1e6668b2491241fad61ba870b",
       "status": "PASS"
     }
   ],
@@ -225,14 +225,14 @@
         "phylogeny confounding",
         "taxonomy not annotation-supported"
       ],
-      "committee_score": 56,
+      "committee_score": 52,
       "genes": [],
-      "independent_source_count": 3,
+      "independent_source_count": 2,
       "lab_count": 1,
       "labs": [
         "longevity"
       ],
-      "mean_arbiter": 55.0,
+      "mean_arbiter": 51.0,
       "mechanisms": [
         "DNA repair",
         "genome maintenance",
@@ -241,13 +241,11 @@
       ],
       "name": "Somniosus microcephalus",
       "pmid_sources": [
-        "PMID:41491153",
         "PMID:42402335",
         "PMID:42939468"
       ],
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
-        "PMID:41491153",
         "PMID:42402335",
         "PMID:42939468"
       ],
@@ -260,58 +258,6 @@
           "rank": "SPECIES",
           "status": "ACCEPTED",
           "taxon_key": 2421162
-        }
-      ],
-      "taxon_verified": true
-    },
-    {
-      "annotation_support": true,
-      "challenges": [
-        "correlation does not prove causation",
-        "developmental-stage confounding",
-        "fibrosis tradeoffs",
-        "human functional divergence remains possible",
-        "regeneration-vs-repair ambiguity"
-      ],
-      "committee_score": 55,
-      "genes": [
-        "MAPK",
-        "NF-",
-        "OCTA",
-        "SD-OCT",
-        "VEGF"
-      ],
-      "independent_source_count": 3,
-      "lab_count": 1,
-      "labs": [
-        "regeneration"
-      ],
-      "mean_arbiter": 67.0,
-      "mechanisms": [
-        "Wnt",
-        "regeneration"
-      ],
-      "name": "Danio rerio",
-      "pmid_sources": [
-        "PMID:42690612",
-        "PMID:42755729",
-        "PMID:42859172"
-      ],
-      "source_count": 3,
-      "sources": [
-        "PMID:42690612",
-        "PMID:42755729",
-        "PMID:42859172"
-      ],
-      "taxon_proofs": [
-        {
-          "canonical_name": "Danio rerio",
-          "kingdom": "Animalia",
-          "match_type": "EXACT",
-          "provider": "GBIF",
-          "rank": "SPECIES",
-          "status": "ACCEPTED",
-          "taxon_key": 9797255
         }
       ],
       "taxon_verified": true
@@ -463,6 +409,55 @@
       "annotation_support": true,
       "challenges": [
         "correlation does not prove causation",
+        "developmental-stage confounding",
+        "fibrosis tradeoffs",
+        "human functional divergence remains possible",
+        "regeneration-vs-repair ambiguity",
+        "single-paper dependence"
+      ],
+      "committee_score": 45,
+      "genes": [
+        "MAPK",
+        "NF-",
+        "OCTA",
+        "SD-OCT",
+        "VEGF"
+      ],
+      "independent_source_count": 1,
+      "lab_count": 1,
+      "labs": [
+        "regeneration"
+      ],
+      "mean_arbiter": 49.0,
+      "mechanisms": [
+        "Wnt",
+        "regeneration"
+      ],
+      "name": "Danio rerio",
+      "pmid_sources": [
+        "PMID:42755729"
+      ],
+      "source_count": 1,
+      "sources": [
+        "PMID:42755729"
+      ],
+      "taxon_proofs": [
+        {
+          "canonical_name": "Danio rerio",
+          "kingdom": "Animalia",
+          "match_type": "EXACT",
+          "provider": "GBIF",
+          "rank": "SPECIES",
+          "status": "ACCEPTED",
+          "taxon_key": 9797255
+        }
+      ],
+      "taxon_verified": true
+    },
+    {
+      "annotation_support": true,
+      "challenges": [
+        "correlation does not prove causation",
         "cryoprotectant toxicity",
         "human functional divergence remains possible",
         "phenotype without extracted mechanism",
@@ -507,8 +502,8 @@
     }
   ],
   "schema": "biomimic-v6-org-run-v1",
-  "sha256": "97932cbcd94f0858199a352784f2bccad609b85a33a9dced917e0eb75b45fae4",
+  "sha256": "b53536103d696e8abae9d2c1a227f7b38b86f8c45c66d21704fd421d6f48a14c",
   "status": "PASS",
-  "time": "2026-12-13T17:56:51.119978+00:00",
+  "time": "2026-12-14T19:32:17.394623+00:00",
   "upstream_failures": []
 }

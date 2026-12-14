@@ -46,22 +46,6 @@
         "human perturbation does not reproduce direction of effect",
         "unacceptable toxicity or contradictory evidence"
       ],
-      "program_id": "PRG-5fdcf74e81"
-    },
-    {
-      "flags": [
-        "single-lab dependence",
-        "phylogeny confound",
-        "publication bias",
-        "correlation not causation",
-        "human functional divergence"
-      ],
-      "kill_criteria": [
-        "no reproducible phenotype",
-        "no conserved mechanism",
-        "human perturbation does not reproduce direction of effect",
-        "unacceptable toxicity or contradictory evidence"
-      ],
       "program_id": "PRG-2420f4dcfa"
     },
     {
@@ -101,7 +85,7 @@
   ],
   "benchmark": {
     "cross_lab_diversity": 0.3286,
-    "falsification_depth": 0.6667,
+    "falsification_depth": 0.675,
     "provenance_ratio": 0.5
   },
   "brick_usage": [
@@ -112,7 +96,7 @@
       "output_ref": "cycle_plan",
       "stage": "CONTROL",
       "status": "PASS",
-      "time": "2026-12-13T17:56:51.205090+00:00",
+      "time": "2026-12-14T19:32:17.474376+00:00",
       "value": 15
     },
     {
@@ -122,8 +106,8 @@
       "output_ref": "state/factory/programs.json",
       "stage": "PLAN",
       "status": "PASS",
-      "time": "2026-12-13T17:56:51.206494+00:00",
-      "value": 6
+      "time": "2026-12-14T19:32:17.475597+00:00",
+      "value": 5
     },
     {
       "brick_id": "aion-nexus",
@@ -132,8 +116,8 @@
       "output_ref": "mission_graphs",
       "stage": "PLAN",
       "status": "PASS",
-      "time": "2026-12-13T17:56:51.206552+00:00",
-      "value": 6
+      "time": "2026-12-14T19:32:17.475625+00:00",
+      "value": 5
     },
     {
       "brick_id": "data-fusion",
@@ -142,7 +126,7 @@
       "output_ref": "normalized_bundle",
       "stage": "OBSERVE",
       "status": "PASS",
-      "time": "2026-12-13T17:56:51.206563+00:00",
+      "time": "2026-12-14T19:32:17.475634+00:00",
       "value": 1.0
     },
     {
@@ -152,7 +136,7 @@
       "output_ref": "trusted_bundle",
       "stage": "OBSERVE",
       "status": "PASS",
-      "time": "2026-12-13T17:56:51.206568+00:00",
+      "time": "2026-12-14T19:32:17.475638+00:00",
       "value": 0
     },
     {
@@ -162,7 +146,7 @@
       "output_ref": "committee.portfolio",
       "stage": "DISCOVER",
       "status": "PASS",
-      "time": "2026-12-13T17:56:51.206570+00:00",
+      "time": "2026-12-14T19:32:17.475639+00:00",
       "value": 7
     },
     {
@@ -172,7 +156,7 @@
       "output_ref": "committee.allocations",
       "stage": "DECIDE",
       "status": "PASS",
-      "time": "2026-12-13T17:56:51.206574+00:00",
+      "time": "2026-12-14T19:32:17.475643+00:00",
       "value": 100
     },
     {
@@ -182,7 +166,7 @@
       "output_ref": "claim_ledger",
       "stage": "VERIFY",
       "status": "PASS",
-      "time": "2026-12-13T18:02:36.301870+00:00",
+      "time": "2026-12-14T19:34:44.076120+00:00",
       "value": 1.0
     },
     {
@@ -192,8 +176,8 @@
       "output_ref": "committee.portfolio",
       "stage": "EVALUATE",
       "status": "PASS",
-      "time": "2026-12-13T18:02:36.301899+00:00",
-      "value": 7.571
+      "time": "2026-12-14T19:34:44.076150+00:00",
+      "value": 6.429
     },
     {
       "brick_id": "morpheus",
@@ -202,8 +186,8 @@
       "output_ref": "morpheus_audits",
       "stage": "FALSIFY",
       "status": "PASS",
-      "time": "2026-12-13T18:02:36.303141+00:00",
-      "value": 5.333
+      "time": "2026-12-14T19:34:44.077105+00:00",
+      "value": 5.4
     },
     {
       "brick_id": "omega-causal",
@@ -212,8 +196,8 @@
       "output_ref": "causal_plans",
       "stage": "FALSIFY",
       "status": "PASS",
-      "time": "2026-12-13T18:02:36.303146+00:00",
-      "value": 6
+      "time": "2026-12-14T19:34:44.077109+00:00",
+      "value": 5
     },
     {
       "brick_id": "negative-kg",
@@ -222,18 +206,18 @@
       "output_ref": "negative_filter",
       "stage": "MEMORY",
       "status": "PASS",
-      "time": "2026-12-13T18:02:36.303149+00:00",
+      "time": "2026-12-14T19:34:44.077113+00:00",
       "value": 0
     },
     {
       "brick_id": "human-bridge",
-      "metric": "verified_human_translation_coverage",
+      "metric": "supported_claim_bridge_coverage",
       "name": "Human Bridge",
-      "output_ref": "human_translation_result",
+      "output_ref": "human_bridge_result",
       "stage": "TRANSLATE",
       "status": "PARTIAL",
-      "time": "2026-12-13T18:32:53.046839+00:00",
-      "value": 0.7143
+      "time": "2026-12-14T19:34:44.077117+00:00",
+      "value": 0.6667
     },
     {
       "brick_id": "experiment-forge",
@@ -242,8 +226,8 @@
       "output_ref": "experiments",
       "stage": "EXPERIMENT",
       "status": "PASS",
-      "time": "2026-12-13T18:02:36.303157+00:00",
-      "value": 6
+      "time": "2026-12-14T19:34:44.077120+00:00",
+      "value": 5
     },
     {
       "brick_id": "scientific-reasoning",
@@ -252,8 +236,8 @@
       "output_ref": "scientific_reasoning",
       "stage": "REASON",
       "status": "PASS",
-      "time": "2026-12-13T18:02:36.303163+00:00",
-      "value": 6
+      "time": "2026-12-14T19:34:44.077126+00:00",
+      "value": 5
     },
     {
       "brick_id": "hypothesis-engine",
@@ -262,8 +246,8 @@
       "output_ref": "scientific_reasoning",
       "stage": "REASON",
       "status": "PASS",
-      "time": "2026-12-13T18:02:36.303165+00:00",
-      "value": 18
+      "time": "2026-12-14T19:34:44.077128+00:00",
+      "value": 15
     },
     {
       "brick_id": "debate-engine",
@@ -272,8 +256,8 @@
       "output_ref": "scientific_reasoning",
       "stage": "FALSIFY",
       "status": "PASS",
-      "time": "2026-12-13T18:02:36.303168+00:00",
-      "value": 12
+      "time": "2026-12-14T19:34:44.077130+00:00",
+      "value": 10
     },
     {
       "brick_id": "experiment-planner",
@@ -282,8 +266,8 @@
       "output_ref": "scientific_reasoning",
       "stage": "EXPERIMENT",
       "status": "PASS",
-      "time": "2026-12-13T18:02:36.303170+00:00",
-      "value": 12
+      "time": "2026-12-14T19:34:44.077132+00:00",
+      "value": 10
     },
     {
       "brick_id": "ecosystem-mimic",
@@ -292,7 +276,7 @@
       "output_ref": "ecosystem_mimic",
       "stage": "REASON",
       "status": "PASS",
-      "time": "2026-12-13T18:02:44.632499+00:00",
+      "time": "2026-12-14T19:34:51.108755+00:00",
       "value": 18
     },
     {
@@ -302,8 +286,8 @@
       "output_ref": "benchmark",
       "stage": "BENCHMARK",
       "status": "PASS",
-      "time": "2026-12-13T18:02:44.632551+00:00",
-      "value": 1.4953
+      "time": "2026-12-14T19:34:51.108803+00:00",
+      "value": 1.5036
     },
     {
       "brick_id": "omega-foundry",
@@ -312,7 +296,7 @@
       "output_ref": "policy_variants",
       "stage": "IMPROVE",
       "status": "PASS",
-      "time": "2026-12-13T18:02:44.632803+00:00",
+      "time": "2026-12-14T19:34:51.109050+00:00",
       "value": 8
     },
     {
@@ -322,7 +306,7 @@
       "output_ref": "policy_gate",
       "stage": "IMPROVE",
       "status": "PASS",
-      "time": "2026-12-13T18:02:44.632827+00:00",
+      "time": "2026-12-14T19:34:51.109073+00:00",
       "value": 1
     },
     {
@@ -332,8 +316,8 @@
       "output_ref": "state/factory/long_term_memory.json",
       "stage": "MEMORY",
       "status": "PASS",
-      "time": "2026-12-13T18:02:44.699337+00:00",
-      "value": 13
+      "time": "2026-12-14T19:34:51.163915+00:00",
+      "value": 12
     },
     {
       "brick_id": "scientific-memory",
@@ -342,7 +326,7 @@
       "output_ref": "state/factory/scientific_reasoning_memory.json",
       "stage": "MEMORY",
       "status": "PASS",
-      "time": "2026-12-13T18:02:44.700627+00:00",
+      "time": "2026-12-14T19:34:51.165098+00:00",
       "value": 78
     },
     {
@@ -352,7 +336,7 @@
       "output_ref": "telemetry",
       "stage": "OBSERVE",
       "status": "PASS",
-      "time": "2026-12-13T18:02:44.700665+00:00",
+      "time": "2026-12-14T19:34:51.165131+00:00",
       "value": 1.0
     },
     {
@@ -362,36 +346,11 @@
       "output_ref": "validated_state",
       "stage": "OPERATE",
       "status": "PASS",
-      "time": "2026-12-13T18:02:44.700669+00:00",
+      "time": "2026-12-14T19:34:51.165135+00:00",
       "value": 1.0
     }
   ],
-  "bridge_refresh": {
-    "previous_cycle_sha256": "69bf4a4e5e73153138c1e656a8837a251cf8ddfae306c3dedf175f35c9eb7b32",
-    "status": "PARTIAL",
-    "strict_orthology_candidates": 5,
-    "strict_orthology_coverage_ratio": 0.7143,
-    "supported_claims": 7,
-    "time": "2026-12-13T18:32:53.046839+00:00",
-    "translation_coverage_ratio": 0.7143,
-    "translation_verified_candidates": 5
-  },
   "causal_plans": [
-    {
-      "association_only": true,
-      "counterfactual_tests": [
-        "compare a close species lacking the phenotype",
-        "perturb candidate mechanism and perform rescue",
-        "test same mechanism in an evolutionarily distant species with similar phenotype",
-        "test human orthologue/pathway in disease-relevant human cells"
-      ],
-      "uncertainty": {
-        "human_translation": 0.7,
-        "mechanistic": 0.3,
-        "publication_bias": 0.35,
-        "taxonomic": 0.55
-      }
-    },
     {
       "association_only": true,
       "counterfactual_tests": [
@@ -512,7 +471,7 @@
     {
       "claim": "Somniosus microcephalus is a replicated cross-species research candidate; this is not a human efficacy claim.",
       "genes": [],
-      "independent_source_count": 3,
+      "independent_source_count": 2,
       "labs": [
         "longevity"
       ],
@@ -523,13 +482,11 @@
         "senescence"
       ],
       "pmid_sources": [
-        "PMID:41491153",
         "PMID:42402335",
         "PMID:42939468"
       ],
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
-        "PMID:41491153",
         "PMID:42402335",
         "PMID:42939468"
       ],
@@ -544,49 +501,6 @@
           "rank": "SPECIES",
           "status": "ACCEPTED",
           "taxon_key": 2421162
-        }
-      ],
-      "taxon_verified": true
-    },
-    {
-      "claim": "Danio rerio is a replicated cross-species research candidate; this is not a human efficacy claim.",
-      "genes": [
-        "MAPK",
-        "NF-",
-        "OCTA",
-        "SD-OCT",
-        "VEGF"
-      ],
-      "independent_source_count": 3,
-      "labs": [
-        "regeneration"
-      ],
-      "mechanisms": [
-        "Wnt",
-        "regeneration"
-      ],
-      "pmid_sources": [
-        "PMID:42690612",
-        "PMID:42755729",
-        "PMID:42859172"
-      ],
-      "source_count": 3,
-      "sources": [
-        "PMID:42690612",
-        "PMID:42755729",
-        "PMID:42859172"
-      ],
-      "status": "SUPPORTED",
-      "subject": "Danio rerio",
-      "taxon_proofs": [
-        {
-          "canonical_name": "Danio rerio",
-          "kingdom": "Animalia",
-          "match_type": "EXACT",
-          "provider": "GBIF",
-          "rank": "SPECIES",
-          "status": "ACCEPTED",
-          "taxon_key": 9797255
         }
       ],
       "taxon_verified": true
@@ -310629,9 +310543,8 @@
         "unacceptable toxicity or contradictory evidence"
       ],
       "program_id": "PRG-4514111357",
-      "sha256": "44aad823187c1caa91c682c7cb3d455d11a4e3276380d90fff961401117be38c",
+      "sha256": "0d7a5cb80277395765f13bdb075c54afbce726437686e12831946611d69b9579",
       "sources": [
-        "PMID:41491153",
         "PMID:42402335",
         "PMID:42939468"
       ],
@@ -310643,36 +310556,6 @@
         "test human-relevant model only after conservation check"
       ],
       "subject": "Somniosus microcephalus"
-    },
-    {
-      "counterfactual_tests": [
-        "compare a close species lacking the phenotype",
-        "perturb candidate mechanism and perform rescue",
-        "test same mechanism in an evolutionarily distant species with similar phenotype",
-        "test human orthologue/pathway in disease-relevant human cells"
-      ],
-      "hypothesis": "A mechanism associated with Danio rerio may causally contribute to the target phenotype.",
-      "kill_criteria": [
-        "no reproducible phenotype",
-        "no conserved mechanism",
-        "human perturbation does not reproduce direction of effect",
-        "unacceptable toxicity or contradictory evidence"
-      ],
-      "program_id": "PRG-5fdcf74e81",
-      "sha256": "de110a252f78d418be5debd8d101120983840fcde210bbf54f019f0f37f23254",
-      "sources": [
-        "PMID:42690612",
-        "PMID:42755729",
-        "PMID:42859172"
-      ],
-      "steps": [
-        "replicate phenotype under controlled conditions",
-        "perturb candidate mechanism",
-        "perform rescue experiment",
-        "test evolutionarily close negative control",
-        "test human-relevant model only after conservation check"
-      ],
-      "subject": "Danio rerio"
     },
     {
       "counterfactual_tests": [
@@ -310765,8 +310648,8 @@
     }
   ],
   "human_bridge_result": {
-    "attempted_candidates": 7,
-    "bridged_candidates": 5,
+    "attempted_candidates": 6,
+    "bridged_candidates": 4,
     "bridges": [
       {
         "animal_ensembl_species": null,
@@ -310854,7 +310737,6 @@
           "Open Targets human target annotation"
         ],
         "source_claim_pmids": [
-          "PMID:41491153",
           "PMID:42402335",
           "PMID:42939468"
         ],
@@ -310893,204 +310775,6 @@
           },
           {
             "label": "Advanced Clinical",
-            "modality": "OC"
-          }
-        ],
-        "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-      },
-      {
-        "animal_ensembl_species": "danio_rerio",
-        "animal_gene": "VEGF",
-        "animal_species": "Danio rerio",
-        "clinical_efficacy_claim": false,
-        "human_biotype": "protein_coding",
-        "human_ensembl_id": "ENSG00000112715",
-        "human_name": "vascular endothelial growth factor A",
-        "human_symbol": "VEGFA",
-        "orthology": {
-          "ensembl_id": "ENSG00000112715",
-          "perc_id": 27.0886,
-          "perc_pos": 34.6835,
-          "protein_id": "ENSP00000500082",
-          "taxon_id": 9606
-        },
-        "source_chain": [
-          "replicated PMID claim",
-          "Europe PMC gene/protein annotation or claim gene",
-          "Ensembl Compara orthology",
-          "Open Targets human target annotation"
-        ],
-        "source_claim_pmids": [
-          "PMID:42690612",
-          "PMID:42755729",
-          "PMID:42859172"
-        ],
-        "tractability": [
-          {
-            "label": "Structure with Ligand",
-            "modality": "SM"
-          },
-          {
-            "label": "High-Quality Ligand",
-            "modality": "SM"
-          },
-          {
-            "label": "Med-Quality Pocket",
-            "modality": "SM"
-          },
-          {
-            "label": "Approved Drug",
-            "modality": "AB"
-          },
-          {
-            "label": "UniProt loc high conf",
-            "modality": "AB"
-          },
-          {
-            "label": "GO CC high conf",
-            "modality": "AB"
-          },
-          {
-            "label": "UniProt loc med conf",
-            "modality": "AB"
-          },
-          {
-            "label": "Small Molecule Binder",
-            "modality": "PR"
-          },
-          {
-            "label": "Approved Drug",
-            "modality": "OC"
-          }
-        ],
-        "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-      },
-      {
-        "animal_ensembl_species": "danio_rerio",
-        "animal_gene": "Bax",
-        "animal_species": "Danio rerio",
-        "clinical_efficacy_claim": false,
-        "human_biotype": "protein_coding",
-        "human_ensembl_id": "ENSG00000087088",
-        "human_name": "BCL2 associated X, apoptosis regulator",
-        "human_symbol": "BAX",
-        "orthology": {
-          "ensembl_id": "ENSG00000087088",
-          "perc_id": 49.4792,
-          "perc_pos": 70.3125,
-          "protein_id": "ENSP00000263262",
-          "taxon_id": 9606
-        },
-        "source_chain": [
-          "replicated PMID claim",
-          "Europe PMC gene/protein annotation or claim gene",
-          "Ensembl Compara orthology",
-          "Open Targets human target annotation"
-        ],
-        "source_claim_pmids": [
-          "PMID:42690612",
-          "PMID:42755729",
-          "PMID:42859172"
-        ],
-        "tractability": [
-          {
-            "label": "Structure with Ligand",
-            "modality": "SM"
-          },
-          {
-            "label": "High-Quality Ligand",
-            "modality": "SM"
-          },
-          {
-            "label": "UniProt SigP or TMHMM",
-            "modality": "AB"
-          },
-          {
-            "label": "UniProt Ubiquitination",
-            "modality": "PR"
-          },
-          {
-            "label": "Database Ubiquitination",
-            "modality": "PR"
-          },
-          {
-            "label": "Half-life Data",
-            "modality": "PR"
-          },
-          {
-            "label": "Small Molecule Binder",
-            "modality": "PR"
-          }
-        ],
-        "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-      },
-      {
-        "animal_ensembl_species": null,
-        "animal_gene": "O73682",
-        "animal_species": "Danio rerio",
-        "animal_uniprot": "O73682",
-        "clinical_efficacy_claim": false,
-        "human_biotype": "protein_coding",
-        "human_ensembl_id": "ENSG00000112715",
-        "human_name": "vascular endothelial growth factor A",
-        "human_symbol": "VEGFA",
-        "orthology": {
-          "distance": 52.0,
-          "human_canonicalid": "NP_001165095.1",
-          "human_omaid": "HUMAN84993",
-          "provider": "OMA",
-          "rel_type": "1:1",
-          "score": 964.219970703125
-        },
-        "source_chain": [
-          "replicated PMID claim",
-          "Europe PMC Gene_Proteins term extraction",
-          "UniProt exact-species gene/protein resolution",
-          "OMA source-protein species verification",
-          "OMA pairwise orthology to Homo sapiens",
-          "OMA human Ensembl xref",
-          "Open Targets human target annotation"
-        ],
-        "source_claim_pmids": [
-          "PMID:42690612",
-          "PMID:42755729",
-          "PMID:42859172"
-        ],
-        "tractability": [
-          {
-            "label": "Structure with Ligand",
-            "modality": "SM"
-          },
-          {
-            "label": "High-Quality Ligand",
-            "modality": "SM"
-          },
-          {
-            "label": "Med-Quality Pocket",
-            "modality": "SM"
-          },
-          {
-            "label": "Approved Drug",
-            "modality": "AB"
-          },
-          {
-            "label": "UniProt loc high conf",
-            "modality": "AB"
-          },
-          {
-            "label": "GO CC high conf",
-            "modality": "AB"
-          },
-          {
-            "label": "UniProt loc med conf",
-            "modality": "AB"
-          },
-          {
-            "label": "Small Molecule Binder",
-            "modality": "PR"
-          },
-          {
-            "label": "Approved Drug",
             "modality": "OC"
           }
         ],
@@ -311151,6 +310835,118 @@
           },
           {
             "label": "Database Ubiquitination",
+            "modality": "PR"
+          },
+          {
+            "label": "Small Molecule Binder",
+            "modality": "PR"
+          }
+        ],
+        "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
+      },
+      {
+        "animal_ensembl_species": null,
+        "animal_gene": "A0A0B4KEJ3",
+        "animal_species": "Drosophila melanogaster",
+        "animal_uniprot": "A0A0B4KEJ3",
+        "clinical_efficacy_claim": false,
+        "human_biotype": "protein_coding",
+        "human_ensembl_id": "ENSG00000198963",
+        "human_name": "RAR related orphan receptor B",
+        "human_symbol": "RORB",
+        "orthology": {
+          "distance": 95.0,
+          "human_canonicalid": "RORB_HUMAN",
+          "human_omaid": "HUMAN97300",
+          "provider": "OMA",
+          "rel_type": "1:n",
+          "score": 1128.6700439453125
+        },
+        "source_chain": [
+          "replicated PMID claim",
+          "Europe PMC Gene_Proteins term extraction",
+          "UniProt exact-species gene/protein resolution",
+          "OMA source-protein species verification",
+          "OMA pairwise orthology to Homo sapiens",
+          "OMA human Ensembl xref",
+          "Open Targets human target annotation"
+        ],
+        "source_claim_pmids": [
+          "PMID:42208364",
+          "PMID:42686794",
+          "PMID:42868151"
+        ],
+        "tractability": [
+          {
+            "label": "High-Quality Ligand",
+            "modality": "SM"
+          },
+          {
+            "label": "Druggable Family",
+            "modality": "SM"
+          },
+          {
+            "label": "Database Ubiquitination",
+            "modality": "PR"
+          },
+          {
+            "label": "Small Molecule Binder",
+            "modality": "PR"
+          }
+        ],
+        "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
+      },
+      {
+        "animal_ensembl_species": null,
+        "animal_gene": "Q94545",
+        "animal_species": "Drosophila melanogaster",
+        "animal_uniprot": "Q94545",
+        "clinical_efficacy_claim": false,
+        "human_biotype": "protein_coding",
+        "human_ensembl_id": "ENSG00000129691",
+        "human_name": "ASH2 like, histone lysine methyltransferase complex subunit",
+        "human_symbol": "ASH2L",
+        "orthology": {
+          "distance": 77.0,
+          "human_canonicalid": "ASH2L_HUMAN",
+          "human_omaid": "HUMAN93412",
+          "provider": "OMA",
+          "rel_type": "1:1",
+          "score": 1901.8900146484375
+        },
+        "source_chain": [
+          "replicated PMID claim",
+          "Europe PMC Gene_Proteins term extraction",
+          "UniProt exact-species gene/protein resolution",
+          "OMA source-protein species verification",
+          "OMA pairwise orthology to Homo sapiens",
+          "OMA human Ensembl xref",
+          "Open Targets human target annotation"
+        ],
+        "source_claim_pmids": [
+          "PMID:42208364",
+          "PMID:42686794",
+          "PMID:42868151"
+        ],
+        "tractability": [
+          {
+            "label": "Structure with Ligand",
+            "modality": "SM"
+          },
+          {
+            "label": "High-Quality Ligand",
+            "modality": "SM"
+          },
+          {
+            "label": "Human Protein Atlas loc",
+            "modality": "AB"
+          },
+          {
+            "label": "Database Ubiquitination",
+            "modality": "PR"
+          },
+          {
+            "label": "Half-life Data",
             "modality": "PR"
           },
           {
@@ -311414,69 +311210,60 @@
       },
       {
         "animal_ensembl_species": null,
-        "animal_gene": "daf-16",
-        "animal_ncbi_gene_id": "172981",
-        "animal_species": "Caenorhabditis elegans",
-        "animal_taxon_id": "6239",
+        "animal_gene": "WNT2",
+        "animal_species": "Paracentrotus lividus",
+        "animal_taxon_id": 7656,
         "bridge_evidence_pmids": [
-          "26635120",
-          "11747821"
+          "31479176"
         ],
-        "bridge_scope": "endogenous freeze-tolerance mechanism; independent of the exogenous ice-binding-protein intervention",
-        "bridge_seed_rationale": "Exact-species freeze-thaw genetics requires DAF-16 downstream of daf-2, while independent human-to-worm complementation work demonstrates that human FKHRL1/FOXO3 can partially replace DAF-16. This supports a conserved FOXO-family relationship without asserting one-to-one orthology or human clinical efficacy.",
+        "bridge_scope": "species-level strict orthology anchor only; the preservation/cryopreservation translation path remains the separate DMSO/trehalose functional bridge",
+        "bridge_seed_rationale": "Robert et al. 2019 explicitly identify a WNT2 ortholog in Paracentrotus lividus and report both Maximum Likelihood and Bayesian phylogenetic analyses with Homo sapiens WNT sequences included.",
         "clinical_efficacy_claim": false,
         "human_biotype": "protein_coding",
-        "human_ensembl_id": "ENSG00000118689",
-        "human_name": "forkhead box O3",
-        "human_symbol": "FOXO3",
+        "human_ensembl_id": "ENSG00000105989",
+        "human_name": "Wnt family member 2",
+        "human_symbol": "WNT2",
         "orthology": {
-          "functional_orthology_doi": "10.1016/S0960-9822(01)00595-4",
-          "functional_orthology_pmid": "11747821",
-          "human_paralog_context": [
-            "FOXO1",
-            "FOXO3",
-            "FOXO4"
+          "human_in_phylogeny": true,
+          "orthology_doi": "10.1002/dvg.23331",
+          "orthology_pmid": "31479176",
+          "paralog_discrimination": "Bilaterian WNT subfamilies were resolved; P. lividus WNT2 was highlighted inside the WNT2 subfamily while Homo sapiens WNT sequences were included in the same analyses.",
+          "phylogeny_methods": [
+            "unrooted Maximum Likelihood WNT-family phylogeny",
+            "unrooted Bayesian Inference WNT-family phylogeny"
           ],
-          "method": "exact-species genetics + cross-species functional complementation",
-          "provider": "Peer-reviewed functional orthology",
-          "relation": "one_to_many_functional_orthology",
-          "selected_human_target": "FOXO3",
-          "source_ncbi_gene_id": "172981"
+          "provider": "Peer-reviewed direct orthology",
+          "relation": "peer_reviewed_gene_family_orthology"
         },
         "source_chain": [
           "replicated exact-species research claim",
-          "NCBI Datasets exact Caenorhabditis elegans daf-16 gene",
-          "exact-species freeze-thaw genetics requiring DAF-16/FOXO",
-          "peer-reviewed human FKHRL1/FOXO3-to-DAF-16 functional complementation",
-          "Open Targets human FOXO3 target validation"
+          "peer-reviewed exact-species orthology paper",
+          "Maximum Likelihood + Bayesian gene-family phylogenies",
+          "Homo sapiens sequences included in the same orthology analysis",
+          "Open Targets human Ensembl target validation"
         ],
         "source_claim_pmids": [
-          "PMID:42169464",
-          "PMID:42208364"
+          "PMID:38622199",
+          "PMID:42208364",
+          "PMID:42738576"
         ],
         "tractability": [
-          {
-            "label": "Structure with Ligand",
-            "modality": "SM"
-          },
           {
             "label": "UniProt loc high conf",
             "modality": "AB"
           },
           {
-            "label": "UniProt Ubiquitination",
-            "modality": "PR"
+            "label": "GO CC high conf",
+            "modality": "AB"
           },
           {
-            "label": "Database Ubiquitination",
-            "modality": "PR"
+            "label": "UniProt SigP or TMHMM",
+            "modality": "AB"
           }
         ],
         "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
       }
     ],
-    "cached_bridged_candidates": 0,
-    "cached_subjects": [],
     "candidate_status": [
       {
         "bridges": 1,
@@ -311535,37 +311322,6 @@
         "validated_gene_candidates": []
       },
       {
-        "bridges": 3,
-        "candidate": "Danio rerio",
-        "direct_orthology_seed_records_checked": 0,
-        "direct_orthology_strict_bridges": 0,
-        "ensembl_species": "danio_rerio",
-        "functional_orthology_context_validated": 0,
-        "functional_orthology_evidence_validated": 0,
-        "functional_orthology_exact_genes": 0,
-        "functional_orthology_seed_records_checked": 0,
-        "functional_orthology_strict_bridges": 0,
-        "gene_candidates": 10,
-        "ncbi_exact_genes": 0,
-        "ncbi_human_orthologs": 0,
-        "ncbi_seed_genes_checked": 0,
-        "oma_species_matched": 1,
-        "oma_uniprots_checked": 10,
-        "orthodb_exact_genes": 0,
-        "orthodb_human_orthologs": 0,
-        "orthodb_seed_genes_checked": 0,
-        "phylogenetic_seed_records_checked": 0,
-        "phylogenetic_strict_bridges": 0,
-        "status": "BRIDGED",
-        "uniprot_annotation_candidates": 10,
-        "uniprot_candidates": 14,
-        "uniprot_species_gene_candidates": 4,
-        "validated_gene_candidates": [
-          "VEGF",
-          "Bax"
-        ]
-      },
-      {
         "bridges": 0,
         "candidate": "Ambystoma mexicanum",
         "direct_orthology_seed_records_checked": 0,
@@ -311594,7 +311350,7 @@
         "validated_gene_candidates": []
       },
       {
-        "bridges": 4,
+        "bridges": 6,
         "candidate": "Drosophila melanogaster",
         "direct_orthology_seed_records_checked": 0,
         "direct_orthology_strict_bridges": 0,
@@ -311608,7 +311364,7 @@
         "ncbi_exact_genes": 0,
         "ncbi_human_orthologs": 0,
         "ncbi_seed_genes_checked": 0,
-        "oma_species_matched": 6,
+        "oma_species_matched": 7,
         "oma_uniprots_checked": 10,
         "orthodb_exact_genes": 0,
         "orthodb_human_orthologs": 0,
@@ -311622,10 +311378,10 @@
         "validated_gene_candidates": []
       },
       {
-        "bridges": 0,
+        "bridges": 1,
         "candidate": "Paracentrotus lividus",
         "direct_orthology_seed_records_checked": 1,
-        "direct_orthology_strict_bridges": 0,
+        "direct_orthology_strict_bridges": 1,
         "ensembl_species": null,
         "functional_orthology_context_validated": 0,
         "functional_orthology_evidence_validated": 0,
@@ -311643,23 +311399,23 @@
         "orthodb_seed_genes_checked": 1,
         "phylogenetic_seed_records_checked": 0,
         "phylogenetic_strict_bridges": 0,
-        "status": "NO_SUPPORTED_ORTHOLOGY_PROVIDER_MATCH",
+        "status": "BRIDGED",
         "uniprot_annotation_candidates": 10,
         "uniprot_candidates": 10,
         "uniprot_species_gene_candidates": 0,
         "validated_gene_candidates": []
       },
       {
-        "bridges": 1,
+        "bridges": 0,
         "candidate": "Caenorhabditis elegans",
         "direct_orthology_seed_records_checked": 0,
         "direct_orthology_strict_bridges": 0,
         "ensembl_species": null,
         "functional_orthology_context_validated": 1,
-        "functional_orthology_evidence_validated": 1,
+        "functional_orthology_evidence_validated": 0,
         "functional_orthology_exact_genes": 1,
         "functional_orthology_seed_records_checked": 1,
-        "functional_orthology_strict_bridges": 1,
+        "functional_orthology_strict_bridges": 0,
         "gene_candidates": 10,
         "ncbi_exact_genes": 1,
         "ncbi_human_orthologs": 0,
@@ -311671,39 +311427,37 @@
         "orthodb_seed_genes_checked": 1,
         "phylogenetic_seed_records_checked": 0,
         "phylogenetic_strict_bridges": 0,
-        "status": "BRIDGED",
+        "status": "NO_VALIDATED_ORTHOLOGUE",
         "uniprot_annotation_candidates": 10,
         "uniprot_candidates": 14,
         "uniprot_species_gene_candidates": 4,
         "validated_gene_candidates": []
       }
     ],
-    "coverage_ratio": 0.7143,
-    "direct_orthology_hits": 0,
-    "ensembl_orthologue_hits": 2,
+    "coverage_ratio": 0.6667,
+    "direct_orthology_hits": 1,
+    "ensembl_orthologue_hits": 0,
     "errors": [],
-    "functional_orthology_hits": 1,
-    "live_bridged_candidates": 5,
+    "functional_orthology_hits": 0,
     "ncbi_orthologue_hits": 1,
-    "oma_orthologue_hits": 5,
+    "oma_orthologue_hits": 6,
     "open_targets_hits": 9,
     "orthodb_orthologue_hits": 1,
-    "orthologue_hits": 10,
+    "orthologue_hits": 9,
     "phylogenetic_orthologue_hits": 0,
     "provider_status": {
-      "Ensembl homology": "PASS",
+      "Ensembl homology": "PARTIAL",
       "Ensembl species": "PASS",
       "Europe PMC annotations": "PASS",
-      "Last-known-good cache": "IDLE",
       "NCBI Ortholog": "PASS",
       "OMA orthology": "PASS",
       "Open Targets": "PASS",
       "OrthoDB v12": "PASS",
-      "Peer-reviewed direct orthology": "PARTIAL",
-      "Peer-reviewed functional orthology": "PASS",
+      "Peer-reviewed direct orthology": "PASS",
+      "Peer-reviewed functional orthology": "PARTIAL",
       "Peer-reviewed phylogenetic orthology": "PARTIAL"
     },
-    "resolved_species": 1,
+    "resolved_species": 0,
     "status": "PARTIAL"
   },
   "human_translation": [
@@ -311768,83 +311522,13 @@
           "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
         }
       ],
-      "claim_pmids": [
-        "PMID:41732917",
-        "PMID:43176526"
+      "remaining": [
+        "disease-specific human evidence",
+        "causal perturbation",
+        "toxicity check"
       ],
-      "remaining": [],
       "status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED",
-      "subject": "Acomys cahirinus",
-      "translation_path": {
-        "bridges": [
-          {
-            "animal_ensembl_species": null,
-            "animal_gene": "IL10",
-            "animal_orthodb_gene_id": "10068_0:001eb9",
-            "animal_species": "Acomys cahirinus",
-            "bridge_evidence_pmids": [
-              "31141508",
-              "32849592"
-            ],
-            "bridge_seed_rationale": "Acomys cahirinus regenerative wound healing shows strongly elevated Il10; published cross-species comparison reports substantial peptide similarity to human IL-10.",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000136634",
-            "human_name": "interleukin 10",
-            "human_symbol": "IL10",
-            "orthology": {
-              "clade_id": 33208,
-              "human_gene_id": "9606_0:0009a3",
-              "provider": "OrthoDB v12",
-              "source_assembly": "GCA_004027535.1",
-              "source_gene_id": "10068_0:001eb9"
-            },
-            "source_chain": [
-              "replicated PMID species claim",
-              "literature-backed exact-species mechanism seed",
-              "OrthoDB exact species + gene resolution",
-              "OrthoDB ortholog to Homo sapiens",
-              "Open Targets human Ensembl target validation"
-            ],
-            "source_claim_pmids": [
-              "PMID:41732917",
-              "PMID:43176526"
-            ],
-            "tractability": [
-              {
-                "label": "Med-Quality Pocket",
-                "modality": "SM"
-              },
-              {
-                "label": "Advanced Clinical",
-                "modality": "AB"
-              },
-              {
-                "label": "GO CC high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt loc med conf",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt SigP or TMHMM",
-                "modality": "AB"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          }
-        ],
-        "clinical_efficacy_claim": false,
-        "path_type": "STRICT_ORTHOLOGY_TARGET",
-        "source_chain": [
-          "provider-verified animal-to-human orthology",
-          "Open Targets human target validation"
-        ],
-        "status": "VERIFIED",
-        "strict_bridge_count": 1,
-        "subject": "Acomys cahirinus"
-      }
+      "subject": "Acomys cahirinus"
     },
     {
       "animal_claim_not_promoted_to_human_efficacy": true,
@@ -311878,7 +311562,6 @@
             "Open Targets human target annotation"
           ],
           "source_claim_pmids": [
-            "PMID:41491153",
             "PMID:42402335",
             "PMID:42939468"
           ],
@@ -311923,536 +311606,26 @@
           "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
         }
       ],
-      "claim_pmids": [
-        "PMID:41491153",
-        "PMID:42402335",
-        "PMID:42939468"
+      "remaining": [
+        "disease-specific human evidence",
+        "causal perturbation",
+        "toxicity check"
       ],
-      "remaining": [],
       "status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED",
-      "subject": "Somniosus microcephalus",
-      "translation_path": {
-        "bridges": [
-          {
-            "animal_ensembl_species": null,
-            "animal_gene": "tp53",
-            "animal_ncbi_gene_id": "147091098",
-            "animal_species": "Somniosus microcephalus",
-            "bridge_evidence_pmids": [
-              "42402335"
-            ],
-            "bridge_seed_rationale": "Greenland shark longevity review summarizes genomic evidence of structural variation in tumor suppressor p53 in the context of genome maintenance and extreme longevity.",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000141510",
-            "human_name": "tumor protein p53",
-            "human_symbol": "TP53",
-            "orthology": {
-              "human_ncbi_gene_id": "7157",
-              "method": "NCBI Ortholog",
-              "provider": "NCBI Ortholog",
-              "source_tax_id": "191813"
-            },
-            "source_chain": [
-              "replicated PMID species claim",
-              "literature-backed exact-species mechanism seed",
-              "NCBI Datasets exact species + gene resolution",
-              "NCBI Ortholog to Homo sapiens",
-              "NCBI human Ensembl Gene ID",
-              "Open Targets human target annotation"
-            ],
-            "source_claim_pmids": [
-              "PMID:41491153",
-              "PMID:42402335",
-              "PMID:42939468"
-            ],
-            "tractability": [
-              {
-                "label": "Advanced Clinical",
-                "modality": "SM"
-              },
-              {
-                "label": "Structure with Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "Med-Quality Pocket",
-                "modality": "SM"
-              },
-              {
-                "label": "Druggable Family",
-                "modality": "SM"
-              },
-              {
-                "label": "UniProt Ubiquitination",
-                "modality": "PR"
-              },
-              {
-                "label": "Database Ubiquitination",
-                "modality": "PR"
-              },
-              {
-                "label": "Small Molecule Binder",
-                "modality": "PR"
-              },
-              {
-                "label": "Advanced Clinical",
-                "modality": "OC"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          }
-        ],
-        "clinical_efficacy_claim": false,
-        "path_type": "STRICT_ORTHOLOGY_TARGET",
-        "source_chain": [
-          "provider-verified animal-to-human orthology",
-          "Open Targets human target validation"
-        ],
-        "status": "VERIFIED",
-        "strict_bridge_count": 1,
-        "subject": "Somniosus microcephalus"
-      }
-    },
-    {
-      "animal_claim_not_promoted_to_human_efficacy": true,
-      "bridges": [
-        {
-          "animal_ensembl_species": "danio_rerio",
-          "animal_gene": "VEGF",
-          "animal_species": "Danio rerio",
-          "clinical_efficacy_claim": false,
-          "human_biotype": "protein_coding",
-          "human_ensembl_id": "ENSG00000112715",
-          "human_name": "vascular endothelial growth factor A",
-          "human_symbol": "VEGFA",
-          "orthology": {
-            "ensembl_id": "ENSG00000112715",
-            "perc_id": 27.0886,
-            "perc_pos": 34.6835,
-            "protein_id": "ENSP00000500082",
-            "taxon_id": 9606
-          },
-          "source_chain": [
-            "replicated PMID claim",
-            "Europe PMC gene/protein annotation or claim gene",
-            "Ensembl Compara orthology",
-            "Open Targets human target annotation"
-          ],
-          "source_claim_pmids": [
-            "PMID:42690612",
-            "PMID:42755729",
-            "PMID:42859172"
-          ],
-          "tractability": [
-            {
-              "label": "Structure with Ligand",
-              "modality": "SM"
-            },
-            {
-              "label": "High-Quality Ligand",
-              "modality": "SM"
-            },
-            {
-              "label": "Med-Quality Pocket",
-              "modality": "SM"
-            },
-            {
-              "label": "Approved Drug",
-              "modality": "AB"
-            },
-            {
-              "label": "UniProt loc high conf",
-              "modality": "AB"
-            },
-            {
-              "label": "GO CC high conf",
-              "modality": "AB"
-            },
-            {
-              "label": "UniProt loc med conf",
-              "modality": "AB"
-            },
-            {
-              "label": "Small Molecule Binder",
-              "modality": "PR"
-            },
-            {
-              "label": "Approved Drug",
-              "modality": "OC"
-            }
-          ],
-          "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-        },
-        {
-          "animal_ensembl_species": "danio_rerio",
-          "animal_gene": "Bax",
-          "animal_species": "Danio rerio",
-          "clinical_efficacy_claim": false,
-          "human_biotype": "protein_coding",
-          "human_ensembl_id": "ENSG00000087088",
-          "human_name": "BCL2 associated X, apoptosis regulator",
-          "human_symbol": "BAX",
-          "orthology": {
-            "ensembl_id": "ENSG00000087088",
-            "perc_id": 49.4792,
-            "perc_pos": 70.3125,
-            "protein_id": "ENSP00000263262",
-            "taxon_id": 9606
-          },
-          "source_chain": [
-            "replicated PMID claim",
-            "Europe PMC gene/protein annotation or claim gene",
-            "Ensembl Compara orthology",
-            "Open Targets human target annotation"
-          ],
-          "source_claim_pmids": [
-            "PMID:42690612",
-            "PMID:42755729",
-            "PMID:42859172"
-          ],
-          "tractability": [
-            {
-              "label": "Structure with Ligand",
-              "modality": "SM"
-            },
-            {
-              "label": "High-Quality Ligand",
-              "modality": "SM"
-            },
-            {
-              "label": "UniProt SigP or TMHMM",
-              "modality": "AB"
-            },
-            {
-              "label": "UniProt Ubiquitination",
-              "modality": "PR"
-            },
-            {
-              "label": "Database Ubiquitination",
-              "modality": "PR"
-            },
-            {
-              "label": "Half-life Data",
-              "modality": "PR"
-            },
-            {
-              "label": "Small Molecule Binder",
-              "modality": "PR"
-            }
-          ],
-          "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-        },
-        {
-          "animal_ensembl_species": null,
-          "animal_gene": "O73682",
-          "animal_species": "Danio rerio",
-          "animal_uniprot": "O73682",
-          "clinical_efficacy_claim": false,
-          "human_biotype": "protein_coding",
-          "human_ensembl_id": "ENSG00000112715",
-          "human_name": "vascular endothelial growth factor A",
-          "human_symbol": "VEGFA",
-          "orthology": {
-            "distance": 52.0,
-            "human_canonicalid": "NP_001165095.1",
-            "human_omaid": "HUMAN84993",
-            "provider": "OMA",
-            "rel_type": "1:1",
-            "score": 964.219970703125
-          },
-          "source_chain": [
-            "replicated PMID claim",
-            "Europe PMC Gene_Proteins term extraction",
-            "UniProt exact-species gene/protein resolution",
-            "OMA source-protein species verification",
-            "OMA pairwise orthology to Homo sapiens",
-            "OMA human Ensembl xref",
-            "Open Targets human target annotation"
-          ],
-          "source_claim_pmids": [
-            "PMID:42690612",
-            "PMID:42755729",
-            "PMID:42859172"
-          ],
-          "tractability": [
-            {
-              "label": "Structure with Ligand",
-              "modality": "SM"
-            },
-            {
-              "label": "High-Quality Ligand",
-              "modality": "SM"
-            },
-            {
-              "label": "Med-Quality Pocket",
-              "modality": "SM"
-            },
-            {
-              "label": "Approved Drug",
-              "modality": "AB"
-            },
-            {
-              "label": "UniProt loc high conf",
-              "modality": "AB"
-            },
-            {
-              "label": "GO CC high conf",
-              "modality": "AB"
-            },
-            {
-              "label": "UniProt loc med conf",
-              "modality": "AB"
-            },
-            {
-              "label": "Small Molecule Binder",
-              "modality": "PR"
-            },
-            {
-              "label": "Approved Drug",
-              "modality": "OC"
-            }
-          ],
-          "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-        }
-      ],
-      "claim_pmids": [
-        "PMID:42690612",
-        "PMID:42755729",
-        "PMID:42859172"
-      ],
-      "remaining": [],
-      "status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED",
-      "subject": "Danio rerio",
-      "translation_path": {
-        "bridges": [
-          {
-            "animal_ensembl_species": "danio_rerio",
-            "animal_gene": "VEGF",
-            "animal_species": "Danio rerio",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000112715",
-            "human_name": "vascular endothelial growth factor A",
-            "human_symbol": "VEGFA",
-            "orthology": {
-              "ensembl_id": "ENSG00000112715",
-              "perc_id": 27.0886,
-              "perc_pos": 34.6835,
-              "protein_id": "ENSP00000500082",
-              "taxon_id": 9606
-            },
-            "source_chain": [
-              "replicated PMID claim",
-              "Europe PMC gene/protein annotation or claim gene",
-              "Ensembl Compara orthology",
-              "Open Targets human target annotation"
-            ],
-            "source_claim_pmids": [
-              "PMID:42690612",
-              "PMID:42755729",
-              "PMID:42859172"
-            ],
-            "tractability": [
-              {
-                "label": "Structure with Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "Med-Quality Pocket",
-                "modality": "SM"
-              },
-              {
-                "label": "Approved Drug",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt loc high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "GO CC high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt loc med conf",
-                "modality": "AB"
-              },
-              {
-                "label": "Small Molecule Binder",
-                "modality": "PR"
-              },
-              {
-                "label": "Approved Drug",
-                "modality": "OC"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          },
-          {
-            "animal_ensembl_species": "danio_rerio",
-            "animal_gene": "Bax",
-            "animal_species": "Danio rerio",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000087088",
-            "human_name": "BCL2 associated X, apoptosis regulator",
-            "human_symbol": "BAX",
-            "orthology": {
-              "ensembl_id": "ENSG00000087088",
-              "perc_id": 49.4792,
-              "perc_pos": 70.3125,
-              "protein_id": "ENSP00000263262",
-              "taxon_id": 9606
-            },
-            "source_chain": [
-              "replicated PMID claim",
-              "Europe PMC gene/protein annotation or claim gene",
-              "Ensembl Compara orthology",
-              "Open Targets human target annotation"
-            ],
-            "source_claim_pmids": [
-              "PMID:42690612",
-              "PMID:42755729",
-              "PMID:42859172"
-            ],
-            "tractability": [
-              {
-                "label": "Structure with Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "UniProt SigP or TMHMM",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt Ubiquitination",
-                "modality": "PR"
-              },
-              {
-                "label": "Database Ubiquitination",
-                "modality": "PR"
-              },
-              {
-                "label": "Half-life Data",
-                "modality": "PR"
-              },
-              {
-                "label": "Small Molecule Binder",
-                "modality": "PR"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          },
-          {
-            "animal_ensembl_species": null,
-            "animal_gene": "O73682",
-            "animal_species": "Danio rerio",
-            "animal_uniprot": "O73682",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000112715",
-            "human_name": "vascular endothelial growth factor A",
-            "human_symbol": "VEGFA",
-            "orthology": {
-              "distance": 52.0,
-              "human_canonicalid": "NP_001165095.1",
-              "human_omaid": "HUMAN84993",
-              "provider": "OMA",
-              "rel_type": "1:1",
-              "score": 964.219970703125
-            },
-            "source_chain": [
-              "replicated PMID claim",
-              "Europe PMC Gene_Proteins term extraction",
-              "UniProt exact-species gene/protein resolution",
-              "OMA source-protein species verification",
-              "OMA pairwise orthology to Homo sapiens",
-              "OMA human Ensembl xref",
-              "Open Targets human target annotation"
-            ],
-            "source_claim_pmids": [
-              "PMID:42690612",
-              "PMID:42755729",
-              "PMID:42859172"
-            ],
-            "tractability": [
-              {
-                "label": "Structure with Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "Med-Quality Pocket",
-                "modality": "SM"
-              },
-              {
-                "label": "Approved Drug",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt loc high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "GO CC high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt loc med conf",
-                "modality": "AB"
-              },
-              {
-                "label": "Small Molecule Binder",
-                "modality": "PR"
-              },
-              {
-                "label": "Approved Drug",
-                "modality": "OC"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          }
-        ],
-        "clinical_efficacy_claim": false,
-        "path_type": "STRICT_ORTHOLOGY_TARGET",
-        "source_chain": [
-          "provider-verified animal-to-human orthology",
-          "Open Targets human target validation"
-        ],
-        "status": "VERIFIED",
-        "strict_bridge_count": 3,
-        "subject": "Danio rerio"
-      }
+      "subject": "Somniosus microcephalus"
     },
     {
       "animal_claim_not_promoted_to_human_efficacy": true,
       "bridges": [],
-      "claim_pmids": [
-        "PMID:42731061",
-        "PMID:43007699"
-      ],
-      "remaining": [
-        "provider-verified orthology or a separately typed evidence-backed translation path"
+      "required": [
+        "Ensembl-resolvable species",
+        "verified human orthologue",
+        "Open Targets target context",
+        "causal perturbation",
+        "toxicity check"
       ],
       "status": "UNVERIFIED_HUMAN_BRIDGE",
-      "subject": "Ambystoma mexicanum",
-      "translation_path": null
+      "subject": "Ambystoma mexicanum"
     },
     {
       "animal_claim_not_promoted_to_human_efficacy": true,
@@ -312512,6 +311685,118 @@
             },
             {
               "label": "Database Ubiquitination",
+              "modality": "PR"
+            },
+            {
+              "label": "Small Molecule Binder",
+              "modality": "PR"
+            }
+          ],
+          "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
+        },
+        {
+          "animal_ensembl_species": null,
+          "animal_gene": "A0A0B4KEJ3",
+          "animal_species": "Drosophila melanogaster",
+          "animal_uniprot": "A0A0B4KEJ3",
+          "clinical_efficacy_claim": false,
+          "human_biotype": "protein_coding",
+          "human_ensembl_id": "ENSG00000198963",
+          "human_name": "RAR related orphan receptor B",
+          "human_symbol": "RORB",
+          "orthology": {
+            "distance": 95.0,
+            "human_canonicalid": "RORB_HUMAN",
+            "human_omaid": "HUMAN97300",
+            "provider": "OMA",
+            "rel_type": "1:n",
+            "score": 1128.6700439453125
+          },
+          "source_chain": [
+            "replicated PMID claim",
+            "Europe PMC Gene_Proteins term extraction",
+            "UniProt exact-species gene/protein resolution",
+            "OMA source-protein species verification",
+            "OMA pairwise orthology to Homo sapiens",
+            "OMA human Ensembl xref",
+            "Open Targets human target annotation"
+          ],
+          "source_claim_pmids": [
+            "PMID:42208364",
+            "PMID:42686794",
+            "PMID:42868151"
+          ],
+          "tractability": [
+            {
+              "label": "High-Quality Ligand",
+              "modality": "SM"
+            },
+            {
+              "label": "Druggable Family",
+              "modality": "SM"
+            },
+            {
+              "label": "Database Ubiquitination",
+              "modality": "PR"
+            },
+            {
+              "label": "Small Molecule Binder",
+              "modality": "PR"
+            }
+          ],
+          "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
+        },
+        {
+          "animal_ensembl_species": null,
+          "animal_gene": "Q94545",
+          "animal_species": "Drosophila melanogaster",
+          "animal_uniprot": "Q94545",
+          "clinical_efficacy_claim": false,
+          "human_biotype": "protein_coding",
+          "human_ensembl_id": "ENSG00000129691",
+          "human_name": "ASH2 like, histone lysine methyltransferase complex subunit",
+          "human_symbol": "ASH2L",
+          "orthology": {
+            "distance": 77.0,
+            "human_canonicalid": "ASH2L_HUMAN",
+            "human_omaid": "HUMAN93412",
+            "provider": "OMA",
+            "rel_type": "1:1",
+            "score": 1901.8900146484375
+          },
+          "source_chain": [
+            "replicated PMID claim",
+            "Europe PMC Gene_Proteins term extraction",
+            "UniProt exact-species gene/protein resolution",
+            "OMA source-protein species verification",
+            "OMA pairwise orthology to Homo sapiens",
+            "OMA human Ensembl xref",
+            "Open Targets human target annotation"
+          ],
+          "source_claim_pmids": [
+            "PMID:42208364",
+            "PMID:42686794",
+            "PMID:42868151"
+          ],
+          "tractability": [
+            {
+              "label": "Structure with Ligand",
+              "modality": "SM"
+            },
+            {
+              "label": "High-Quality Ligand",
+              "modality": "SM"
+            },
+            {
+              "label": "Human Protein Atlas loc",
+              "modality": "AB"
+            },
+            {
+              "label": "Database Ubiquitination",
+              "modality": "PR"
+            },
+            {
+              "label": "Half-life Data",
               "modality": "PR"
             },
             {
@@ -312774,1342 +312059,82 @@
           "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
         }
       ],
-      "claim_pmids": [
-        "PMID:42208364",
-        "PMID:42686794",
-        "PMID:42868151"
-      ],
-      "remaining": [],
-      "status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED",
-      "subject": "Drosophila melanogaster",
-      "translation_path": {
-        "bridges": [
-          {
-            "animal_ensembl_species": null,
-            "animal_gene": "A0A0B4KEJ3",
-            "animal_species": "Drosophila melanogaster",
-            "animal_uniprot": "A0A0B4KEJ3",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000069667",
-            "human_name": "RAR related orphan receptor A",
-            "human_symbol": "RORA",
-            "orthology": {
-              "distance": 102.0,
-              "human_canonicalid": "RORA_HUMAN",
-              "human_omaid": "HUMAN23449",
-              "provider": "OMA",
-              "rel_type": "1:n",
-              "score": 1061.47998046875
-            },
-            "source_chain": [
-              "replicated PMID claim",
-              "Europe PMC Gene_Proteins term extraction",
-              "UniProt exact-species gene/protein resolution",
-              "OMA source-protein species verification",
-              "OMA pairwise orthology to Homo sapiens",
-              "OMA human Ensembl xref",
-              "Open Targets human target annotation"
-            ],
-            "source_claim_pmids": [
-              "PMID:42208364",
-              "PMID:42686794",
-              "PMID:42868151"
-            ],
-            "tractability": [
-              {
-                "label": "Structure with Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "Med-Quality Pocket",
-                "modality": "SM"
-              },
-              {
-                "label": "Druggable Family",
-                "modality": "SM"
-              },
-              {
-                "label": "UniProt Ubiquitination",
-                "modality": "PR"
-              },
-              {
-                "label": "Database Ubiquitination",
-                "modality": "PR"
-              },
-              {
-                "label": "Small Molecule Binder",
-                "modality": "PR"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          },
-          {
-            "animal_ensembl_species": null,
-            "animal_gene": "P04412",
-            "animal_species": "Drosophila melanogaster",
-            "animal_uniprot": "P04412",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000141736",
-            "human_name": "erb-b2 receptor tyrosine kinase 2",
-            "human_symbol": "ERBB2",
-            "orthology": {
-              "distance": 99.0,
-              "human_canonicalid": "ERBB2_HUMAN",
-              "human_omaid": "HUMAN33374",
-              "provider": "OMA",
-              "rel_type": "1:n",
-              "score": 2635.64990234375
-            },
-            "source_chain": [
-              "replicated PMID claim",
-              "Europe PMC Gene_Proteins term extraction",
-              "UniProt exact-species gene/protein resolution",
-              "OMA source-protein species verification",
-              "OMA pairwise orthology to Homo sapiens",
-              "OMA human Ensembl xref",
-              "Open Targets human target annotation"
-            ],
-            "source_claim_pmids": [
-              "PMID:42208364",
-              "PMID:42686794",
-              "PMID:42868151"
-            ],
-            "tractability": [
-              {
-                "label": "Approved Drug",
-                "modality": "SM"
-              },
-              {
-                "label": "Structure with Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Pocket",
-                "modality": "SM"
-              },
-              {
-                "label": "Druggable Family",
-                "modality": "SM"
-              },
-              {
-                "label": "Approved Drug",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt loc high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "GO CC high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt SigP or TMHMM",
-                "modality": "AB"
-              },
-              {
-                "label": "Human Protein Atlas loc",
-                "modality": "AB"
-              },
-              {
-                "label": "Literature",
-                "modality": "PR"
-              },
-              {
-                "label": "Database Ubiquitination",
-                "modality": "PR"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          },
-          {
-            "animal_ensembl_species": null,
-            "animal_gene": "P04412",
-            "animal_species": "Drosophila melanogaster",
-            "animal_uniprot": "P04412",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000178568",
-            "human_name": "erb-b2 receptor tyrosine kinase 4",
-            "human_symbol": "ERBB4",
-            "orthology": {
-              "distance": 92.0,
-              "human_canonicalid": "ERBB4_HUMAN",
-              "human_omaid": "HUMAN66728",
-              "provider": "OMA",
-              "rel_type": "1:n",
-              "score": 3124.550048828125
-            },
-            "source_chain": [
-              "replicated PMID claim",
-              "Europe PMC Gene_Proteins term extraction",
-              "UniProt exact-species gene/protein resolution",
-              "OMA source-protein species verification",
-              "OMA pairwise orthology to Homo sapiens",
-              "OMA human Ensembl xref",
-              "Open Targets human target annotation"
-            ],
-            "source_claim_pmids": [
-              "PMID:42208364",
-              "PMID:42686794",
-              "PMID:42868151"
-            ],
-            "tractability": [
-              {
-                "label": "Approved Drug",
-                "modality": "SM"
-              },
-              {
-                "label": "Structure with Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Pocket",
-                "modality": "SM"
-              },
-              {
-                "label": "Druggable Family",
-                "modality": "SM"
-              },
-              {
-                "label": "UniProt loc high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "GO CC high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt SigP or TMHMM",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt Ubiquitination",
-                "modality": "PR"
-              },
-              {
-                "label": "Database Ubiquitination",
-                "modality": "PR"
-              },
-              {
-                "label": "Half-life Data",
-                "modality": "PR"
-              },
-              {
-                "label": "Small Molecule Binder",
-                "modality": "PR"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          },
-          {
-            "animal_ensembl_species": null,
-            "animal_gene": "P04412",
-            "animal_species": "Drosophila melanogaster",
-            "animal_uniprot": "P04412",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000146648",
-            "human_name": "epidermal growth factor receptor",
-            "human_symbol": "EGFR",
-            "orthology": {
-              "distance": 90.0,
-              "human_canonicalid": "EGFR_HUMAN",
-              "human_omaid": "HUMAN89021",
-              "provider": "OMA",
-              "rel_type": "1:n",
-              "score": 3084.7900390625
-            },
-            "source_chain": [
-              "replicated PMID claim",
-              "Europe PMC Gene_Proteins term extraction",
-              "UniProt exact-species gene/protein resolution",
-              "OMA source-protein species verification",
-              "OMA pairwise orthology to Homo sapiens",
-              "OMA human Ensembl xref",
-              "Open Targets human target annotation"
-            ],
-            "source_claim_pmids": [
-              "PMID:42208364",
-              "PMID:42686794",
-              "PMID:42868151"
-            ],
-            "tractability": [
-              {
-                "label": "Approved Drug",
-                "modality": "SM"
-              },
-              {
-                "label": "Structure with Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Pocket",
-                "modality": "SM"
-              },
-              {
-                "label": "Druggable Family",
-                "modality": "SM"
-              },
-              {
-                "label": "Approved Drug",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt loc high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "GO CC high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt loc med conf",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt SigP or TMHMM",
-                "modality": "AB"
-              },
-              {
-                "label": "Human Protein Atlas loc",
-                "modality": "AB"
-              },
-              {
-                "label": "Literature",
-                "modality": "PR"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          }
-        ],
-        "clinical_efficacy_claim": false,
-        "path_type": "STRICT_ORTHOLOGY_TARGET",
-        "source_chain": [
-          "provider-verified animal-to-human orthology",
-          "Open Targets human target validation"
-        ],
-        "status": "VERIFIED",
-        "strict_bridge_count": 4,
-        "subject": "Drosophila melanogaster"
-      }
-    },
-    {
-      "animal_claim_not_promoted_to_human_efficacy": true,
-      "bridges": [],
-      "claim_pmids": [
-        "PMID:38622199",
-        "PMID:42208364",
-        "PMID:42738576"
-      ],
       "remaining": [
-        "provider-verified orthology or a separately typed evidence-backed translation path"
+        "disease-specific human evidence",
+        "causal perturbation",
+        "toxicity check"
       ],
-      "status": "UNVERIFIED_HUMAN_BRIDGE",
-      "subject": "Paracentrotus lividus",
-      "translation_path": null
+      "status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED",
+      "subject": "Drosophila melanogaster"
     },
     {
       "animal_claim_not_promoted_to_human_efficacy": true,
       "bridges": [
         {
           "animal_ensembl_species": null,
-          "animal_gene": "daf-16",
-          "animal_ncbi_gene_id": "172981",
-          "animal_species": "Caenorhabditis elegans",
-          "animal_taxon_id": "6239",
+          "animal_gene": "WNT2",
+          "animal_species": "Paracentrotus lividus",
+          "animal_taxon_id": 7656,
           "bridge_evidence_pmids": [
-            "26635120",
-            "11747821"
+            "31479176"
           ],
-          "bridge_scope": "endogenous freeze-tolerance mechanism; independent of the exogenous ice-binding-protein intervention",
-          "bridge_seed_rationale": "Exact-species freeze-thaw genetics requires DAF-16 downstream of daf-2, while independent human-to-worm complementation work demonstrates that human FKHRL1/FOXO3 can partially replace DAF-16. This supports a conserved FOXO-family relationship without asserting one-to-one orthology or human clinical efficacy.",
+          "bridge_scope": "species-level strict orthology anchor only; the preservation/cryopreservation translation path remains the separate DMSO/trehalose functional bridge",
+          "bridge_seed_rationale": "Robert et al. 2019 explicitly identify a WNT2 ortholog in Paracentrotus lividus and report both Maximum Likelihood and Bayesian phylogenetic analyses with Homo sapiens WNT sequences included.",
           "clinical_efficacy_claim": false,
           "human_biotype": "protein_coding",
-          "human_ensembl_id": "ENSG00000118689",
-          "human_name": "forkhead box O3",
-          "human_symbol": "FOXO3",
+          "human_ensembl_id": "ENSG00000105989",
+          "human_name": "Wnt family member 2",
+          "human_symbol": "WNT2",
           "orthology": {
-            "functional_orthology_doi": "10.1016/S0960-9822(01)00595-4",
-            "functional_orthology_pmid": "11747821",
-            "human_paralog_context": [
-              "FOXO1",
-              "FOXO3",
-              "FOXO4"
+            "human_in_phylogeny": true,
+            "orthology_doi": "10.1002/dvg.23331",
+            "orthology_pmid": "31479176",
+            "paralog_discrimination": "Bilaterian WNT subfamilies were resolved; P. lividus WNT2 was highlighted inside the WNT2 subfamily while Homo sapiens WNT sequences were included in the same analyses.",
+            "phylogeny_methods": [
+              "unrooted Maximum Likelihood WNT-family phylogeny",
+              "unrooted Bayesian Inference WNT-family phylogeny"
             ],
-            "method": "exact-species genetics + cross-species functional complementation",
-            "provider": "Peer-reviewed functional orthology",
-            "relation": "one_to_many_functional_orthology",
-            "selected_human_target": "FOXO3",
-            "source_ncbi_gene_id": "172981"
+            "provider": "Peer-reviewed direct orthology",
+            "relation": "peer_reviewed_gene_family_orthology"
           },
           "source_chain": [
             "replicated exact-species research claim",
-            "NCBI Datasets exact Caenorhabditis elegans daf-16 gene",
-            "exact-species freeze-thaw genetics requiring DAF-16/FOXO",
-            "peer-reviewed human FKHRL1/FOXO3-to-DAF-16 functional complementation",
-            "Open Targets human FOXO3 target validation"
+            "peer-reviewed exact-species orthology paper",
+            "Maximum Likelihood + Bayesian gene-family phylogenies",
+            "Homo sapiens sequences included in the same orthology analysis",
+            "Open Targets human Ensembl target validation"
           ],
           "source_claim_pmids": [
-            "PMID:42169464",
-            "PMID:42208364"
+            "PMID:38622199",
+            "PMID:42208364",
+            "PMID:42738576"
           ],
           "tractability": [
-            {
-              "label": "Structure with Ligand",
-              "modality": "SM"
-            },
             {
               "label": "UniProt loc high conf",
               "modality": "AB"
             },
             {
-              "label": "UniProt Ubiquitination",
-              "modality": "PR"
+              "label": "GO CC high conf",
+              "modality": "AB"
             },
             {
-              "label": "Database Ubiquitination",
-              "modality": "PR"
+              "label": "UniProt SigP or TMHMM",
+              "modality": "AB"
             }
           ],
           "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
         }
       ],
-      "claim_pmids": [
-        "PMID:42169464",
-        "PMID:42208364"
+      "remaining": [
+        "disease-specific human evidence",
+        "causal perturbation",
+        "toxicity check"
       ],
-      "remaining": [],
       "status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED",
-      "subject": "Caenorhabditis elegans",
-      "translation_path": {
-        "bridges": [
-          {
-            "animal_ensembl_species": null,
-            "animal_gene": "daf-16",
-            "animal_ncbi_gene_id": "172981",
-            "animal_species": "Caenorhabditis elegans",
-            "animal_taxon_id": "6239",
-            "bridge_evidence_pmids": [
-              "26635120",
-              "11747821"
-            ],
-            "bridge_scope": "endogenous freeze-tolerance mechanism; independent of the exogenous ice-binding-protein intervention",
-            "bridge_seed_rationale": "Exact-species freeze-thaw genetics requires DAF-16 downstream of daf-2, while independent human-to-worm complementation work demonstrates that human FKHRL1/FOXO3 can partially replace DAF-16. This supports a conserved FOXO-family relationship without asserting one-to-one orthology or human clinical efficacy.",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000118689",
-            "human_name": "forkhead box O3",
-            "human_symbol": "FOXO3",
-            "orthology": {
-              "functional_orthology_doi": "10.1016/S0960-9822(01)00595-4",
-              "functional_orthology_pmid": "11747821",
-              "human_paralog_context": [
-                "FOXO1",
-                "FOXO3",
-                "FOXO4"
-              ],
-              "method": "exact-species genetics + cross-species functional complementation",
-              "provider": "Peer-reviewed functional orthology",
-              "relation": "one_to_many_functional_orthology",
-              "selected_human_target": "FOXO3",
-              "source_ncbi_gene_id": "172981"
-            },
-            "source_chain": [
-              "replicated exact-species research claim",
-              "NCBI Datasets exact Caenorhabditis elegans daf-16 gene",
-              "exact-species freeze-thaw genetics requiring DAF-16/FOXO",
-              "peer-reviewed human FKHRL1/FOXO3-to-DAF-16 functional complementation",
-              "Open Targets human FOXO3 target validation"
-            ],
-            "source_claim_pmids": [
-              "PMID:42169464",
-              "PMID:42208364"
-            ],
-            "tractability": [
-              {
-                "label": "Structure with Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "UniProt loc high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt Ubiquitination",
-                "modality": "PR"
-              },
-              {
-                "label": "Database Ubiquitination",
-                "modality": "PR"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          }
-        ],
-        "clinical_efficacy_claim": false,
-        "path_type": "STRICT_ORTHOLOGY_TARGET",
-        "source_chain": [
-          "provider-verified animal-to-human orthology",
-          "Open Targets human target validation"
-        ],
-        "status": "VERIFIED",
-        "strict_bridge_count": 1,
-        "subject": "Caenorhabditis elegans"
-      }
+      "subject": "Paracentrotus lividus"
     }
   ],
-  "human_translation_result": {
-    "attempted_candidates": 7,
-    "candidate_status": [
-      {
-        "candidate": "Acomys cahirinus",
-        "path_type": "STRICT_ORTHOLOGY_TARGET",
-        "status": "VERIFIED"
-      },
-      {
-        "candidate": "Somniosus microcephalus",
-        "path_type": "STRICT_ORTHOLOGY_TARGET",
-        "status": "VERIFIED"
-      },
-      {
-        "candidate": "Danio rerio",
-        "path_type": "STRICT_ORTHOLOGY_TARGET",
-        "status": "VERIFIED"
-      },
-      {
-        "candidate": "Ambystoma mexicanum",
-        "path_type": null,
-        "status": "NO_TRANSLATION_PATH"
-      },
-      {
-        "candidate": "Drosophila melanogaster",
-        "path_type": "STRICT_ORTHOLOGY_TARGET",
-        "status": "VERIFIED"
-      },
-      {
-        "candidate": "Paracentrotus lividus",
-        "path_type": "FUNCTIONAL_CRYOPRESERVATION_INTERVENTION",
-        "reason": "PMID 39309363 unavailable",
-        "status": "UNVERIFIED"
-      },
-      {
-        "candidate": "Caenorhabditis elegans",
-        "path_type": "STRICT_ORTHOLOGY_TARGET",
-        "status": "VERIFIED"
-      }
-    ],
-    "errors": [
-      {
-        "candidate": "Ambystoma mexicanum",
-        "error": "no typed fallback translation seed"
-      },
-      {
-        "candidate": "Paracentrotus lividus",
-        "error": "PMID 39309363 unavailable"
-      }
-    ],
-    "fallback_verified_candidates": 0,
-    "path_type_counts": {
-      "STRICT_ORTHOLOGY_TARGET": 5
-    },
-    "paths": [
-      {
-        "bridges": [
-          {
-            "animal_ensembl_species": null,
-            "animal_gene": "IL10",
-            "animal_orthodb_gene_id": "10068_0:001eb9",
-            "animal_species": "Acomys cahirinus",
-            "bridge_evidence_pmids": [
-              "31141508",
-              "32849592"
-            ],
-            "bridge_seed_rationale": "Acomys cahirinus regenerative wound healing shows strongly elevated Il10; published cross-species comparison reports substantial peptide similarity to human IL-10.",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000136634",
-            "human_name": "interleukin 10",
-            "human_symbol": "IL10",
-            "orthology": {
-              "clade_id": 33208,
-              "human_gene_id": "9606_0:0009a3",
-              "provider": "OrthoDB v12",
-              "source_assembly": "GCA_004027535.1",
-              "source_gene_id": "10068_0:001eb9"
-            },
-            "source_chain": [
-              "replicated PMID species claim",
-              "literature-backed exact-species mechanism seed",
-              "OrthoDB exact species + gene resolution",
-              "OrthoDB ortholog to Homo sapiens",
-              "Open Targets human Ensembl target validation"
-            ],
-            "source_claim_pmids": [
-              "PMID:41732917",
-              "PMID:43176526"
-            ],
-            "tractability": [
-              {
-                "label": "Med-Quality Pocket",
-                "modality": "SM"
-              },
-              {
-                "label": "Advanced Clinical",
-                "modality": "AB"
-              },
-              {
-                "label": "GO CC high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt loc med conf",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt SigP or TMHMM",
-                "modality": "AB"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          }
-        ],
-        "clinical_efficacy_claim": false,
-        "path_type": "STRICT_ORTHOLOGY_TARGET",
-        "source_chain": [
-          "provider-verified animal-to-human orthology",
-          "Open Targets human target validation"
-        ],
-        "status": "VERIFIED",
-        "strict_bridge_count": 1,
-        "subject": "Acomys cahirinus"
-      },
-      {
-        "bridges": [
-          {
-            "animal_ensembl_species": null,
-            "animal_gene": "tp53",
-            "animal_ncbi_gene_id": "147091098",
-            "animal_species": "Somniosus microcephalus",
-            "bridge_evidence_pmids": [
-              "42402335"
-            ],
-            "bridge_seed_rationale": "Greenland shark longevity review summarizes genomic evidence of structural variation in tumor suppressor p53 in the context of genome maintenance and extreme longevity.",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000141510",
-            "human_name": "tumor protein p53",
-            "human_symbol": "TP53",
-            "orthology": {
-              "human_ncbi_gene_id": "7157",
-              "method": "NCBI Ortholog",
-              "provider": "NCBI Ortholog",
-              "source_tax_id": "191813"
-            },
-            "source_chain": [
-              "replicated PMID species claim",
-              "literature-backed exact-species mechanism seed",
-              "NCBI Datasets exact species + gene resolution",
-              "NCBI Ortholog to Homo sapiens",
-              "NCBI human Ensembl Gene ID",
-              "Open Targets human target annotation"
-            ],
-            "source_claim_pmids": [
-              "PMID:41491153",
-              "PMID:42402335",
-              "PMID:42939468"
-            ],
-            "tractability": [
-              {
-                "label": "Advanced Clinical",
-                "modality": "SM"
-              },
-              {
-                "label": "Structure with Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "Med-Quality Pocket",
-                "modality": "SM"
-              },
-              {
-                "label": "Druggable Family",
-                "modality": "SM"
-              },
-              {
-                "label": "UniProt Ubiquitination",
-                "modality": "PR"
-              },
-              {
-                "label": "Database Ubiquitination",
-                "modality": "PR"
-              },
-              {
-                "label": "Small Molecule Binder",
-                "modality": "PR"
-              },
-              {
-                "label": "Advanced Clinical",
-                "modality": "OC"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          }
-        ],
-        "clinical_efficacy_claim": false,
-        "path_type": "STRICT_ORTHOLOGY_TARGET",
-        "source_chain": [
-          "provider-verified animal-to-human orthology",
-          "Open Targets human target validation"
-        ],
-        "status": "VERIFIED",
-        "strict_bridge_count": 1,
-        "subject": "Somniosus microcephalus"
-      },
-      {
-        "bridges": [
-          {
-            "animal_ensembl_species": "danio_rerio",
-            "animal_gene": "VEGF",
-            "animal_species": "Danio rerio",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000112715",
-            "human_name": "vascular endothelial growth factor A",
-            "human_symbol": "VEGFA",
-            "orthology": {
-              "ensembl_id": "ENSG00000112715",
-              "perc_id": 27.0886,
-              "perc_pos": 34.6835,
-              "protein_id": "ENSP00000500082",
-              "taxon_id": 9606
-            },
-            "source_chain": [
-              "replicated PMID claim",
-              "Europe PMC gene/protein annotation or claim gene",
-              "Ensembl Compara orthology",
-              "Open Targets human target annotation"
-            ],
-            "source_claim_pmids": [
-              "PMID:42690612",
-              "PMID:42755729",
-              "PMID:42859172"
-            ],
-            "tractability": [
-              {
-                "label": "Structure with Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "Med-Quality Pocket",
-                "modality": "SM"
-              },
-              {
-                "label": "Approved Drug",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt loc high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "GO CC high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt loc med conf",
-                "modality": "AB"
-              },
-              {
-                "label": "Small Molecule Binder",
-                "modality": "PR"
-              },
-              {
-                "label": "Approved Drug",
-                "modality": "OC"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          },
-          {
-            "animal_ensembl_species": "danio_rerio",
-            "animal_gene": "Bax",
-            "animal_species": "Danio rerio",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000087088",
-            "human_name": "BCL2 associated X, apoptosis regulator",
-            "human_symbol": "BAX",
-            "orthology": {
-              "ensembl_id": "ENSG00000087088",
-              "perc_id": 49.4792,
-              "perc_pos": 70.3125,
-              "protein_id": "ENSP00000263262",
-              "taxon_id": 9606
-            },
-            "source_chain": [
-              "replicated PMID claim",
-              "Europe PMC gene/protein annotation or claim gene",
-              "Ensembl Compara orthology",
-              "Open Targets human target annotation"
-            ],
-            "source_claim_pmids": [
-              "PMID:42690612",
-              "PMID:42755729",
-              "PMID:42859172"
-            ],
-            "tractability": [
-              {
-                "label": "Structure with Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "UniProt SigP or TMHMM",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt Ubiquitination",
-                "modality": "PR"
-              },
-              {
-                "label": "Database Ubiquitination",
-                "modality": "PR"
-              },
-              {
-                "label": "Half-life Data",
-                "modality": "PR"
-              },
-              {
-                "label": "Small Molecule Binder",
-                "modality": "PR"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          },
-          {
-            "animal_ensembl_species": null,
-            "animal_gene": "O73682",
-            "animal_species": "Danio rerio",
-            "animal_uniprot": "O73682",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000112715",
-            "human_name": "vascular endothelial growth factor A",
-            "human_symbol": "VEGFA",
-            "orthology": {
-              "distance": 52.0,
-              "human_canonicalid": "NP_001165095.1",
-              "human_omaid": "HUMAN84993",
-              "provider": "OMA",
-              "rel_type": "1:1",
-              "score": 964.219970703125
-            },
-            "source_chain": [
-              "replicated PMID claim",
-              "Europe PMC Gene_Proteins term extraction",
-              "UniProt exact-species gene/protein resolution",
-              "OMA source-protein species verification",
-              "OMA pairwise orthology to Homo sapiens",
-              "OMA human Ensembl xref",
-              "Open Targets human target annotation"
-            ],
-            "source_claim_pmids": [
-              "PMID:42690612",
-              "PMID:42755729",
-              "PMID:42859172"
-            ],
-            "tractability": [
-              {
-                "label": "Structure with Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "Med-Quality Pocket",
-                "modality": "SM"
-              },
-              {
-                "label": "Approved Drug",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt loc high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "GO CC high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt loc med conf",
-                "modality": "AB"
-              },
-              {
-                "label": "Small Molecule Binder",
-                "modality": "PR"
-              },
-              {
-                "label": "Approved Drug",
-                "modality": "OC"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          }
-        ],
-        "clinical_efficacy_claim": false,
-        "path_type": "STRICT_ORTHOLOGY_TARGET",
-        "source_chain": [
-          "provider-verified animal-to-human orthology",
-          "Open Targets human target validation"
-        ],
-        "status": "VERIFIED",
-        "strict_bridge_count": 3,
-        "subject": "Danio rerio"
-      },
-      {
-        "bridges": [
-          {
-            "animal_ensembl_species": null,
-            "animal_gene": "A0A0B4KEJ3",
-            "animal_species": "Drosophila melanogaster",
-            "animal_uniprot": "A0A0B4KEJ3",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000069667",
-            "human_name": "RAR related orphan receptor A",
-            "human_symbol": "RORA",
-            "orthology": {
-              "distance": 102.0,
-              "human_canonicalid": "RORA_HUMAN",
-              "human_omaid": "HUMAN23449",
-              "provider": "OMA",
-              "rel_type": "1:n",
-              "score": 1061.47998046875
-            },
-            "source_chain": [
-              "replicated PMID claim",
-              "Europe PMC Gene_Proteins term extraction",
-              "UniProt exact-species gene/protein resolution",
-              "OMA source-protein species verification",
-              "OMA pairwise orthology to Homo sapiens",
-              "OMA human Ensembl xref",
-              "Open Targets human target annotation"
-            ],
-            "source_claim_pmids": [
-              "PMID:42208364",
-              "PMID:42686794",
-              "PMID:42868151"
-            ],
-            "tractability": [
-              {
-                "label": "Structure with Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "Med-Quality Pocket",
-                "modality": "SM"
-              },
-              {
-                "label": "Druggable Family",
-                "modality": "SM"
-              },
-              {
-                "label": "UniProt Ubiquitination",
-                "modality": "PR"
-              },
-              {
-                "label": "Database Ubiquitination",
-                "modality": "PR"
-              },
-              {
-                "label": "Small Molecule Binder",
-                "modality": "PR"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          },
-          {
-            "animal_ensembl_species": null,
-            "animal_gene": "P04412",
-            "animal_species": "Drosophila melanogaster",
-            "animal_uniprot": "P04412",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000141736",
-            "human_name": "erb-b2 receptor tyrosine kinase 2",
-            "human_symbol": "ERBB2",
-            "orthology": {
-              "distance": 99.0,
-              "human_canonicalid": "ERBB2_HUMAN",
-              "human_omaid": "HUMAN33374",
-              "provider": "OMA",
-              "rel_type": "1:n",
-              "score": 2635.64990234375
-            },
-            "source_chain": [
-              "replicated PMID claim",
-              "Europe PMC Gene_Proteins term extraction",
-              "UniProt exact-species gene/protein resolution",
-              "OMA source-protein species verification",
-              "OMA pairwise orthology to Homo sapiens",
-              "OMA human Ensembl xref",
-              "Open Targets human target annotation"
-            ],
-            "source_claim_pmids": [
-              "PMID:42208364",
-              "PMID:42686794",
-              "PMID:42868151"
-            ],
-            "tractability": [
-              {
-                "label": "Approved Drug",
-                "modality": "SM"
-              },
-              {
-                "label": "Structure with Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Pocket",
-                "modality": "SM"
-              },
-              {
-                "label": "Druggable Family",
-                "modality": "SM"
-              },
-              {
-                "label": "Approved Drug",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt loc high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "GO CC high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt SigP or TMHMM",
-                "modality": "AB"
-              },
-              {
-                "label": "Human Protein Atlas loc",
-                "modality": "AB"
-              },
-              {
-                "label": "Literature",
-                "modality": "PR"
-              },
-              {
-                "label": "Database Ubiquitination",
-                "modality": "PR"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          },
-          {
-            "animal_ensembl_species": null,
-            "animal_gene": "P04412",
-            "animal_species": "Drosophila melanogaster",
-            "animal_uniprot": "P04412",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000178568",
-            "human_name": "erb-b2 receptor tyrosine kinase 4",
-            "human_symbol": "ERBB4",
-            "orthology": {
-              "distance": 92.0,
-              "human_canonicalid": "ERBB4_HUMAN",
-              "human_omaid": "HUMAN66728",
-              "provider": "OMA",
-              "rel_type": "1:n",
-              "score": 3124.550048828125
-            },
-            "source_chain": [
-              "replicated PMID claim",
-              "Europe PMC Gene_Proteins term extraction",
-              "UniProt exact-species gene/protein resolution",
-              "OMA source-protein species verification",
-              "OMA pairwise orthology to Homo sapiens",
-              "OMA human Ensembl xref",
-              "Open Targets human target annotation"
-            ],
-            "source_claim_pmids": [
-              "PMID:42208364",
-              "PMID:42686794",
-              "PMID:42868151"
-            ],
-            "tractability": [
-              {
-                "label": "Approved Drug",
-                "modality": "SM"
-              },
-              {
-                "label": "Structure with Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Pocket",
-                "modality": "SM"
-              },
-              {
-                "label": "Druggable Family",
-                "modality": "SM"
-              },
-              {
-                "label": "UniProt loc high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "GO CC high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt SigP or TMHMM",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt Ubiquitination",
-                "modality": "PR"
-              },
-              {
-                "label": "Database Ubiquitination",
-                "modality": "PR"
-              },
-              {
-                "label": "Half-life Data",
-                "modality": "PR"
-              },
-              {
-                "label": "Small Molecule Binder",
-                "modality": "PR"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          },
-          {
-            "animal_ensembl_species": null,
-            "animal_gene": "P04412",
-            "animal_species": "Drosophila melanogaster",
-            "animal_uniprot": "P04412",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000146648",
-            "human_name": "epidermal growth factor receptor",
-            "human_symbol": "EGFR",
-            "orthology": {
-              "distance": 90.0,
-              "human_canonicalid": "EGFR_HUMAN",
-              "human_omaid": "HUMAN89021",
-              "provider": "OMA",
-              "rel_type": "1:n",
-              "score": 3084.7900390625
-            },
-            "source_chain": [
-              "replicated PMID claim",
-              "Europe PMC Gene_Proteins term extraction",
-              "UniProt exact-species gene/protein resolution",
-              "OMA source-protein species verification",
-              "OMA pairwise orthology to Homo sapiens",
-              "OMA human Ensembl xref",
-              "Open Targets human target annotation"
-            ],
-            "source_claim_pmids": [
-              "PMID:42208364",
-              "PMID:42686794",
-              "PMID:42868151"
-            ],
-            "tractability": [
-              {
-                "label": "Approved Drug",
-                "modality": "SM"
-              },
-              {
-                "label": "Structure with Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "High-Quality Pocket",
-                "modality": "SM"
-              },
-              {
-                "label": "Druggable Family",
-                "modality": "SM"
-              },
-              {
-                "label": "Approved Drug",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt loc high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "GO CC high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt loc med conf",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt SigP or TMHMM",
-                "modality": "AB"
-              },
-              {
-                "label": "Human Protein Atlas loc",
-                "modality": "AB"
-              },
-              {
-                "label": "Literature",
-                "modality": "PR"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          }
-        ],
-        "clinical_efficacy_claim": false,
-        "path_type": "STRICT_ORTHOLOGY_TARGET",
-        "source_chain": [
-          "provider-verified animal-to-human orthology",
-          "Open Targets human target validation"
-        ],
-        "status": "VERIFIED",
-        "strict_bridge_count": 4,
-        "subject": "Drosophila melanogaster"
-      },
-      {
-        "bridges": [
-          {
-            "animal_ensembl_species": null,
-            "animal_gene": "daf-16",
-            "animal_ncbi_gene_id": "172981",
-            "animal_species": "Caenorhabditis elegans",
-            "animal_taxon_id": "6239",
-            "bridge_evidence_pmids": [
-              "26635120",
-              "11747821"
-            ],
-            "bridge_scope": "endogenous freeze-tolerance mechanism; independent of the exogenous ice-binding-protein intervention",
-            "bridge_seed_rationale": "Exact-species freeze-thaw genetics requires DAF-16 downstream of daf-2, while independent human-to-worm complementation work demonstrates that human FKHRL1/FOXO3 can partially replace DAF-16. This supports a conserved FOXO-family relationship without asserting one-to-one orthology or human clinical efficacy.",
-            "clinical_efficacy_claim": false,
-            "human_biotype": "protein_coding",
-            "human_ensembl_id": "ENSG00000118689",
-            "human_name": "forkhead box O3",
-            "human_symbol": "FOXO3",
-            "orthology": {
-              "functional_orthology_doi": "10.1016/S0960-9822(01)00595-4",
-              "functional_orthology_pmid": "11747821",
-              "human_paralog_context": [
-                "FOXO1",
-                "FOXO3",
-                "FOXO4"
-              ],
-              "method": "exact-species genetics + cross-species functional complementation",
-              "provider": "Peer-reviewed functional orthology",
-              "relation": "one_to_many_functional_orthology",
-              "selected_human_target": "FOXO3",
-              "source_ncbi_gene_id": "172981"
-            },
-            "source_chain": [
-              "replicated exact-species research claim",
-              "NCBI Datasets exact Caenorhabditis elegans daf-16 gene",
-              "exact-species freeze-thaw genetics requiring DAF-16/FOXO",
-              "peer-reviewed human FKHRL1/FOXO3-to-DAF-16 functional complementation",
-              "Open Targets human FOXO3 target validation"
-            ],
-            "source_claim_pmids": [
-              "PMID:42169464",
-              "PMID:42208364"
-            ],
-            "tractability": [
-              {
-                "label": "Structure with Ligand",
-                "modality": "SM"
-              },
-              {
-                "label": "UniProt loc high conf",
-                "modality": "AB"
-              },
-              {
-                "label": "UniProt Ubiquitination",
-                "modality": "PR"
-              },
-              {
-                "label": "Database Ubiquitination",
-                "modality": "PR"
-              }
-            ],
-            "translation_status": "ORTHOLOGUE_AND_HUMAN_TARGET_VERIFIED"
-          }
-        ],
-        "clinical_efficacy_claim": false,
-        "path_type": "STRICT_ORTHOLOGY_TARGET",
-        "source_chain": [
-          "provider-verified animal-to-human orthology",
-          "Open Targets human target validation"
-        ],
-        "status": "VERIFIED",
-        "strict_bridge_count": 1,
-        "subject": "Caenorhabditis elegans"
-      }
-    ],
-    "status": "PARTIAL",
-    "strict_orthology_candidates": 5,
-    "strict_orthology_coverage_ratio": 0.7143,
-    "translation_coverage_ratio": 0.7143,
-    "translation_verified_candidates": 5
-  },
   "mission_graphs": [
     {
       "edges": [
@@ -314350,126 +312375,6 @@
         }
       ],
       "program_id": "PRG-4514111357"
-    },
-    {
-      "edges": [
-        {
-          "from": "PRG-5fdcf74e81:PLAN",
-          "to": "PRG-5fdcf74e81:OBSERVE"
-        },
-        {
-          "from": "PRG-5fdcf74e81:OBSERVE",
-          "to": "PRG-5fdcf74e81:DISCOVER"
-        },
-        {
-          "from": "PRG-5fdcf74e81:DISCOVER",
-          "to": "PRG-5fdcf74e81:VERIFY"
-        },
-        {
-          "from": "PRG-5fdcf74e81:VERIFY",
-          "to": "PRG-5fdcf74e81:EVALUATE"
-        },
-        {
-          "from": "PRG-5fdcf74e81:EVALUATE",
-          "to": "PRG-5fdcf74e81:FALSIFY"
-        },
-        {
-          "from": "PRG-5fdcf74e81:FALSIFY",
-          "to": "PRG-5fdcf74e81:TRANSLATE"
-        },
-        {
-          "from": "PRG-5fdcf74e81:TRANSLATE",
-          "to": "PRG-5fdcf74e81:EXPERIMENT"
-        },
-        {
-          "from": "PRG-5fdcf74e81:EXPERIMENT",
-          "to": "PRG-5fdcf74e81:BENCHMARK"
-        },
-        {
-          "from": "PRG-5fdcf74e81:BENCHMARK",
-          "to": "PRG-5fdcf74e81:IMPROVE"
-        },
-        {
-          "from": "PRG-5fdcf74e81:IMPROVE",
-          "to": "PRG-5fdcf74e81:MEMORY"
-        },
-        {
-          "from": "PRG-5fdcf74e81:MEMORY",
-          "to": "PRG-5fdcf74e81:DECIDE"
-        },
-        {
-          "from": "PRG-5fdcf74e81:DECIDE",
-          "to": "PRG-5fdcf74e81:OPERATE"
-        }
-      ],
-      "nodes": [
-        {
-          "id": "PRG-5fdcf74e81:PLAN",
-          "stage": "PLAN",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-5fdcf74e81:OBSERVE",
-          "stage": "OBSERVE",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-5fdcf74e81:DISCOVER",
-          "stage": "DISCOVER",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-5fdcf74e81:VERIFY",
-          "stage": "VERIFY",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-5fdcf74e81:EVALUATE",
-          "stage": "EVALUATE",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-5fdcf74e81:FALSIFY",
-          "stage": "FALSIFY",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-5fdcf74e81:TRANSLATE",
-          "stage": "TRANSLATE",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-5fdcf74e81:EXPERIMENT",
-          "stage": "EXPERIMENT",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-5fdcf74e81:BENCHMARK",
-          "stage": "BENCHMARK",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-5fdcf74e81:IMPROVE",
-          "stage": "IMPROVE",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-5fdcf74e81:MEMORY",
-          "stage": "MEMORY",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-5fdcf74e81:DECIDE",
-          "stage": "DECIDE",
-          "status": "PLANNED"
-        },
-        {
-          "id": "PRG-5fdcf74e81:OPERATE",
-          "stage": "OPERATE",
-          "status": "PLANNED"
-        }
-      ],
-      "program_id": "PRG-5fdcf74e81"
     },
     {
       "edges": [
@@ -314924,16 +312829,16 @@
       ],
       "taxon_verified": true,
       "title": "Acomys cahirinus",
-      "updated_at": "2026-12-13T17:56:51.205411+00:00"
+      "updated_at": "2026-12-14T19:32:17.474654+00:00"
     },
     {
       "age_days": 0,
-      "committee_score": 56,
+      "committee_score": 52,
       "created_at": "2026-09-23T15:10:18.281981+00:00",
       "credit_history": [],
       "genes": [],
       "id": "PRG-4514111357",
-      "independent_source_count": 3,
+      "independent_source_count": 2,
       "key": "somniosus microcephalus",
       "labs": [
         "longevity"
@@ -314977,14 +312882,12 @@
         }
       ],
       "pmid_sources": [
-        "PMID:41491153",
         "PMID:42402335",
         "PMID:42939468"
       ],
       "priority_rank": 2,
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
-        "PMID:41491153",
         "PMID:42402335",
         "PMID:42939468"
       ],
@@ -315003,90 +312906,7 @@
       ],
       "taxon_verified": true,
       "title": "Somniosus microcephalus",
-      "updated_at": "2026-12-13T17:56:51.205423+00:00"
-    },
-    {
-      "age_days": 0,
-      "committee_score": 55,
-      "created_at": "2026-09-23T14:46:56.018642+00:00",
-      "credit_history": [],
-      "genes": [
-        "MAPK",
-        "NF-",
-        "OCTA",
-        "SD-OCT",
-        "VEGF"
-      ],
-      "id": "PRG-5fdcf74e81",
-      "independent_source_count": 3,
-      "key": "danio rerio",
-      "labs": [
-        "regeneration"
-      ],
-      "mechanisms": [
-        "Wnt",
-        "regeneration"
-      ],
-      "milestones": [
-        {
-          "id": "M1",
-          "kill": "<2 independent sources",
-          "name": "Replicate evidence",
-          "status": "PENDING"
-        },
-        {
-          "id": "M2",
-          "kill": "no causal mechanism candidate",
-          "name": "Resolve mechanism",
-          "status": "PENDING"
-        },
-        {
-          "id": "M3",
-          "kill": "no relevant conserved human context",
-          "name": "Human bridge",
-          "status": "PENDING"
-        },
-        {
-          "id": "M4",
-          "kill": "critical Morpheus failure unresolved",
-          "name": "Adversarial survival",
-          "status": "PENDING"
-        },
-        {
-          "id": "M5",
-          "kill": "no falsifiable perturbation test",
-          "name": "Experiment specification",
-          "status": "PENDING"
-        }
-      ],
-      "pmid_sources": [
-        "PMID:42690612",
-        "PMID:42755729",
-        "PMID:42859172"
-      ],
-      "priority_rank": 3,
-      "source_count": 3,
-      "sources": [
-        "PMID:42690612",
-        "PMID:42755729",
-        "PMID:42859172"
-      ],
-      "stage": "DISCOVERY",
-      "status": "ACTIVE",
-      "taxon_proofs": [
-        {
-          "canonical_name": "Danio rerio",
-          "kingdom": "Animalia",
-          "match_type": "EXACT",
-          "provider": "GBIF",
-          "rank": "SPECIES",
-          "status": "ACCEPTED",
-          "taxon_key": 9797255
-        }
-      ],
-      "taxon_verified": true,
-      "title": "Danio rerio",
-      "updated_at": "2026-12-13T17:56:51.205429+00:00"
+      "updated_at": "2026-12-14T19:32:17.474664+00:00"
     },
     {
       "age_days": 0,
@@ -315144,7 +312964,7 @@
         "PMID:42731061",
         "PMID:43007699"
       ],
-      "priority_rank": 4,
+      "priority_rank": 3,
       "source_count": 2,
       "sources": [
         "PMID:42731061",
@@ -315165,7 +312985,7 @@
       ],
       "taxon_verified": true,
       "title": "Ambystoma mexicanum",
-      "updated_at": "2026-12-13T17:56:51.205434+00:00"
+      "updated_at": "2026-12-14T19:32:17.474669+00:00"
     },
     {
       "age_days": 0,
@@ -315220,7 +313040,7 @@
         "PMID:42686794",
         "PMID:42868151"
       ],
-      "priority_rank": 5,
+      "priority_rank": 4,
       "source_count": 3,
       "sources": [
         "PMID:42208364",
@@ -315242,7 +313062,7 @@
       ],
       "taxon_verified": true,
       "title": "Drosophila melanogaster",
-      "updated_at": "2026-12-13T17:56:51.205438+00:00"
+      "updated_at": "2026-12-14T19:32:17.474673+00:00"
     },
     {
       "age_days": 0,
@@ -315297,7 +313117,7 @@
         "PMID:42208364",
         "PMID:42738576"
       ],
-      "priority_rank": 6,
+      "priority_rank": 5,
       "source_count": 3,
       "sources": [
         "PMID:38622199",
@@ -315319,7 +313139,7 @@
       ],
       "taxon_verified": true,
       "title": "Paracentrotus lividus",
-      "updated_at": "2026-12-13T17:56:51.205441+00:00"
+      "updated_at": "2026-12-14T19:32:17.474676+00:00"
     }
   ],
   "schema": "biomimic-v7-factory-cycle-v1",
@@ -315668,7 +313488,7 @@
           "single-lab dependence"
         ],
         "blocked_or_pending_hypothesis_ids": [
-          "HYP-779c410a4be5"
+          "HYP-4e6b1b4efb1a"
         ],
         "decision_rule": "fail closed on causal promotion; alternatives may survive only as hypotheses pending discriminating tests",
         "ranked": [
@@ -315680,39 +313500,13 @@
               "test same mechanism in an evolutionarily distant species with similar phenotype",
               "test human orthologue/pathway in disease-relevant human cells"
             ],
-            "evidence_priority_score": 0.485,
+            "evidence_priority_score": 0.385,
             "evidence_support": [
-              "3 independent PMID-linked sources",
+              "2 independent PMID-linked sources",
               "4 recorded mechanisms",
               "0 recorded gene/protein candidates"
             ],
-            "hypothesis_id": "HYP-fa0ed9166e8a",
-            "kind": "MARKER_ONLY_ALTERNATIVE",
-            "objections": [
-              "correlation not causation",
-              "human functional divergence",
-              "phylogeny confound",
-              "publication bias",
-              "single-lab dependence"
-            ],
-            "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
-            "status": "SURVIVES_AS_ALTERNATIVE"
-          },
-          {
-            "clinical_efficacy_claim": false,
-            "counter_tests": [
-              "compare a close species lacking the phenotype",
-              "perturb candidate mechanism and perform rescue",
-              "test same mechanism in an evolutionarily distant species with similar phenotype",
-              "test human orthologue/pathway in disease-relevant human cells"
-            ],
-            "evidence_priority_score": 0.485,
-            "evidence_support": [
-              "3 independent PMID-linked sources",
-              "4 recorded mechanisms",
-              "0 recorded gene/protein candidates"
-            ],
-            "hypothesis_id": "HYP-8544e891d429",
+            "hypothesis_id": "HYP-cf32db5a6a25",
             "kind": "CONTEXT_DEPENDENT_ALTERNATIVE",
             "objections": [
               "correlation not causation",
@@ -315732,13 +313526,39 @@
               "test same mechanism in an evolutionarily distant species with similar phenotype",
               "test human orthologue/pathway in disease-relevant human cells"
             ],
-            "evidence_priority_score": 0.485,
+            "evidence_priority_score": 0.385,
             "evidence_support": [
-              "3 independent PMID-linked sources",
+              "2 independent PMID-linked sources",
               "4 recorded mechanisms",
               "0 recorded gene/protein candidates"
             ],
-            "hypothesis_id": "HYP-779c410a4be5",
+            "hypothesis_id": "HYP-ab221b9c55ec",
+            "kind": "MARKER_ONLY_ALTERNATIVE",
+            "objections": [
+              "correlation not causation",
+              "human functional divergence",
+              "phylogeny confound",
+              "publication bias",
+              "single-lab dependence"
+            ],
+            "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
+            "status": "SURVIVES_AS_ALTERNATIVE"
+          },
+          {
+            "clinical_efficacy_claim": false,
+            "counter_tests": [
+              "compare a close species lacking the phenotype",
+              "perturb candidate mechanism and perform rescue",
+              "test same mechanism in an evolutionarily distant species with similar phenotype",
+              "test human orthologue/pathway in disease-relevant human cells"
+            ],
+            "evidence_priority_score": 0.385,
+            "evidence_support": [
+              "2 independent PMID-linked sources",
+              "4 recorded mechanisms",
+              "0 recorded gene/protein candidates"
+            ],
+            "hypothesis_id": "HYP-4e6b1b4efb1a",
             "kind": "PRIMARY_CAUSAL",
             "objections": [
               "association does not establish causation",
@@ -315753,8 +313573,8 @@
           }
         ],
         "surviving_hypothesis_ids": [
-          "HYP-fa0ed9166e8a",
-          "HYP-8544e891d429"
+          "HYP-cf32db5a6a25",
+          "HYP-ab221b9c55ec"
         ]
       },
       "evidence_status": "SUPPORTED",
@@ -315775,8 +313595,8 @@
             "repeat across independent biological replicates",
             "analyze effect direction, uncertainty, and failure conditions"
           ],
-          "falsifier": "Targeted perturbation of DNA repair reproducibly abolishes the phenotype and rescue restores it.",
-          "hypothesis_id": "HYP-fa0ed9166e8a",
+          "falsifier": "The effect remains stable across relevant contexts and does not depend on plausible interacting pathways.",
+          "hypothesis_id": "HYP-cf32db5a6a25",
           "kill_criteria": [
             "no reproducible phenotype change",
             "effect disappears under independent replication",
@@ -315785,11 +313605,10 @@
           ],
           "null_hypothesis": "The nominated mechanism does not causally alter the phenotype under the tested conditions.",
           "objective": "Distinguish the nominated causal explanation from marker-only and context-dependent alternatives.",
-          "predicted_if_supported": "The phenotype should persist when DNA repair changes, provided upstream drivers remain intact.",
+          "predicted_if_supported": "The effect size should vary across context, lineage, tissue, developmental state, or pathway background.",
           "program_id": "PRG-4514111357",
-          "sha256": "091f39a918f034f239f72eb87704929ea804d1e0e4e0e8dbca09211bd7dc416c",
+          "sha256": "2facd710ab688944f19cbdcbc70a84dbda576cbe21dfe80ec145005bdc45d511",
           "source_pmids": [
-            "PMID:41491153",
             "PMID:42402335",
             "PMID:42939468"
           ],
@@ -315812,8 +313631,8 @@
             "repeat across independent biological replicates",
             "analyze effect direction, uncertainty, and failure conditions"
           ],
-          "falsifier": "The effect remains stable across relevant contexts and does not depend on plausible interacting pathways.",
-          "hypothesis_id": "HYP-8544e891d429",
+          "falsifier": "Targeted perturbation of DNA repair reproducibly abolishes the phenotype and rescue restores it.",
+          "hypothesis_id": "HYP-ab221b9c55ec",
           "kill_criteria": [
             "no reproducible phenotype change",
             "effect disappears under independent replication",
@@ -315822,11 +313641,10 @@
           ],
           "null_hypothesis": "The nominated mechanism does not causally alter the phenotype under the tested conditions.",
           "objective": "Distinguish the nominated causal explanation from marker-only and context-dependent alternatives.",
-          "predicted_if_supported": "The effect size should vary across context, lineage, tissue, developmental state, or pathway background.",
+          "predicted_if_supported": "The phenotype should persist when DNA repair changes, provided upstream drivers remain intact.",
           "program_id": "PRG-4514111357",
-          "sha256": "a7d66a616ae8499a2f15e01a7e5da210bc009f148821cb02df6f5130c6b4c732",
+          "sha256": "1a2fd553bce55ded915f0753582e2b8109f59b82bcfdb3ddd7de1dd4a68545bf",
           "source_pmids": [
-            "PMID:41491153",
             "PMID:42402335",
             "PMID:42939468"
           ],
@@ -315858,7 +313676,7 @@
           "human_targets": [
             "TP53"
           ],
-          "id": "HYP-779c410a4be5",
+          "id": "HYP-4e6b1b4efb1a",
           "kind": "PRIMARY_CAUSAL",
           "mechanisms": [
             "DNA repair",
@@ -315869,7 +313687,6 @@
           "prediction": "Perturbing DNA repair should change the phenotype in the predicted direction, and rescue should partially restore it.",
           "program_id": "PRG-4514111357",
           "source_pmids": [
-            "PMID:41491153",
             "PMID:42402335",
             "PMID:42939468"
           ],
@@ -315898,7 +313715,7 @@
           "human_targets": [
             "TP53"
           ],
-          "id": "HYP-fa0ed9166e8a",
+          "id": "HYP-ab221b9c55ec",
           "kind": "MARKER_ONLY_ALTERNATIVE",
           "mechanisms": [
             "DNA repair",
@@ -315909,7 +313726,6 @@
           "prediction": "The phenotype should persist when DNA repair changes, provided upstream drivers remain intact.",
           "program_id": "PRG-4514111357",
           "source_pmids": [
-            "PMID:41491153",
             "PMID:42402335",
             "PMID:42939468"
           ],
@@ -315938,7 +313754,7 @@
           "human_targets": [
             "TP53"
           ],
-          "id": "HYP-8544e891d429",
+          "id": "HYP-cf32db5a6a25",
           "kind": "CONTEXT_DEPENDENT_ALTERNATIVE",
           "mechanisms": [
             "DNA repair",
@@ -315949,7 +313765,6 @@
           "prediction": "The effect size should vary across context, lineage, tissue, developmental state, or pathway background.",
           "program_id": "PRG-4514111357",
           "source_pmids": [
-            "PMID:41491153",
             "PMID:42402335",
             "PMID:42939468"
           ],
@@ -315961,349 +313776,12 @@
       "program_id": "PRG-4514111357",
       "reasoning_status": "PROPOSED_AND_FALSIFIABLE",
       "schema": "biomimic-scientific-reasoning-v1",
-      "sha256": "5101b249c72a79cb27ffbcbb2fcf59cd26f85f8b2397abd39a42a35a99b8f260",
+      "sha256": "bd911e7905f2f9e0458192e3356ad132f2f1402b310ba7890080b33223b7bae6",
       "source_pmids": [
-        "PMID:41491153",
         "PMID:42402335",
         "PMID:42939468"
       ],
       "subject": "Somniosus microcephalus"
-    },
-    {
-      "claims_established_truth": false,
-      "clinical_efficacy_claim": false,
-      "contradictions": [
-        "correlation not causation",
-        "human functional divergence",
-        "phylogeny confound",
-        "publication bias",
-        "single-lab dependence"
-      ],
-      "debate": {
-        "adversarial_flags": [
-          "association does not establish causation",
-          "correlation not causation",
-          "human functional divergence",
-          "phylogeny confound",
-          "publication bias",
-          "single-lab dependence"
-        ],
-        "blocked_or_pending_hypothesis_ids": [
-          "HYP-6c8448b9b69a"
-        ],
-        "decision_rule": "fail closed on causal promotion; alternatives may survive only as hypotheses pending discriminating tests",
-        "ranked": [
-          {
-            "clinical_efficacy_claim": false,
-            "counter_tests": [
-              "compare a close species lacking the phenotype",
-              "perturb candidate mechanism and perform rescue",
-              "test same mechanism in an evolutionarily distant species with similar phenotype",
-              "test human orthologue/pathway in disease-relevant human cells"
-            ],
-            "evidence_priority_score": 0.565,
-            "evidence_support": [
-              "3 independent PMID-linked sources",
-              "2 recorded mechanisms",
-              "5 recorded gene/protein candidates"
-            ],
-            "hypothesis_id": "HYP-d1142ed208dc",
-            "kind": "CONTEXT_DEPENDENT_ALTERNATIVE",
-            "objections": [
-              "correlation not causation",
-              "human functional divergence",
-              "phylogeny confound",
-              "publication bias",
-              "single-lab dependence"
-            ],
-            "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
-            "status": "SURVIVES_AS_ALTERNATIVE"
-          },
-          {
-            "clinical_efficacy_claim": false,
-            "counter_tests": [
-              "compare a close species lacking the phenotype",
-              "perturb candidate mechanism and perform rescue",
-              "test same mechanism in an evolutionarily distant species with similar phenotype",
-              "test human orthologue/pathway in disease-relevant human cells"
-            ],
-            "evidence_priority_score": 0.565,
-            "evidence_support": [
-              "3 independent PMID-linked sources",
-              "2 recorded mechanisms",
-              "5 recorded gene/protein candidates"
-            ],
-            "hypothesis_id": "HYP-6c8448b9b69a",
-            "kind": "PRIMARY_CAUSAL",
-            "objections": [
-              "association does not establish causation",
-              "correlation not causation",
-              "human functional divergence",
-              "phylogeny confound",
-              "publication bias",
-              "single-lab dependence"
-            ],
-            "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
-            "status": "NEEDS_CAUSAL_EVIDENCE"
-          },
-          {
-            "clinical_efficacy_claim": false,
-            "counter_tests": [
-              "compare a close species lacking the phenotype",
-              "perturb candidate mechanism and perform rescue",
-              "test same mechanism in an evolutionarily distant species with similar phenotype",
-              "test human orthologue/pathway in disease-relevant human cells"
-            ],
-            "evidence_priority_score": 0.565,
-            "evidence_support": [
-              "3 independent PMID-linked sources",
-              "2 recorded mechanisms",
-              "5 recorded gene/protein candidates"
-            ],
-            "hypothesis_id": "HYP-534a3fbc9c0c",
-            "kind": "MARKER_ONLY_ALTERNATIVE",
-            "objections": [
-              "correlation not causation",
-              "human functional divergence",
-              "phylogeny confound",
-              "publication bias",
-              "single-lab dependence"
-            ],
-            "score_semantics": "heuristic evidence-prioritization score; not probability, efficacy, or truth",
-            "status": "SURVIVES_AS_ALTERNATIVE"
-          }
-        ],
-        "surviving_hypothesis_ids": [
-          "HYP-d1142ed208dc",
-          "HYP-534a3fbc9c0c"
-        ]
-      },
-      "evidence_status": "SUPPORTED",
-      "experiment_plans": [
-        {
-          "clinical_efficacy_claim": false,
-          "counterfactual_tests": [
-            "compare a close species lacking the phenotype",
-            "perturb candidate mechanism and perform rescue",
-            "test same mechanism in an evolutionarily distant species with similar phenotype",
-            "test human orthologue/pathway in disease-relevant human cells"
-          ],
-          "design": [
-            "pre-register primary phenotype and exclusion criteria",
-            "include untreated/baseline and negative controls",
-            "perturb the nominated mechanism with an appropriate validated method",
-            "perform an orthogonal or rescue validation where feasible",
-            "repeat across independent biological replicates",
-            "analyze effect direction, uncertainty, and failure conditions"
-          ],
-          "falsifier": "The effect remains stable across relevant contexts and does not depend on plausible interacting pathways.",
-          "hypothesis_id": "HYP-d1142ed208dc",
-          "kill_criteria": [
-            "no reproducible phenotype change",
-            "effect disappears under independent replication",
-            "negative controls reproduce the claimed effect",
-            "an alternative hypothesis explains the observations with fewer unsupported assumptions"
-          ],
-          "null_hypothesis": "The nominated mechanism does not causally alter the phenotype under the tested conditions.",
-          "objective": "Distinguish the nominated causal explanation from marker-only and context-dependent alternatives.",
-          "predicted_if_supported": "The effect size should vary across context, lineage, tissue, developmental state, or pathway background.",
-          "program_id": "PRG-5fdcf74e81",
-          "sha256": "30f266a1ffceb83bfe35e4eb49cf13bdd3e7bd859e661f83472c9e31c63ec322",
-          "source_pmids": [
-            "PMID:42690612",
-            "PMID:42755729",
-            "PMID:42859172"
-          ],
-          "status": "PROPOSED_NOT_EXECUTED",
-          "subject": "Danio rerio"
-        },
-        {
-          "clinical_efficacy_claim": false,
-          "counterfactual_tests": [
-            "compare a close species lacking the phenotype",
-            "perturb candidate mechanism and perform rescue",
-            "test same mechanism in an evolutionarily distant species with similar phenotype",
-            "test human orthologue/pathway in disease-relevant human cells"
-          ],
-          "design": [
-            "pre-register primary phenotype and exclusion criteria",
-            "include untreated/baseline and negative controls",
-            "perturb the nominated mechanism with an appropriate validated method",
-            "perform an orthogonal or rescue validation where feasible",
-            "repeat across independent biological replicates",
-            "analyze effect direction, uncertainty, and failure conditions"
-          ],
-          "falsifier": "Specific perturbation of Wnt produces no reproducible phenotype change under adequate controls.",
-          "hypothesis_id": "HYP-6c8448b9b69a",
-          "kill_criteria": [
-            "no reproducible phenotype change",
-            "effect disappears under independent replication",
-            "negative controls reproduce the claimed effect",
-            "an alternative hypothesis explains the observations with fewer unsupported assumptions"
-          ],
-          "null_hypothesis": "The nominated mechanism does not causally alter the phenotype under the tested conditions.",
-          "objective": "Distinguish the nominated causal explanation from marker-only and context-dependent alternatives.",
-          "predicted_if_supported": "Perturbing Wnt should change the phenotype in the predicted direction, and rescue should partially restore it.",
-          "program_id": "PRG-5fdcf74e81",
-          "sha256": "fb6b4c6caa963e36828975b154272f6f0eef715e1b9f71ec3108582be6006c64",
-          "source_pmids": [
-            "PMID:42690612",
-            "PMID:42755729",
-            "PMID:42859172"
-          ],
-          "status": "PROPOSED_NOT_EXECUTED",
-          "subject": "Danio rerio"
-        }
-      ],
-      "experiments_executed": false,
-      "human_bridge_count": 3,
-      "hypotheses": [
-        {
-          "association_only": true,
-          "clinical_efficacy_claim": false,
-          "counterfactual_tests": [
-            "compare a close species lacking the phenotype",
-            "perturb candidate mechanism and perform rescue",
-            "test same mechanism in an evolutionarily distant species with similar phenotype",
-            "test human orthologue/pathway in disease-relevant human cells"
-          ],
-          "evidence_requirements": [
-            "independent replication",
-            "causal perturbation",
-            "rescue or orthogonal validation",
-            "negative control",
-            "human-relevant validation only after conservation checks"
-          ],
-          "falsifier": "Specific perturbation of Wnt produces no reproducible phenotype change under adequate controls.",
-          "genes": [
-            "MAPK",
-            "NF-",
-            "OCTA",
-            "SD-OCT",
-            "VEGF"
-          ],
-          "human_targets": [
-            "BAX",
-            "VEGFA"
-          ],
-          "id": "HYP-6c8448b9b69a",
-          "kind": "PRIMARY_CAUSAL",
-          "mechanisms": [
-            "Wnt",
-            "regeneration"
-          ],
-          "prediction": "Perturbing Wnt should change the phenotype in the predicted direction, and rescue should partially restore it.",
-          "program_id": "PRG-5fdcf74e81",
-          "source_pmids": [
-            "PMID:42690612",
-            "PMID:42755729",
-            "PMID:42859172"
-          ],
-          "statement": "In Danio rerio, Wnt contributes causally to the reported phenotype rather than merely correlating with it.",
-          "status": "HYPOTHESIS",
-          "subject": "Danio rerio"
-        },
-        {
-          "association_only": true,
-          "clinical_efficacy_claim": false,
-          "counterfactual_tests": [
-            "compare a close species lacking the phenotype",
-            "perturb candidate mechanism and perform rescue",
-            "test same mechanism in an evolutionarily distant species with similar phenotype",
-            "test human orthologue/pathway in disease-relevant human cells"
-          ],
-          "evidence_requirements": [
-            "independent replication",
-            "causal perturbation",
-            "rescue or orthogonal validation",
-            "negative control",
-            "human-relevant validation only after conservation checks"
-          ],
-          "falsifier": "Targeted perturbation of Wnt reproducibly abolishes the phenotype and rescue restores it.",
-          "genes": [
-            "MAPK",
-            "NF-",
-            "OCTA",
-            "SD-OCT",
-            "VEGF"
-          ],
-          "human_targets": [
-            "BAX",
-            "VEGFA"
-          ],
-          "id": "HYP-534a3fbc9c0c",
-          "kind": "MARKER_ONLY_ALTERNATIVE",
-          "mechanisms": [
-            "Wnt",
-            "regeneration"
-          ],
-          "prediction": "The phenotype should persist when Wnt changes, provided upstream drivers remain intact.",
-          "program_id": "PRG-5fdcf74e81",
-          "source_pmids": [
-            "PMID:42690612",
-            "PMID:42755729",
-            "PMID:42859172"
-          ],
-          "statement": "In Danio rerio, Wnt is a downstream marker or correlate rather than a causal driver.",
-          "status": "HYPOTHESIS",
-          "subject": "Danio rerio"
-        },
-        {
-          "association_only": true,
-          "clinical_efficacy_claim": false,
-          "counterfactual_tests": [
-            "compare a close species lacking the phenotype",
-            "perturb candidate mechanism and perform rescue",
-            "test same mechanism in an evolutionarily distant species with similar phenotype",
-            "test human orthologue/pathway in disease-relevant human cells"
-          ],
-          "evidence_requirements": [
-            "independent replication",
-            "causal perturbation",
-            "rescue or orthogonal validation",
-            "negative control",
-            "human-relevant validation only after conservation checks"
-          ],
-          "falsifier": "The effect remains stable across relevant contexts and does not depend on plausible interacting pathways.",
-          "genes": [
-            "MAPK",
-            "NF-",
-            "OCTA",
-            "SD-OCT",
-            "VEGF"
-          ],
-          "human_targets": [
-            "BAX",
-            "VEGFA"
-          ],
-          "id": "HYP-d1142ed208dc",
-          "kind": "CONTEXT_DEPENDENT_ALTERNATIVE",
-          "mechanisms": [
-            "Wnt",
-            "regeneration"
-          ],
-          "prediction": "The effect size should vary across context, lineage, tissue, developmental state, or pathway background.",
-          "program_id": "PRG-5fdcf74e81",
-          "source_pmids": [
-            "PMID:42690612",
-            "PMID:42755729",
-            "PMID:42859172"
-          ],
-          "statement": "In Danio rerio, the effect associated with Wnt depends on biological context or interacting pathways.",
-          "status": "HYPOTHESIS",
-          "subject": "Danio rerio"
-        }
-      ],
-      "program_id": "PRG-5fdcf74e81",
-      "reasoning_status": "PROPOSED_AND_FALSIFIABLE",
-      "schema": "biomimic-scientific-reasoning-v1",
-      "sha256": "c87e034cbe835e07a999227d798823166ba61606659fb62322a0632610da7abb",
-      "source_pmids": [
-        "PMID:42690612",
-        "PMID:42755729",
-        "PMID:42859172"
-      ],
-      "subject": "Danio rerio"
     },
     {
       "claims_established_truth": false,
@@ -317280,20 +314758,61 @@
       "subject": "Paracentrotus lividus"
     }
   ],
-  "scout_observations": [],
-  "sha256": "b151c2bad6d46d1302b335b8be40dd65619da2a63c34d28aca09dd5bc52128a2",
+  "scout_observations": [
+    {
+      "genes": [
+        "MAPK",
+        "NF-",
+        "OCTA",
+        "SD-OCT",
+        "VEGF"
+      ],
+      "independent_source_count": 1,
+      "labs": [
+        "regeneration"
+      ],
+      "mechanisms": [
+        "Wnt",
+        "regeneration"
+      ],
+      "observation": "Danio rerio is a single-source observation awaiting independent replication.",
+      "pmid_sources": [
+        "PMID:42755729"
+      ],
+      "replication_needed": 1,
+      "source_count": 1,
+      "sources": [
+        "PMID:42755729"
+      ],
+      "status": "SCOUT",
+      "subject": "Danio rerio",
+      "taxon_proofs": [
+        {
+          "canonical_name": "Danio rerio",
+          "kingdom": "Animalia",
+          "match_type": "EXACT",
+          "provider": "GBIF",
+          "rank": "SPECIES",
+          "status": "ACCEPTED",
+          "taxon_key": 9797255
+        }
+      ],
+      "taxon_verified": true
+    }
+  ],
+  "sha256": "f5ea48d1f1b10ef4c841d66137d1d88f4b6d7f5f3d041a71a69fcbdeb81ab359",
   "status": "PASS",
   "telemetry": {
     "brick_observability_ratio": 1.0,
-    "claim_count": 7,
+    "claim_count": 6,
     "cross_lab_diversity": 0.42857142857142855,
     "false_positive_rate": 0.0,
     "fragile_claim_rate": 0.0,
     "provider_success_ratio": 1.0,
-    "replication_backlog": 0,
-    "scout_count": 0,
+    "replication_backlog": 1,
+    "scout_count": 1,
     "verified_ratio": 1.0
   },
-  "time": "2026-12-13T18:02:44.632828+00:00",
+  "time": "2026-12-14T19:34:51.109074+00:00",
   "unused_active_bricks": []
 }
