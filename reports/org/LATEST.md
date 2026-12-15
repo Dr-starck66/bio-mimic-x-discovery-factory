@@ -1,8 +1,8 @@
-# BIO-MIMIC X V6 Scientific Investment Committee — 2026-12-15T23:15:19.857939+00:00
+# BIO-MIMIC X V6 Scientific Investment Committee — 2026-12-15T23:22:27.460520+00:00
 
 **Scientific status:** PASS (not an efficacy claim)
 **Upstream provider failures:** 0
-**Organization replay SHA-256:** `6b3dd5af97028b764a9a005a16eecd07ac0c015801d4fa069c6b352322ad0fca`
+**Organization replay SHA-256:** `87d6d1611f22dcc7f4f65ef0d4d449a136cbe4fe322435cefb92734dea0e2067`
 
 ## Laboratory status
 - ONCO-X Lab: PASS · 35 papers · 0 candidates
@@ -19,11 +19,6 @@
 - Sources: 2 · mechanisms: extracellular matrix, fibrosis, regeneration
 - Challenge flags: correlation does not prove causation, developmental-stage confounding, fibrosis tradeoffs, human functional divergence remains possible, regeneration-vs-repair ambiguity
 
-### Somniosus microcephalus — Committee 56/100
-- Labs: longevity
-- Sources: 3 · mechanisms: DNA repair, genome maintenance, proteostasis, senescence
-- Challenge flags: body-size confounding, correlation does not prove causation, human functional divergence remains possible, lifespan data quality, no gene symbol candidate, phylogeny confounding
-
 ### Danio rerio — Committee 55/100
 - Labs: regeneration
 - Sources: 3 · mechanisms: Wnt, regeneration
@@ -39,24 +34,29 @@
 - Sources: 3 · mechanisms: none extracted
 - Challenge flags: correlation does not prove causation, cryoprotectant toxicity, human functional divergence remains possible, phenotype without extracted mechanism, reperfusion injury, whole-animal vs isolated-organ mismatch
 
+### Paracentrotus lividus — Committee 45/100
+- Labs: preservation
+- Sources: 3 · mechanisms: none extracted
+- Challenge flags: correlation does not prove causation, cryoprotectant toxicity, human functional divergence remains possible, phenotype without extracted mechanism, reperfusion injury, whole-animal vs isolated-organ mismatch
+
+### Somniosus microcephalus — Committee 44/100
+- Labs: longevity
+- Sources: 1 · mechanisms: DNA repair, genome maintenance, proteostasis, senescence
+- Challenge flags: body-size confounding, correlation does not prove causation, human functional divergence remains possible, lifespan data quality, no gene symbol candidate, phylogeny confounding
+
 ### Caenorhabditis elegans — Committee 41/100
 - Labs: preservation
 - Sources: 2 · mechanisms: none extracted
 - Challenge flags: correlation does not prove causation, cryoprotectant toxicity, human functional divergence remains possible, phenotype without extracted mechanism, reperfusion injury, whole-animal vs isolated-organ mismatch
 
-### Paracentrotus lividus — Committee 35/100
-- Labs: preservation
-- Sources: 1 · mechanisms: none extracted
-- Challenge flags: correlation does not prove causation, cryoprotectant toxicity, human functional divergence remains possible, phenotype without extracted mechanism, reperfusion injury, single-paper dependence
-
 ## Research-credit allocation
 - Acomys cahirinus: 17 credits
-- Somniosus microcephalus: 17 credits
 - Danio rerio: 16 credits
-- Ambystoma mexicanum: 14 credits
+- Ambystoma mexicanum: 15 credits
 - Drosophila melanogaster: 13 credits
-- Caenorhabditis elegans: 12 credits
-- Paracentrotus lividus: 11 credits
+- Paracentrotus lividus: 13 credits
+- Somniosus microcephalus: 13 credits
+- Caenorhabditis elegans: 13 credits
 
 ## Cross-lab challenge plan
 - immunology challenges cancer: Re-audit the top hypothesis using the challenger lab's confounders and require at least one falsifiable counter-test.

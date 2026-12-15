@@ -9,14 +9,6 @@
       "research_credits": 17
     },
     {
-      "committee_score": 56,
-      "labs": [
-        "longevity"
-      ],
-      "name": "Somniosus microcephalus",
-      "research_credits": 17
-    },
-    {
       "committee_score": 55,
       "labs": [
         "regeneration"
@@ -30,7 +22,7 @@
         "regeneration"
       ],
       "name": "Ambystoma mexicanum",
-      "research_credits": 14
+      "research_credits": 15
     },
     {
       "committee_score": 45,
@@ -41,20 +33,28 @@
       "research_credits": 13
     },
     {
+      "committee_score": 45,
+      "labs": [
+        "preservation"
+      ],
+      "name": "Paracentrotus lividus",
+      "research_credits": 13
+    },
+    {
+      "committee_score": 44,
+      "labs": [
+        "longevity"
+      ],
+      "name": "Somniosus microcephalus",
+      "research_credits": 13
+    },
+    {
       "committee_score": 41,
       "labs": [
         "preservation"
       ],
       "name": "Caenorhabditis elegans",
-      "research_credits": 12
-    },
-    {
-      "committee_score": 35,
-      "labs": [
-        "preservation"
-      ],
-      "name": "Paracentrotus lividus",
-      "research_credits": 11
+      "research_credits": 13
     }
   ],
   "committee_rules": {
@@ -112,7 +112,7 @@
       "id": "cancer",
       "name": "ONCO-X Lab",
       "paper_count": 35,
-      "sha256": "37f93a5320a60150fd33079adedb0149671d4541b76c97a609f0adfefb414889",
+      "sha256": "f7b8c47fcdd448a910dc69d59d4b2de30884c628e4b5fd313eba2c867a2d9543",
       "status": "PASS"
     },
     {
@@ -120,7 +120,7 @@
       "id": "immunology",
       "name": "IMMUNO-X Lab",
       "paper_count": 35,
-      "sha256": "096526d9fa96a5b3fce2d2d5f5477bd64f196283d4b543b330a9cf85cc359155",
+      "sha256": "8716b4a284af786a84ef830e72c374f52a0b5eafc89bf71c6c71a541accf7a93",
       "status": "PASS"
     },
     {
@@ -128,7 +128,7 @@
       "id": "longevity",
       "name": "LONGEVITY-X Lab",
       "paper_count": 35,
-      "sha256": "94d4a19f23e5670c90b07fc28767e8c1e8ccdff208b98b9603669a27d2d625d7",
+      "sha256": "e6ea07b1026cfd4f0a8df658a94664ca054d28cfc8486ef1fb156fea95befdcd",
       "status": "PASS"
     },
     {
@@ -136,7 +136,7 @@
       "id": "metabolism",
       "name": "METABOLIC-X Lab",
       "paper_count": 35,
-      "sha256": "e47401d1bb09f3f732ba0d8fc96a38c513c47ef09e40a5c60b04f31d026f2496",
+      "sha256": "80f9785100f83b34ffd31ba005c8d1444f9f33270a5996292876e9f7a8b3a86d",
       "status": "PASS"
     },
     {
@@ -144,7 +144,7 @@
       "id": "neuro",
       "name": "NEURO-X Lab",
       "paper_count": 35,
-      "sha256": "64979943b2836a15f6d9c4b4fa089ac437b4b3235a8322ebd18adb9d3b85b0cb",
+      "sha256": "83e76a80a219f5de28f8c2a0b97b4fdbbc5f43feb9a15340740bf1ad59afc507",
       "status": "PASS"
     },
     {
@@ -152,7 +152,7 @@
       "id": "preservation",
       "name": "PRESERVE-X Lab",
       "paper_count": 35,
-      "sha256": "f50f89fda07ca616846458bf9ca59d15f1492fed6264f54d646b604f1186315f",
+      "sha256": "6522d368b2d9a515a0383c9917d6054c0c5b044fc687006751e31c92c6bed34f",
       "status": "PASS"
     },
     {
@@ -160,7 +160,7 @@
       "id": "regeneration",
       "name": "REGEN-X Lab",
       "paper_count": 35,
-      "sha256": "5137f6cdf281ca8d234b83d629694f5f8283630963b30b5cfcfd4e3bc8e2f28d",
+      "sha256": "bdae709595d0e1240a0809e1d0838cf93cc17b971d8e4f123f7753ad1c2c5e65",
       "status": "PASS"
     }
   ],
@@ -215,56 +215,6 @@
       "taxon_verified": true
     },
     {
-      "annotation_support": false,
-      "challenges": [
-        "body-size confounding",
-        "correlation does not prove causation",
-        "human functional divergence remains possible",
-        "lifespan data quality",
-        "no gene symbol candidate",
-        "phylogeny confounding",
-        "taxonomy not annotation-supported"
-      ],
-      "committee_score": 56,
-      "genes": [],
-      "independent_source_count": 3,
-      "lab_count": 1,
-      "labs": [
-        "longevity"
-      ],
-      "mean_arbiter": 55.0,
-      "mechanisms": [
-        "DNA repair",
-        "genome maintenance",
-        "proteostasis",
-        "senescence"
-      ],
-      "name": "Somniosus microcephalus",
-      "pmid_sources": [
-        "PMID:41491153",
-        "PMID:42402335",
-        "PMID:42939468"
-      ],
-      "source_count": 3,
-      "sources": [
-        "PMID:41491153",
-        "PMID:42402335",
-        "PMID:42939468"
-      ],
-      "taxon_proofs": [
-        {
-          "canonical_name": "Somniosus microcephalus",
-          "kingdom": "Animalia",
-          "match_type": "EXACT",
-          "provider": "GBIF",
-          "rank": "SPECIES",
-          "status": "ACCEPTED",
-          "taxon_key": 2421162
-        }
-      ],
-      "taxon_verified": true
-    },
-    {
       "annotation_support": true,
       "challenges": [
         "correlation does not prove causation",
@@ -293,15 +243,15 @@
       ],
       "name": "Danio rerio",
       "pmid_sources": [
-        "PMID:42503323",
-        "PMID:42755729",
-        "PMID:42859172"
+        "PMID:42314834",
+        "PMID:42690612",
+        "PMID:42755729"
       ],
       "source_count": 3,
       "sources": [
-        "PMID:42503323",
-        "PMID:42755729",
-        "PMID:42859172"
+        "PMID:42314834",
+        "PMID:42690612",
+        "PMID:42755729"
       ],
       "taxon_proofs": [
         {
@@ -391,13 +341,13 @@
       "pmid_sources": [
         "PMID:42208364",
         "PMID:42686794",
-        "PMID:42868151"
+        "PMID:42782463"
       ],
       "source_count": 3,
       "sources": [
         "PMID:42208364",
         "PMID:42686794",
-        "PMID:42868151"
+        "PMID:42782463"
       ],
       "taxon_proofs": [
         {
@@ -408,6 +358,100 @@
           "rank": "SPECIES",
           "status": "ACCEPTED",
           "taxon_key": 5073713
+        }
+      ],
+      "taxon_verified": true
+    },
+    {
+      "annotation_support": true,
+      "challenges": [
+        "correlation does not prove causation",
+        "cryoprotectant toxicity",
+        "human functional divergence remains possible",
+        "phenotype without extracted mechanism",
+        "reperfusion injury",
+        "whole-animal vs isolated-organ mismatch"
+      ],
+      "committee_score": 45,
+      "genes": [
+        "NIH-",
+        "USDA"
+      ],
+      "independent_source_count": 3,
+      "lab_count": 1,
+      "labs": [
+        "preservation"
+      ],
+      "mean_arbiter": 54.0,
+      "mechanisms": [],
+      "name": "Paracentrotus lividus",
+      "pmid_sources": [
+        "PMID:38622199",
+        "PMID:42208364",
+        "PMID:42738576"
+      ],
+      "source_count": 3,
+      "sources": [
+        "PMID:38622199",
+        "PMID:42208364",
+        "PMID:42738576"
+      ],
+      "taxon_proofs": [
+        {
+          "canonical_name": "Paracentrotus lividus",
+          "kingdom": "Animalia",
+          "match_type": "EXACT",
+          "provider": "GBIF",
+          "rank": "SPECIES",
+          "status": "ACCEPTED",
+          "taxon_key": 2278845
+        }
+      ],
+      "taxon_verified": true
+    },
+    {
+      "annotation_support": false,
+      "challenges": [
+        "body-size confounding",
+        "correlation does not prove causation",
+        "human functional divergence remains possible",
+        "lifespan data quality",
+        "no gene symbol candidate",
+        "phylogeny confounding",
+        "single-paper dependence",
+        "taxonomy not annotation-supported"
+      ],
+      "committee_score": 44,
+      "genes": [],
+      "independent_source_count": 1,
+      "lab_count": 1,
+      "labs": [
+        "longevity"
+      ],
+      "mean_arbiter": 33.0,
+      "mechanisms": [
+        "DNA repair",
+        "genome maintenance",
+        "proteostasis",
+        "senescence"
+      ],
+      "name": "Somniosus microcephalus",
+      "pmid_sources": [
+        "PMID:42402335"
+      ],
+      "source_count": 1,
+      "sources": [
+        "PMID:42402335"
+      ],
+      "taxon_proofs": [
+        {
+          "canonical_name": "Somniosus microcephalus",
+          "kingdom": "Animalia",
+          "match_type": "EXACT",
+          "provider": "GBIF",
+          "rank": "SPECIES",
+          "status": "ACCEPTED",
+          "taxon_key": 2421162
         }
       ],
       "taxon_verified": true
@@ -457,55 +501,11 @@
         }
       ],
       "taxon_verified": true
-    },
-    {
-      "annotation_support": true,
-      "challenges": [
-        "correlation does not prove causation",
-        "cryoprotectant toxicity",
-        "human functional divergence remains possible",
-        "phenotype without extracted mechanism",
-        "reperfusion injury",
-        "single-paper dependence",
-        "whole-animal vs isolated-organ mismatch"
-      ],
-      "committee_score": 35,
-      "genes": [
-        "NIH-",
-        "USDA"
-      ],
-      "independent_source_count": 1,
-      "lab_count": 1,
-      "labs": [
-        "preservation"
-      ],
-      "mean_arbiter": 36.0,
-      "mechanisms": [],
-      "name": "Paracentrotus lividus",
-      "pmid_sources": [
-        "PMID:42208364"
-      ],
-      "source_count": 1,
-      "sources": [
-        "PMID:42208364"
-      ],
-      "taxon_proofs": [
-        {
-          "canonical_name": "Paracentrotus lividus",
-          "kingdom": "Animalia",
-          "match_type": "EXACT",
-          "provider": "GBIF",
-          "rank": "SPECIES",
-          "status": "ACCEPTED",
-          "taxon_key": 2278845
-        }
-      ],
-      "taxon_verified": true
     }
   ],
   "schema": "biomimic-v6-org-run-v1",
-  "sha256": "6b3dd5af97028b764a9a005a16eecd07ac0c015801d4fa069c6b352322ad0fca",
+  "sha256": "87d6d1611f22dcc7f4f65ef0d4d449a136cbe4fe322435cefb92734dea0e2067",
   "status": "PASS",
-  "time": "2026-12-15T23:15:19.857939+00:00",
+  "time": "2026-12-15T23:22:27.460520+00:00",
   "upstream_failures": []
 }
