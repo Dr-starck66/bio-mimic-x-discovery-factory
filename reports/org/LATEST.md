@@ -1,62 +1,26 @@
-# BIO-MIMIC X V6 Scientific Investment Committee — 2026-12-15T23:22:27.460520+00:00
+# BIO-MIMIC X V6 Scientific Investment Committee — 2026-12-16T14:28:55.878719+00:00
 
-**Scientific status:** PASS (not an efficacy claim)
-**Upstream provider failures:** 0
-**Organization replay SHA-256:** `87d6d1611f22dcc7f4f65ef0d4d449a136cbe4fe322435cefb92734dea0e2067`
+**Scientific status:** PARTIAL (not an efficacy claim)
+**Upstream provider failures:** 3
+**Organization replay SHA-256:** `644311d76b19b7aea3901f7ef4873f571f9a691c17751c24ea6676fc373a3da7`
 
 ## Laboratory status
 - ONCO-X Lab: PASS · 35 papers · 0 candidates
-- IMMUNO-X Lab: PASS · 35 papers · 0 candidates
+- IMMUNO-X Lab: FAIL · 0 papers · 0 candidates
 - LONGEVITY-X Lab: PASS · 35 papers · 1 candidates
 - METABOLIC-X Lab: PASS · 35 papers · 0 candidates
 - NEURO-X Lab: PASS · 35 papers · 0 candidates
-- PRESERVE-X Lab: PASS · 35 papers · 3 candidates
-- REGEN-X Lab: PASS · 35 papers · 3 candidates
+- PRESERVE-X Lab: FAIL · 0 papers · 0 candidates
+- REGEN-X Lab: FAIL · 0 papers · 0 candidates
 
 ## Top portfolio
-### Acomys cahirinus — Committee 58/100
-- Labs: regeneration
-- Sources: 2 · mechanisms: extracellular matrix, fibrosis, regeneration
-- Challenge flags: correlation does not prove causation, developmental-stage confounding, fibrosis tradeoffs, human functional divergence remains possible, regeneration-vs-repair ambiguity
-
-### Danio rerio — Committee 55/100
-- Labs: regeneration
-- Sources: 3 · mechanisms: Wnt, regeneration
-- Challenge flags: correlation does not prove causation, developmental-stage confounding, fibrosis tradeoffs, human functional divergence remains possible, regeneration-vs-repair ambiguity
-
-### Ambystoma mexicanum — Committee 49/100
-- Labs: regeneration
-- Sources: 2 · mechanisms: fibrosis, inflammation, regeneration
-- Challenge flags: correlation does not prove causation, developmental-stage confounding, fibrosis tradeoffs, human functional divergence remains possible, regeneration-vs-repair ambiguity, taxonomy not annotation-supported
-
-### Drosophila melanogaster — Committee 45/100
-- Labs: preservation
-- Sources: 3 · mechanisms: none extracted
-- Challenge flags: correlation does not prove causation, cryoprotectant toxicity, human functional divergence remains possible, phenotype without extracted mechanism, reperfusion injury, whole-animal vs isolated-organ mismatch
-
-### Paracentrotus lividus — Committee 45/100
-- Labs: preservation
-- Sources: 3 · mechanisms: none extracted
-- Challenge flags: correlation does not prove causation, cryoprotectant toxicity, human functional divergence remains possible, phenotype without extracted mechanism, reperfusion injury, whole-animal vs isolated-organ mismatch
-
 ### Somniosus microcephalus — Committee 44/100
 - Labs: longevity
 - Sources: 1 · mechanisms: DNA repair, genome maintenance, proteostasis, senescence
 - Challenge flags: body-size confounding, correlation does not prove causation, human functional divergence remains possible, lifespan data quality, no gene symbol candidate, phylogeny confounding
 
-### Caenorhabditis elegans — Committee 41/100
-- Labs: preservation
-- Sources: 2 · mechanisms: none extracted
-- Challenge flags: correlation does not prove causation, cryoprotectant toxicity, human functional divergence remains possible, phenotype without extracted mechanism, reperfusion injury, whole-animal vs isolated-organ mismatch
-
 ## Research-credit allocation
-- Acomys cahirinus: 17 credits
-- Danio rerio: 16 credits
-- Ambystoma mexicanum: 15 credits
-- Drosophila melanogaster: 13 credits
-- Paracentrotus lividus: 13 credits
-- Somniosus microcephalus: 13 credits
-- Caenorhabditis elegans: 13 credits
+- Somniosus microcephalus: 100 credits
 
 ## Cross-lab challenge plan
 - immunology challenges cancer: Re-audit the top hypothesis using the challenger lab's confounders and require at least one falsifiable counter-test.

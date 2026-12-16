@@ -1,60 +1,12 @@
 {
   "allocations": [
     {
-      "committee_score": 58,
-      "labs": [
-        "regeneration"
-      ],
-      "name": "Acomys cahirinus",
-      "research_credits": 17
-    },
-    {
-      "committee_score": 55,
-      "labs": [
-        "regeneration"
-      ],
-      "name": "Danio rerio",
-      "research_credits": 16
-    },
-    {
-      "committee_score": 49,
-      "labs": [
-        "regeneration"
-      ],
-      "name": "Ambystoma mexicanum",
-      "research_credits": 15
-    },
-    {
-      "committee_score": 45,
-      "labs": [
-        "preservation"
-      ],
-      "name": "Drosophila melanogaster",
-      "research_credits": 13
-    },
-    {
-      "committee_score": 45,
-      "labs": [
-        "preservation"
-      ],
-      "name": "Paracentrotus lividus",
-      "research_credits": 13
-    },
-    {
       "committee_score": 44,
       "labs": [
         "longevity"
       ],
       "name": "Somniosus microcephalus",
-      "research_credits": 13
-    },
-    {
-      "committee_score": 41,
-      "labs": [
-        "preservation"
-      ],
-      "name": "Caenorhabditis elegans",
-      "research_credits": 13
+      "research_credits": 100
     }
   ],
   "committee_rules": {
@@ -112,23 +64,23 @@
       "id": "cancer",
       "name": "ONCO-X Lab",
       "paper_count": 35,
-      "sha256": "f7b8c47fcdd448a910dc69d59d4b2de30884c628e4b5fd313eba2c867a2d9543",
+      "sha256": "6e7cba35085a61deda418499b7508429f5394c8993575031f99f639f48d2b604",
       "status": "PASS"
     },
     {
       "candidate_count": 0,
       "id": "immunology",
       "name": "IMMUNO-X Lab",
-      "paper_count": 35,
-      "sha256": "8716b4a284af786a84ef830e72c374f52a0b5eafc89bf71c6c71a541accf7a93",
-      "status": "PASS"
+      "paper_count": 0,
+      "sha256": "1c52a01f654173a348bbf794f7aed916c3a3dd5e76744fc6baa799ebea2b4d08",
+      "status": "FAIL"
     },
     {
       "candidate_count": 1,
       "id": "longevity",
       "name": "LONGEVITY-X Lab",
       "paper_count": 35,
-      "sha256": "e6ea07b1026cfd4f0a8df658a94664ca054d28cfc8486ef1fb156fea95befdcd",
+      "sha256": "fc20dc73f22ed91c1948cf2efb934f9d61d7302d302ff5170b811ee5e67e54a8",
       "status": "PASS"
     },
     {
@@ -136,7 +88,7 @@
       "id": "metabolism",
       "name": "METABOLIC-X Lab",
       "paper_count": 35,
-      "sha256": "80f9785100f83b34ffd31ba005c8d1444f9f33270a5996292876e9f7a8b3a86d",
+      "sha256": "3ea853d1739e50679bcdbfa20c57973a3256404fd73d89168ddcc1e3fc7d1971",
       "status": "PASS"
     },
     {
@@ -144,271 +96,27 @@
       "id": "neuro",
       "name": "NEURO-X Lab",
       "paper_count": 35,
-      "sha256": "83e76a80a219f5de28f8c2a0b97b4fdbbc5f43feb9a15340740bf1ad59afc507",
+      "sha256": "cc06b6f710f68a1ebe55bbe7b301dfa53522a4736da99975c568b770057d6941",
       "status": "PASS"
     },
     {
-      "candidate_count": 3,
+      "candidate_count": 0,
       "id": "preservation",
       "name": "PRESERVE-X Lab",
-      "paper_count": 35,
-      "sha256": "6522d368b2d9a515a0383c9917d6054c0c5b044fc687006751e31c92c6bed34f",
-      "status": "PASS"
+      "paper_count": 0,
+      "sha256": "65192386b8580332ef8627c326d3993bba24d5439ae1f4a74acfa40132b8ec72",
+      "status": "FAIL"
     },
     {
-      "candidate_count": 3,
+      "candidate_count": 0,
       "id": "regeneration",
       "name": "REGEN-X Lab",
-      "paper_count": 35,
-      "sha256": "bdae709595d0e1240a0809e1d0838cf93cc17b971d8e4f123f7753ad1c2c5e65",
-      "status": "PASS"
+      "paper_count": 0,
+      "sha256": "d047ff05932fca9a486c15e58292e254b60e6d22eaa76ff0cc6ba327e58b6d64",
+      "status": "FAIL"
     }
   ],
   "portfolio": [
-    {
-      "annotation_support": true,
-      "challenges": [
-        "correlation does not prove causation",
-        "developmental-stage confounding",
-        "fibrosis tradeoffs",
-        "human functional divergence remains possible",
-        "regeneration-vs-repair ambiguity"
-      ],
-      "committee_score": 58,
-      "genes": [
-        "GO",
-        "KEGG",
-        "SIFT4G"
-      ],
-      "independent_source_count": 2,
-      "lab_count": 1,
-      "labs": [
-        "regeneration"
-      ],
-      "mean_arbiter": 72.0,
-      "mechanisms": [
-        "extracellular matrix",
-        "fibrosis",
-        "regeneration"
-      ],
-      "name": "Acomys cahirinus",
-      "pmid_sources": [
-        "PMID:41732917",
-        "PMID:43176526"
-      ],
-      "source_count": 2,
-      "sources": [
-        "PMID:41732917",
-        "PMID:43176526"
-      ],
-      "taxon_proofs": [
-        {
-          "canonical_name": "Acomys cahirinus",
-          "kingdom": "Animalia",
-          "match_type": "EXACT",
-          "provider": "GBIF",
-          "rank": "SPECIES",
-          "status": "ACCEPTED",
-          "taxon_key": 9800308
-        }
-      ],
-      "taxon_verified": true
-    },
-    {
-      "annotation_support": true,
-      "challenges": [
-        "correlation does not prove causation",
-        "developmental-stage confounding",
-        "fibrosis tradeoffs",
-        "human functional divergence remains possible",
-        "regeneration-vs-repair ambiguity"
-      ],
-      "committee_score": 55,
-      "genes": [
-        "MAPK",
-        "NF-",
-        "OCTA",
-        "SD-OCT",
-        "VEGF"
-      ],
-      "independent_source_count": 3,
-      "lab_count": 1,
-      "labs": [
-        "regeneration"
-      ],
-      "mean_arbiter": 67.0,
-      "mechanisms": [
-        "Wnt",
-        "regeneration"
-      ],
-      "name": "Danio rerio",
-      "pmid_sources": [
-        "PMID:42314834",
-        "PMID:42690612",
-        "PMID:42755729"
-      ],
-      "source_count": 3,
-      "sources": [
-        "PMID:42314834",
-        "PMID:42690612",
-        "PMID:42755729"
-      ],
-      "taxon_proofs": [
-        {
-          "canonical_name": "Danio rerio",
-          "kingdom": "Animalia",
-          "match_type": "EXACT",
-          "provider": "GBIF",
-          "rank": "SPECIES",
-          "status": "ACCEPTED",
-          "taxon_key": 9797255
-        }
-      ],
-      "taxon_verified": true
-    },
-    {
-      "annotation_support": false,
-      "challenges": [
-        "correlation does not prove causation",
-        "developmental-stage confounding",
-        "fibrosis tradeoffs",
-        "human functional divergence remains possible",
-        "regeneration-vs-repair ambiguity",
-        "taxonomy not annotation-supported"
-      ],
-      "committee_score": 49,
-      "genes": [
-        "PI3K-",
-        "TGF-"
-      ],
-      "independent_source_count": 2,
-      "lab_count": 1,
-      "labs": [
-        "regeneration"
-      ],
-      "mean_arbiter": 50.0,
-      "mechanisms": [
-        "fibrosis",
-        "inflammation",
-        "regeneration"
-      ],
-      "name": "Ambystoma mexicanum",
-      "pmid_sources": [
-        "PMID:42731061",
-        "PMID:43007699"
-      ],
-      "source_count": 2,
-      "sources": [
-        "PMID:42731061",
-        "PMID:43007699"
-      ],
-      "taxon_proofs": [
-        {
-          "canonical_name": "Ambystoma mexicanum",
-          "kingdom": "Animalia",
-          "match_type": "EXACT",
-          "provider": "GBIF",
-          "rank": "SPECIES",
-          "status": "ACCEPTED",
-          "taxon_key": 2431950
-        }
-      ],
-      "taxon_verified": true
-    },
-    {
-      "annotation_support": true,
-      "challenges": [
-        "correlation does not prove causation",
-        "cryoprotectant toxicity",
-        "human functional divergence remains possible",
-        "phenotype without extracted mechanism",
-        "reperfusion injury",
-        "whole-animal vs isolated-organ mismatch"
-      ],
-      "committee_score": 45,
-      "genes": [
-        "NIH-",
-        "USDA"
-      ],
-      "independent_source_count": 3,
-      "lab_count": 1,
-      "labs": [
-        "preservation"
-      ],
-      "mean_arbiter": 54.0,
-      "mechanisms": [],
-      "name": "Drosophila melanogaster",
-      "pmid_sources": [
-        "PMID:42208364",
-        "PMID:42686794",
-        "PMID:42782463"
-      ],
-      "source_count": 3,
-      "sources": [
-        "PMID:42208364",
-        "PMID:42686794",
-        "PMID:42782463"
-      ],
-      "taxon_proofs": [
-        {
-          "canonical_name": "Drosophila melanogaster",
-          "kingdom": "Animalia",
-          "match_type": "EXACT",
-          "provider": "GBIF",
-          "rank": "SPECIES",
-          "status": "ACCEPTED",
-          "taxon_key": 5073713
-        }
-      ],
-      "taxon_verified": true
-    },
-    {
-      "annotation_support": true,
-      "challenges": [
-        "correlation does not prove causation",
-        "cryoprotectant toxicity",
-        "human functional divergence remains possible",
-        "phenotype without extracted mechanism",
-        "reperfusion injury",
-        "whole-animal vs isolated-organ mismatch"
-      ],
-      "committee_score": 45,
-      "genes": [
-        "NIH-",
-        "USDA"
-      ],
-      "independent_source_count": 3,
-      "lab_count": 1,
-      "labs": [
-        "preservation"
-      ],
-      "mean_arbiter": 54.0,
-      "mechanisms": [],
-      "name": "Paracentrotus lividus",
-      "pmid_sources": [
-        "PMID:38622199",
-        "PMID:42208364",
-        "PMID:42738576"
-      ],
-      "source_count": 3,
-      "sources": [
-        "PMID:38622199",
-        "PMID:42208364",
-        "PMID:42738576"
-      ],
-      "taxon_proofs": [
-        {
-          "canonical_name": "Paracentrotus lividus",
-          "kingdom": "Animalia",
-          "match_type": "EXACT",
-          "provider": "GBIF",
-          "rank": "SPECIES",
-          "status": "ACCEPTED",
-          "taxon_key": 2278845
-        }
-      ],
-      "taxon_verified": true
-    },
     {
       "annotation_support": false,
       "challenges": [
@@ -455,57 +163,33 @@
         }
       ],
       "taxon_verified": true
-    },
-    {
-      "annotation_support": true,
-      "challenges": [
-        "correlation does not prove causation",
-        "cryoprotectant toxicity",
-        "human functional divergence remains possible",
-        "phenotype without extracted mechanism",
-        "reperfusion injury",
-        "whole-animal vs isolated-organ mismatch"
-      ],
-      "committee_score": 41,
-      "genes": [
-        "IBP",
-        "NIH-",
-        "USDA"
-      ],
-      "independent_source_count": 2,
-      "lab_count": 1,
-      "labs": [
-        "preservation"
-      ],
-      "mean_arbiter": 48.0,
-      "mechanisms": [],
-      "name": "Caenorhabditis elegans",
-      "pmid_sources": [
-        "PMID:42169464",
-        "PMID:42208364"
-      ],
-      "source_count": 2,
-      "sources": [
-        "PMID:42169464",
-        "PMID:42208364"
-      ],
-      "taxon_proofs": [
-        {
-          "canonical_name": "Caenorhabditis elegans",
-          "kingdom": "Animalia",
-          "match_type": "EXACT",
-          "provider": "GBIF",
-          "rank": "SPECIES",
-          "status": "ACCEPTED",
-          "taxon_key": 2283683
-        }
-      ],
-      "taxon_verified": true
     }
   ],
   "schema": "biomimic-v6-org-run-v1",
-  "sha256": "87d6d1611f22dcc7f4f65ef0d4d449a136cbe4fe322435cefb92734dea0e2067",
-  "status": "PASS",
-  "time": "2026-12-15T23:22:27.460520+00:00",
-  "upstream_failures": []
+  "sha256": "644311d76b19b7aea3901f7ef4873f571f9a691c17751c24ea6676fc373a3da7",
+  "status": "PARTIAL",
+  "time": "2026-12-16T14:28:55.878719+00:00",
+  "upstream_failures": [
+    {
+      "failures": [
+        "primary Europe PMC: HTTP Error 503: "
+      ],
+      "lab": "immunology",
+      "status": "FAIL"
+    },
+    {
+      "failures": [
+        "primary Europe PMC: HTTP Error 503: Service Temporarily Unavailable"
+      ],
+      "lab": "preservation",
+      "status": "FAIL"
+    },
+    {
+      "failures": [
+        "primary Europe PMC: HTTP Error 503: "
+      ],
+      "lab": "regeneration",
+      "status": "FAIL"
+    }
+  ]
 }
