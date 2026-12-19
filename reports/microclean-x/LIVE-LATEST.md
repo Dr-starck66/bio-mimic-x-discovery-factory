@@ -1,11 +1,11 @@
 # MICROCLEAN-X Live Evidence Radar
 
 - Status: **PASS**
-- Microplastic records: **74**
+- Microplastic records: **75**
 - Material signals: **9**
 - Review queue signals: **5**
 - Source errors: **0**
-- Evidence fingerprint: `87807aadbf085ea844b5aa02d0698ec4d0b17c6c7d2404aa87a72e7351abc569`
+- Evidence fingerprint: `6e160c0cd767e13f697bc6bb2486f564047ed9cd2d0701b80e90449ab8039f21`
 
 ## Highest-evidence material signals
 
