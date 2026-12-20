@@ -201,15 +201,15 @@
         "regeneration"
       ],
       "pmid_sources": [
-        "PMID:42314834",
         "PMID:42690612",
-        "PMID:42755729"
+        "PMID:42755729",
+        "PMID:42859172"
       ],
       "source_count": 3,
       "sources": [
-        "PMID:42314834",
         "PMID:42690612",
-        "PMID:42755729"
+        "PMID:42755729",
+        "PMID:42859172"
       ],
       "status": "SUPPORTED",
       "subject": "Danio rerio",
@@ -240,13 +240,13 @@
       "pmid_sources": [
         "PMID:42208364",
         "PMID:42686794",
-        "PMID:42782463"
+        "PMID:42868151"
       ],
       "source_count": 3,
       "sources": [
         "PMID:42208364",
         "PMID:42686794",
-        "PMID:42782463"
+        "PMID:42868151"
       ],
       "status": "SUPPORTED",
       "subject": "Drosophila melanogaster",
@@ -1122,7 +1122,7 @@
     "Somniosus microcephalus": {
       "claim": "Somniosus microcephalus is a replicated cross-species research candidate; this is not a human efficacy claim.",
       "genes": [],
-      "independent_source_count": 2,
+      "independent_source_count": 3,
       "labs": [
         "longevity"
       ],
@@ -1133,11 +1133,13 @@
         "senescence"
       ],
       "pmid_sources": [
+        "PMID:41491153",
         "PMID:42402335",
         "PMID:42939468"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
+        "PMID:41491153",
         "PMID:42402335",
         "PMID:42939468"
       ],
@@ -1744,7 +1746,7 @@
       "subject": "Wound healing"
     }
   },
-  "cycles": 65,
+  "cycles": 66,
   "experiments": {
     "PRG-0e95826bc8": {
       "counterfactual_tests": [
@@ -1945,8 +1947,9 @@
         "unacceptable toxicity or contradictory evidence"
       ],
       "program_id": "PRG-4514111357",
-      "sha256": "0d7a5cb80277395765f13bdb075c54afbce726437686e12831946611d69b9579",
+      "sha256": "44aad823187c1caa91c682c7cb3d455d11a4e3276380d90fff961401117be38c",
       "sources": [
+        "PMID:41491153",
         "PMID:42402335",
         "PMID:42939468"
       ],
@@ -2048,11 +2051,11 @@
         "unacceptable toxicity or contradictory evidence"
       ],
       "program_id": "PRG-5fdcf74e81",
-      "sha256": "5d67ab3b31aa3695140f2dc491439de4e3a1406b1d732687b2469858ba986eed",
+      "sha256": "de110a252f78d418be5debd8d101120983840fcde210bbf54f019f0f37f23254",
       "sources": [
-        "PMID:42314834",
         "PMID:42690612",
-        "PMID:42755729"
+        "PMID:42755729",
+        "PMID:42859172"
       ],
       "steps": [
         "replicate phenotype under controlled conditions",
@@ -2106,11 +2109,11 @@
         "unacceptable toxicity or contradictory evidence"
       ],
       "program_id": "PRG-70175ca5b4",
-      "sha256": "38d65243c2620fe4bfcd8f3b41314c01d4b42e32b611f02c233d5fd3f134c365",
+      "sha256": "3a0d675509295756247443d5de1501e0caafdec03f95f3ceb2798fc54fc6e483",
       "sources": [
         "PMID:42208364",
         "PMID:42686794",
-        "PMID:42782463"
+        "PMID:42868151"
       ],
       "steps": [
         "replicate phenotype under controlled conditions",
@@ -3255,6 +3258,18 @@
         "PRG-28a10135e4"
       ],
       "time": "2026-12-15T23:24:43.354617+00:00"
+    },
+    {
+      "cycle_sha256": "0c317cf187def92f5094a676a98ab05e99e28021c703ad15dbb52b1356e0ab69",
+      "programs": [
+        "PRG-c73037fcfb",
+        "PRG-4514111357",
+        "PRG-5fdcf74e81",
+        "PRG-14c747bea5",
+        "PRG-70175ca5b4",
+        "PRG-28a10135e4"
+      ],
+      "time": "2026-12-20T09:33:02.215418+00:00"
     }
   ]
 }
