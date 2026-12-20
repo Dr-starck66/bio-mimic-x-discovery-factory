@@ -2,9 +2,9 @@
 
 **Régénération complète d'un membre humain : UNVERIFIED**
 
-- Voies de traduction hétérogènes : 5/6 ; orthologie stricte : 5/6.
+- Voies de traduction hétérogènes : 7/7 ; orthologie stricte : 6/7.
 - Ces comptes ne mesurent ni activité régénératrice humaine ni homologues axolotl-humain directement établis.
-- Axolotl directement représenté dans les revendications du rapport source : True.
+- Axolotl directement représenté dans les revendications du rapport source : False.
 - Axolotl : macrophages indispensables, PMID 23690624 ; mémoire Hand2–Shh, PMID 40399677.
 - Contexte mammifères : revue PMID 42847253, régénération essentiellement des extrémités de doigts.
 - Réplication rétrospective Acomys/Mus : FAIL_PRE_REGISTERED_REPLICATION (GSE74387 FAIL, GSE113081 PASS individuel ; contrôles négatifs préservés).
@@ -18,4 +18,4 @@ Institutionally supervised, preregistered human primary-cell study testing macro
 Aucun essai humain, traitement ou intervention biologique n'a été exécuté par ce programme.
 Une étude sur fibroblastes humains n'établirait pas à elle seule la repousse d'un membre.
 
-SHA-256 du rapport canonique : `75deda3a8ac0186cab6bbcd511335184878e33e82e98b2cc6c8c8da64c497360`
+SHA-256 du rapport canonique : `ae084c7fc6145cc93cbf9acf0b6284fcebf4193ee132cdf6f03d0316e9d41704`
