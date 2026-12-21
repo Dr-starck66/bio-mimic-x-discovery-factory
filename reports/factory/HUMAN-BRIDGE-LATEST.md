@@ -1,13 +1,13 @@
 # BIO-MIMIC X — Human Bridge Refresh
 
-Time: 2026-12-20T09:47:00.060230+00:00
+Time: 2026-12-21T11:14:45.022217+00:00
 Supported claims: 7
-Strict orthology: 6/7 (85.7%)
+Strict orthology: 7/7 (100.0%)
 Verified human translation: 7/7 (100.0%)
 Translation status: PASS
 
 ## Translation status
-- Acomys cahirinus: VERIFIED · LITERATURE_SEQUENCE_HOMOLOGY
+- Acomys cahirinus: VERIFIED · STRICT_ORTHOLOGY_TARGET
 - Somniosus microcephalus: VERIFIED · STRICT_ORTHOLOGY_TARGET
 - Danio rerio: VERIFIED · STRICT_ORTHOLOGY_TARGET
 - Cynops pyrrhogaster: VERIFIED · STRICT_ORTHOLOGY_TARGET
