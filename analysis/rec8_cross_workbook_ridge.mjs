@@ -1,0 +1,22 @@
+import {inflateRawSync} from 'node:zlib';
+import {createHash} from 'node:crypto';
+const specs=[[20,'M'],[21,'I'],[22,'M'],[24,'G']];
+const root='https://pmc-oa-opendata.s3.amazonaws.com/PMC12618256.1/43587_2025_997_MOESM';
+function sheet(b){let xml;for(let i=0;i<b.length-46;i++){if(b.readUInt32LE(i)!==0x02014b50)continue;let n=b.readUInt16LE(i+28),x=b.readUInt16LE(i+30),c=b.readUInt16LE(i+32),p=b.readUInt32LE(i+42),s=b.readUInt32LE(i+20),k=b.subarray(i+46,i+46+n).toString();if(k==='xl/worksheets/sheet1.xml'){let start=p+30+b.readUInt16LE(p+26)+b.readUInt16LE(p+28);let v=b.subarray(start,start+s);xml=(b.readUInt16LE(i+10)===8?inflateRawSync(v):v).toString();break;}i+=45+n+x+c;}if(!xml)throw Error('missing sheet');return [...xml.matchAll(/<row\b[^>]*>([\s\S]*?)<\/row>/g)].map(m=>Object.fromEntries([...m[1].matchAll(/<c\b([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/g)].flatMap(c=>{let v=c[2]?.match(/<v>(.*?)<\/v>/)?.[1];return v===undefined||c[1].includes('t="s"')?[]:[[c[1].match(/\br="([A-Z]+)\d+"/)[1],+v]]})));}
+const idx=k=>[...k].reduce((a,c)=>a*26+c.charCodeAt(0)-64,0);
+const mean=x=>x.reduce((a,b)=>a+b,0)/x.length;
+const median=x=>{let a=[...x].sort((a,b)=>a-b);return(a[Math.floor((a.length-1)/2)]+a[Math.floor(a.length/2)])/2};
+const hash=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
+let data=[],manifest=[];
+for(const [n,t] of specs){let r=await fetch(root+n+'_ESM.xlsx',{signal:AbortSignal.timeout(10000)});if(!r.ok)throw Error('HTTP '+r.status);let b=Buffer.from(await r.arrayBuffer());let blocks=[];for(let row of sheet(b)){if(row[t]===0)blocks.push([]);if(blocks.length&&Number.isFinite(row[t]))blocks.at(-1).push(row);}
+let count=0;for(let [j,block] of blocks.entries()){const times=Array.from({length:21},(_,i)=>6*i),rows=times.map(v=>block.find(r=>r[t]===v));if(rows.some(r=>!r))continue;for(let k of Object.keys(rows[0]).filter(k=>idx(k)>idx(t))){let v=rows.map(r=>r[k]);if(!v.every(Number.isFinite))continue;data.push({n,id:n+':'+j+':'+k,v});count++;}}manifest.push({n,count,sha256:createHash('sha256').update(b).digest('hex')});}
+
+// Group on the observed prediction window only. No post-cutoff values in features or grouping.
+const groups=new Map();
+for(const d of data){let k=hash(d.v.slice(0,11));if(!groups.has(k))groups.set(k,[]);groups.get(k).push(d);}
+const records=[...groups.values()].map(g=>({v:g[0].v,sources:[...new Set(g.map(x=>x.n))],target:mean([...new Set(g.map(d=>d.v[20]))]),ambiguous:new Set(g.map(d=>d.v[20])).size>1}));
+const meanAbs=(a,b)=>mean(a.map((x,i)=>Math.abs(x-b[i])));
+const features=d=>{let v=d.v.slice(0,11),l=v[10],s=l-v[5],m=mean(v),sd=Math.sqrt(mean(v.map(x=>(x-m)**2))),rough=mean(v.slice(1).map((x,i)=>Math.abs(x-v[i])));return [l,s,m,sd,rough,l*l,s*s,l*s];};
+function fit(ds,k){let X=ds.map(features).map(x=>x.slice(0,k)),y=ds.map(d=>d.target-d.v[10]),mu=Array.from({length:k},(_,j)=>mean(X.map(x=>x[j]))),sd=mu.map((m,j)=>Math.sqrt(mean(X.map(x=>(x[j]-m)**2)))||1),Z=X.map(x=>[1,...x.map((a,j)=>(a-mu[j])/sd[j])]);let p=k+1,A=Array.from({length:p},(_,i)=>Array.from({length:p+1},(_,j)=>j===p?mean(Z.map((z,l)=>z[i]*y[l])):mean(Z.map(z=>z[i]*z[j]))+(i===j&&i>0?1:0)));for(let i=0;i<p;i++){let pivot=A[i][i];if(Math.abs(pivot)<1e-10)throw Error('singular');A[i]=A[i].map(v=>v/pivot);for(let j=0;j<p;j++)if(j!==i){let q=A[j][i];A[j]=A[j].map((v,h)=>v-q*A[i][h]);}}let beta=A.map(r=>r[p]);return d=>Math.max(0,d.v[10]+beta[0]+features(d).slice(0,k).reduce((s,v,j)=>s+beta[j+1]*(v-mu[j])/sd[j],0));}
+let folds=[];for(const [n] of specs){let test=records.filter(d=>d.sources.length===1&&d.sources[0]===n),train=records.filter(d=>!d.sources.includes(n));if(test.length<5||train.length<10)continue;let y=test.map(d=>d.target),base=test.map(d=>d.v[10]),lin=test.map(fit(train,5)),non=test.map(fit(train,8));folds.push({n,train:train.length,test:test.length,mae_persistence:meanAbs(base,y),mae_linear_ridge:meanAbs(lin,y),mae_nonlinear_ridge:meanAbs(non,y)});}
+const output={nRecords:records.length,ambiguousTargets:records.filter(d=>d.ambiguous).length,folds,weighted:Object.fromEntries(['mae_persistence','mae_linear_ridge','mae_nonlinear_ridge'].map(k=>[k,folds.reduce((s,f)=>s+f[k]*f.test,0)/folds.reduce((s,f)=>s+f.test,0)])),limitations:'Exact-prefix groups, not confirmed biological individuals; multiple observed targets averaged without weighting identical repetitions. Holdout by workbook with all overlapping groups removed, not independent animals or laboratories. Exploratory, not clinical or PSSC prediction.'};console.log(JSON.stringify(output));
