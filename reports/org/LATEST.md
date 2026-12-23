@@ -1,8 +1,8 @@
-# BIO-MIMIC X V6 Scientific Investment Committee — 2026-12-22T10:24:32.256393+00:00
+# BIO-MIMIC X V6 Scientific Investment Committee — 2026-12-23T10:09:15.315726+00:00
 
 **Scientific status:** PASS (not an efficacy claim)
 **Upstream provider failures:** 0
-**Organization replay SHA-256:** `a439d42b0db0564b65ee518e868098fc2512118358cf33e4abdb9c8d37d733c3`
+**Organization replay SHA-256:** `1eccc75d81bfd3ddefdc8f70a5990f1e5c9f42a5056aa6131579476eef1a2ed8`
 
 ## Laboratory status
 - ONCO-X Lab: PASS · 35 papers · 0 candidates
