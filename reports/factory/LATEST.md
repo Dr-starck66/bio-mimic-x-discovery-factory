@@ -1,7 +1,7 @@
-# BIO-MIMIC X V7 Discovery Factory — 2026-12-22T10:26:32.107041+00:00
+# BIO-MIMIC X V7 Discovery Factory — 2026-12-23T10:21:17.100000+00:00
 
 **Status:** PASS
-**Replay SHA-256:** `ad2a39502699169b4663d236f1cb570e7e5077b2e377cff805782daf79f20843`
+**Replay SHA-256:** `52a7f4145d0d3de5b254b8d25975a30b81faaf24f13c961c7bb5a8591b3b98ca`
 
 ## Active programs
 - PRG-c73037fcfb · Acomys cahirinus · score 58 · labs regeneration
@@ -24,7 +24,7 @@
 - Morpheus Adversarial Engine: PASS · falsifiable_failure_modes_per_program=5.333 · output=morpheus_audits
 - Ω-CAUSAL + Uncertainty Engine: PASS · claims_with_counterfactual_test=6 · output=causal_plans
 - Negative Knowledge Graph: PASS · repeated_dead_ends_prevented=0 · output=negative_filter
-- Human Bridge: PASS · supported_claim_bridge_coverage=1.0 · output=human_bridge_result
+- Human Bridge: PARTIAL · supported_claim_bridge_coverage=0.8571 · output=human_bridge_result
 - Experiment Designer + Ω-EXPERIMENT: PASS · programs_with_explicit_kill_criteria=6 · output=experiments
 - Ω Scientific Reasoning Engine: PASS · reasoning_dossiers_generated=6 · output=scientific_reasoning
 - Ω Hypothesis Engine: PASS · falsifiable_hypotheses_generated=18 · output=scientific_reasoning
