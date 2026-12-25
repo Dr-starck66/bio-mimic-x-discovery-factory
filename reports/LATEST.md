@@ -1,15 +1,15 @@
-# BIO-MIMIC X Daily Lab — 20261224T101953Z
+# BIO-MIMIC X Daily Lab — 20261225T102922Z
 
-**SHA-256:** `33bcbbc03e51c22d639be6e20b4c32ffd6179e96ec80789e85b3bb2d5ec5ea79`
+**SHA-256:** `e217a59167cf32442e0001aac071402821af7fb761a6562881a4008c9b962953`
 
 ## Run
-- Tracks: infection_tolerance, pain_neuro, longevity_dna, hypoxia_ischemia
+- Tracks: infection_tolerance, pain_neuro, longevity_dna, thrombosis_immobility
 - Papers: 120
 - Novel candidates: 100
 - Verified candidates: 0
 - Plausible candidates: 0
-- Knowledge graph: 3046 nodes / 12680 edges
-- Mean Arbiter score: 32.24
+- Knowledge graph: 3050 nodes / 12690 edges
+- Mean Arbiter score: 32.81
 
 ## Top candidates
 ### Insights into — UNVERIFIED_CANDIDATE — Arbiter 55
@@ -19,6 +19,14 @@
 - Genes: DNA-, EIF2AK2, H1, N50, PKR, RNA-
 - Sources: PMID:41960904, PMID:42154556, PMID:42649300
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
+
+### Framework for — UNVERIFIED_CANDIDATE — Arbiter 50
+- Papers: 4 | citations signal: 0
+- Annotation support: False | Ensembl verified: False
+- Mechanisms: autophagy, coagulation, immune, inflammation, mitochondria, senescence, thrombosis
+- Genes: AP-1, ECMO, ECMO-, HERB-, IHN, NF-, PPI, TCM
+- Sources: PMID:42776723, PMID:42940119, PMID:42940760, PMID:43180865
+- Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
 
 ### Within this — UNVERIFIED_CANDIDATE — Arbiter 50
 - Papers: 4 | citations signal: 0
@@ -36,20 +44,28 @@
 - Sources: PMID:42864324, PMID:43093997, PMID:43095266, PMID:43136019
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
 
+### Recent advances — UNVERIFIED_CANDIDATE — Arbiter 50
+- Papers: 4 | citations signal: 0
+- Annotation support: False | Ensembl verified: False
+- Mechanisms: coagulation, ion channel, thrombosis
+- Genes: ACS, ARIES-HM3, MCS, XI, XII
+- Sources: PMC:PMC13673108, PMID:42506706, PMID:42886412, PMID:43143485
+- Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
+
+### The present — UNVERIFIED_CANDIDATE — Arbiter 50
+- Papers: 4 | citations signal: 0
+- Annotation support: False | Ensembl verified: False
+- Mechanisms: coagulation, inflammation, ion channel, mitochondria, thrombosis
+- Genes: A2, ADP, CIIMET, LDH, MS, NO, P-, PAC-1
+- Sources: PMID:42741776, PMID:42793169, PMID:42941783, PMID:43136019
+- Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
+
 ### Developmental circuits — UNVERIFIED_CANDIDATE — Arbiter 48
 - Papers: 3 | citations signal: 0
 - Annotation support: False | Ensembl verified: False
 - Mechanisms: DNA repair, genome maintenance, immune, inflammation, mitochondria, senescence
 - Genes: DDR, RNA-
 - Sources: PMID:43017736, PMID:43017737, PMID:43017742
-- Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
-
-### Framework for — UNVERIFIED_CANDIDATE — Arbiter 48
-- Papers: 3 | citations signal: 0
-- Annotation support: False | Ensembl verified: False
-- Mechanisms: autophagy, immune, inflammation, mitochondria, senescence
-- Genes: AP-1, HERB-, NF-, PPI, TCM, TCM-, TTD
-- Sources: PMID:42776723, PMID:42940119, PMID:43180865
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
 
 ### Rather than — UNVERIFIED_CANDIDATE — Arbiter 48
@@ -60,12 +76,12 @@
 - Sources: PMID:42765942, PMID:42774813, PMID:42940119
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
 
-### The present — UNVERIFIED_CANDIDATE — Arbiter 48
+### Our findings — UNVERIFIED_CANDIDATE — Arbiter 45
 - Papers: 3 | citations signal: 0
 - Annotation support: False | Ensembl verified: False
-- Mechanisms: inflammation, ion channel, mitochondria
-- Genes: CIIMET, LDH, MS, TRPV1
-- Sources: PMID:42741776, PMID:42941783, PMID:43136019
+- Mechanisms: coagulation, thrombosis
+- Genes: ACT-, B12, CS585, HRDE-1, HRDE-1-, IGF-1, IIS, IP
+- Sources: PMID:43042730, PMID:43167802, PMID:43205030
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
 
 ### Despite its — UNVERIFIED_CANDIDATE — Arbiter 45
@@ -91,19 +107,3 @@
 - Genes: A2, AGAP, BMK, CCI, CLR, LD50, PF00068, PF01421
 - Sources: PMID:41893543, PMID:43083163
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
-
-### Mechanistic insights — UNVERIFIED_CANDIDATE — Arbiter 44
-- Papers: 2 | citations signal: 1
-- Annotation support: False | Ensembl verified: False
-- Mechanisms: inflammation, ion channel, neuroprotection
-- Genes: FDA-, LDH, TRPV1, US
-- Sources: PMID:41888060, PMID:43136019
-- Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
-
-### Infectious diseases — UNVERIFIED_CANDIDATE — Arbiter 44
-- Papers: 1 | citations signal: 0
-- Annotation support: True | Ensembl verified: False
-- Mechanisms: GLP-1, immune, inflammation
-- Genes: GLP-, GLP-1, GLP-1R, GLP-1RA
-- Sources: PMID:43009698
-- Morpheus: single-paper dependence, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
