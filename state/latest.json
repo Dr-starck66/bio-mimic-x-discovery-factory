@@ -1,100 +1,43 @@
 {
   "candidates": [
     {
-      "annotation_support": false,
-      "arbiter": 55,
+      "annotation_support": true,
+      "arbiter": 64,
       "blocked": false,
-      "citations": 8,
-      "disagreement": 0,
+      "citations": 7,
+      "disagreement": 12,
       "ensembl_species": null,
       "ensembl_verified": false,
-      "evidence_evaluator": 55,
+      "evidence_evaluator": 61,
       "genes": [
-        "DNA-",
-        "EIF2AK2",
-        "H1",
-        "N50",
-        "PKR",
-        "RNA-"
+        "ECM",
+        "GO",
+        "KEGG",
+        "SIFT4G"
       ],
       "mechanisms": [
-        "DNA repair",
+        "extracellular matrix",
+        "fibrosis",
         "genome maintenance",
-        "immune"
-      ],
-      "morpheus_flags": [
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "Insights into",
-      "paper_count": 3,
-      "skeptic_evaluator": 55,
-      "sources": [
-        "PMID:41960904",
-        "PMID:42154556",
-        "PMID:42649300"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "longevity_dna"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 50,
-      "blocked": false,
-      "citations": 0,
-      "disagreement": 10,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 57,
-      "genes": [
-        "AP-1",
-        "ECMO",
-        "ECMO-",
-        "HERB-",
-        "IHN",
-        "NF-",
-        "PPI",
-        "TCM",
-        "TCM-",
-        "TTD"
-      ],
-      "mechanisms": [
-        "autophagy",
-        "coagulation",
         "immune",
-        "inflammation",
-        "mitochondria",
-        "senescence",
-        "thrombosis"
+        "regeneration"
       ],
       "morpheus_flags": [
-        "taxon not annotation-supported",
         "taxon not Ensembl-verified",
-        "weak citation signal",
         "phylogeny confound must be tested",
         "correlation does not establish causality",
         "human functional divergence remains possible"
       ],
-      "name": "Framework for",
-      "paper_count": 4,
-      "skeptic_evaluator": 47,
+      "name": "Acomys cahirinus",
+      "paper_count": 2,
+      "skeptic_evaluator": 73,
       "sources": [
-        "PMID:42776723",
-        "PMID:42940119",
-        "PMID:42940760",
-        "PMID:43180865"
+        "PMID:41732917",
+        "PMID:43176526"
       ],
-      "status": "UNVERIFIED_CANDIDATE",
+      "status": "PLAUSIBLE_CANDIDATE",
       "tracks": [
-        "infection_tolerance",
-        "longevity_dna",
-        "pain_neuro",
-        "thrombosis_immobility"
+        "regeneration"
       ]
     },
     {
@@ -102,56 +45,10 @@
       "arbiter": 50,
       "blocked": false,
       "citations": 0,
-      "disagreement": 10,
+      "disagreement": 13,
       "ensembl_species": null,
       "ensembl_verified": false,
-      "evidence_evaluator": 57,
-      "genes": [
-        "ASF",
-        "SI",
-        "TOR-"
-      ],
-      "mechanisms": [
-        "antioxidant",
-        "immune",
-        "ion channel",
-        "mitochondria",
-        "senescence",
-        "stem cell"
-      ],
-      "morpheus_flags": [
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "Within this",
-      "paper_count": 4,
-      "skeptic_evaluator": 47,
-      "sources": [
-        "PMID:41745735",
-        "PMID:42280674",
-        "PMID:42375388",
-        "PMID:42840963"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "infection_tolerance",
-        "longevity_dna",
-        "pain_neuro"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 50,
-      "blocked": false,
-      "citations": 0,
-      "disagreement": 10,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 57,
+      "evidence_evaluator": 60,
       "genes": [
         "GABA",
         "II",
@@ -165,6 +62,7 @@
         "immune",
         "inflammation",
         "ion channel",
+        "regeneration",
         "stem cell"
       ],
       "morpheus_flags": [
@@ -176,9 +74,10 @@
         "human functional divergence remains possible"
       ],
       "name": "Future research",
-      "paper_count": 4,
+      "paper_count": 5,
       "skeptic_evaluator": 47,
       "sources": [
+        "PMID:42599176",
         "PMID:42864324",
         "PMID:43093997",
         "PMID:43095266",
@@ -187,7 +86,8 @@
       "status": "UNVERIFIED_CANDIDATE",
       "tracks": [
         "infection_tolerance",
-        "pain_neuro"
+        "pain_neuro",
+        "regeneration"
       ]
     },
     {
@@ -195,20 +95,34 @@
       "arbiter": 50,
       "blocked": false,
       "citations": 0,
-      "disagreement": 10,
+      "disagreement": 13,
       "ensembl_species": null,
       "ensembl_verified": false,
-      "evidence_evaluator": 57,
+      "evidence_evaluator": 60,
       "genes": [
         "ACS",
+        "AKT",
         "ARIES-HM3",
+        "III",
+        "MAPK",
         "MCS",
+        "PI3K",
+        "SMAD",
+        "TGF-",
         "XI",
         "XII"
       ],
       "mechanisms": [
+        "Wnt",
+        "angiogenesis",
+        "antioxidant",
         "coagulation",
+        "extracellular matrix",
+        "fibrosis",
+        "immune",
+        "inflammation",
         "ion channel",
+        "regeneration",
         "thrombosis"
       ],
       "morpheus_flags": [
@@ -220,10 +134,11 @@
         "human functional divergence remains possible"
       ],
       "name": "Recent advances",
-      "paper_count": 4,
+      "paper_count": 5,
       "skeptic_evaluator": 47,
       "sources": [
         "PMC:PMC13673108",
+        "PMID:42343448",
         "PMID:42506706",
         "PMID:42886412",
         "PMID:43143485"
@@ -231,6 +146,7 @@
       "status": "UNVERIFIED_CANDIDATE",
       "tracks": [
         "pain_neuro",
+        "regeneration",
         "thrombosis_immobility"
       ]
     },
@@ -261,7 +177,7 @@
         "coagulation",
         "inflammation",
         "ion channel",
-        "mitochondria",
+        "regeneration",
         "thrombosis"
       ],
       "morpheus_flags": [
@@ -276,14 +192,110 @@
       "paper_count": 4,
       "skeptic_evaluator": 47,
       "sources": [
+        "PMID:41598274",
         "PMID:42741776",
         "PMID:42793169",
-        "PMID:42941783",
         "PMID:43136019"
       ],
       "status": "UNVERIFIED_CANDIDATE",
       "tracks": [
-        "longevity_dna",
+        "pain_neuro",
+        "regeneration",
+        "thrombosis_immobility"
+      ]
+    },
+    {
+      "annotation_support": false,
+      "arbiter": 48,
+      "blocked": false,
+      "citations": 0,
+      "disagreement": 2,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 49,
+      "genes": [
+        "D-",
+        "ECM",
+        "PRISMA-"
+      ],
+      "mechanisms": [
+        "antioxidant",
+        "coagulation",
+        "extracellular matrix",
+        "inflammation",
+        "regeneration",
+        "thrombosis"
+      ],
+      "morpheus_flags": [
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "weak citation signal",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "The review",
+      "paper_count": 3,
+      "skeptic_evaluator": 47,
+      "sources": [
+        "PMID:42799204",
+        "PMID:43044392",
+        "PMID:43044671"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "infection_tolerance",
+        "regeneration",
+        "thrombosis_immobility"
+      ]
+    },
+    {
+      "annotation_support": false,
+      "arbiter": 48,
+      "blocked": false,
+      "citations": 0,
+      "disagreement": 2,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 49,
+      "genes": [
+        "AP-1",
+        "ECMO",
+        "ECMO-",
+        "HERB-",
+        "IHN",
+        "NF-",
+        "PPI",
+        "TCM",
+        "TCM-",
+        "TTD"
+      ],
+      "mechanisms": [
+        "coagulation",
+        "immune",
+        "inflammation",
+        "mitochondria",
+        "thrombosis"
+      ],
+      "morpheus_flags": [
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "weak citation signal",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "Framework for",
+      "paper_count": 3,
+      "skeptic_evaluator": 47,
+      "sources": [
+        "PMID:42940119",
+        "PMID:42940760",
+        "PMID:43180865"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "infection_tolerance",
         "pain_neuro",
         "thrombosis_immobility"
       ]
@@ -298,16 +310,14 @@
       "ensembl_verified": false,
       "evidence_evaluator": 49,
       "genes": [
-        "DDR",
-        "RNA-"
+        "ASF",
+        "SI"
       ],
       "mechanisms": [
-        "DNA repair",
-        "genome maintenance",
         "immune",
-        "inflammation",
+        "ion channel",
         "mitochondria",
-        "senescence"
+        "stem cell"
       ],
       "morpheus_flags": [
         "taxon not annotation-supported",
@@ -317,18 +327,19 @@
         "correlation does not establish causality",
         "human functional divergence remains possible"
       ],
-      "name": "Developmental circuits",
+      "name": "Within this",
       "paper_count": 3,
       "skeptic_evaluator": 47,
       "sources": [
-        "PMID:43017736",
-        "PMID:43017737",
-        "PMID:43017742"
+        "PMID:41745735",
+        "PMID:42450167",
+        "PMID:42840963"
       ],
       "status": "UNVERIFIED_CANDIDATE",
       "tracks": [
         "infection_tolerance",
-        "longevity_dna"
+        "pain_neuro",
+        "regeneration"
       ]
     },
     {
@@ -341,20 +352,29 @@
       "ensembl_verified": false,
       "evidence_evaluator": 49,
       "genes": [
-        "AP-1",
-        "EBV",
-        "ETBF",
-        "IFN",
+        "AI-",
+        "IND",
+        "LC3-",
+        "MAPK",
         "NF-",
-        "PRR"
+        "OCTA",
+        "RNA-",
+        "SD-OCT",
+        "SVHRSP",
+        "SVHRSP-",
+        "VEGF"
       ],
       "mechanisms": [
+        "Wnt",
+        "antioxidant",
         "autophagy",
         "immune",
         "inflammation",
-        "interferon",
-        "mitochondria",
-        "proteostasis"
+        "ion channel",
+        "neuroprotection",
+        "oxidative stress",
+        "regeneration",
+        "thrombosis"
       ],
       "morpheus_flags": [
         "taxon not annotation-supported",
@@ -364,45 +384,41 @@
         "correlation does not establish causality",
         "human functional divergence remains possible"
       ],
-      "name": "Rather than",
+      "name": "Mechanisms and",
       "paper_count": 3,
       "skeptic_evaluator": 47,
       "sources": [
-        "PMID:42765942",
-        "PMID:42774813",
-        "PMID:42940119"
+        "PMID:42352053",
+        "PMID:42755729",
+        "PMID:43091899"
       ],
       "status": "UNVERIFIED_CANDIDATE",
       "tracks": [
-        "infection_tolerance",
-        "longevity_dna"
+        "pain_neuro",
+        "regeneration",
+        "thrombosis_immobility"
       ]
     },
     {
       "annotation_support": false,
-      "arbiter": 45,
+      "arbiter": 48,
       "blocked": false,
       "citations": 0,
-      "disagreement": 3,
+      "disagreement": 2,
       "ensembl_species": null,
       "ensembl_verified": false,
-      "evidence_evaluator": 44,
+      "evidence_evaluator": 49,
       "genes": [
         "ACT-",
+        "ALP",
         "B12",
         "CS585",
-        "HRDE-1",
-        "HRDE-1-",
-        "IGF-1",
-        "IIS",
         "IP",
-        "RNA-",
-        "STATEMENT",
-        "UV",
-        "UV-"
+        "STATEMENT"
       ],
       "mechanisms": [
         "coagulation",
+        "regeneration",
         "thrombosis"
       ],
       "morpheus_flags": [
@@ -417,37 +433,50 @@
       "paper_count": 3,
       "skeptic_evaluator": 47,
       "sources": [
-        "PMID:43042730",
         "PMID:43167802",
-        "PMID:43205030"
+        "PMID:43205030",
+        "PMID:43223106"
       ],
       "status": "UNVERIFIED_CANDIDATE",
       "tracks": [
-        "longevity_dna",
         "pain_neuro",
+        "regeneration",
         "thrombosis_immobility"
       ]
     },
     {
       "annotation_support": false,
-      "arbiter": 45,
+      "arbiter": 48,
       "blocked": false,
-      "citations": 2,
-      "disagreement": 3,
+      "citations": 1,
+      "disagreement": 4,
       "ensembl_species": null,
       "ensembl_verified": false,
-      "evidence_evaluator": 44,
+      "evidence_evaluator": 51,
       "genes": [
-        "CIIMET",
-        "H1",
-        "MS",
-        "N50"
+        "A2",
+        "AKT",
+        "CLR",
+        "ESM",
+        "FDA-",
+        "FGF9-",
+        "IL-",
+        "MARC",
+        "PF00068",
+        "PF01421",
+        "PF01549",
+        "PF05826",
+        "PF06607",
+        "SH-SY5Y",
+        "TNF-",
+        "WIHN"
       ],
       "mechanisms": [
-        "DNA repair",
+        "Wnt",
         "immune",
-        "inflammation",
-        "ion channel"
+        "ion channel",
+        "regeneration",
+        "stem cell"
       ],
       "morpheus_flags": [
         "taxon not annotation-supported",
@@ -457,17 +486,67 @@
         "correlation does not establish causality",
         "human functional divergence remains possible"
       ],
-      "name": "Despite its",
-      "paper_count": 2,
+      "name": "Taken together",
+      "paper_count": 3,
       "skeptic_evaluator": 47,
       "sources": [
-        "PMID:42154556",
-        "PMID:42741776"
+        "PMID:42164994",
+        "PMID:42529170",
+        "PMID:43083163"
       ],
       "status": "UNVERIFIED_CANDIDATE",
       "tracks": [
-        "longevity_dna",
-        "pain_neuro"
+        "pain_neuro",
+        "regeneration"
+      ]
+    },
+    {
+      "annotation_support": false,
+      "arbiter": 48,
+      "blocked": false,
+      "citations": 0,
+      "disagreement": 2,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 49,
+      "genes": [
+        "ECMO",
+        "ECMO-",
+        "ICI-",
+        "IHN",
+        "MN"
+      ],
+      "mechanisms": [
+        "angiogenesis",
+        "coagulation",
+        "extracellular matrix",
+        "hypoxia",
+        "immune",
+        "inflammation",
+        "oxidative stress",
+        "regeneration",
+        "thrombosis"
+      ],
+      "morpheus_flags": [
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "weak citation signal",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "The evidence",
+      "paper_count": 3,
+      "skeptic_evaluator": 47,
+      "sources": [
+        "PMID:42940760",
+        "PMID:42964994",
+        "PMID:43104549"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "regeneration",
+        "thrombosis_immobility"
       ]
     },
     {
@@ -600,6 +679,46 @@
       ]
     },
     {
+      "annotation_support": false,
+      "arbiter": 44,
+      "blocked": false,
+      "citations": 1,
+      "disagreement": 4,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 43,
+      "genes": [
+        "ESM",
+        "FDA-",
+        "MARC"
+      ],
+      "mechanisms": [
+        "immune",
+        "ion channel",
+        "stem cell"
+      ],
+      "morpheus_flags": [
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "weak citation signal",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "Despite the",
+      "paper_count": 2,
+      "skeptic_evaluator": 47,
+      "sources": [
+        "PMID:42164994",
+        "PMID:42450167"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "pain_neuro",
+        "regeneration"
+      ]
+    },
+    {
       "annotation_support": true,
       "arbiter": 44,
       "blocked": false,
@@ -721,6 +840,44 @@
     },
     {
       "annotation_support": true,
+      "arbiter": 44,
+      "blocked": false,
+      "citations": 0,
+      "disagreement": 5,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 48,
+      "genes": [
+        "GO",
+        "KEGG",
+        "SIFT4G"
+      ],
+      "mechanisms": [
+        "fibrosis",
+        "genome maintenance",
+        "regeneration"
+      ],
+      "morpheus_flags": [
+        "single-paper dependence",
+        "taxon not Ensembl-verified",
+        "weak citation signal",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "Cairo spiny",
+      "paper_count": 1,
+      "skeptic_evaluator": 43,
+      "sources": [
+        "PMID:43176526"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "regeneration"
+      ]
+    },
+    {
+      "annotation_support": true,
       "arbiter": 43,
       "blocked": false,
       "citations": 0,
@@ -811,16 +968,14 @@
         "H5N1",
         "PRR",
         "PRR-",
-        "SARS-",
-        "SIRT2"
+        "ROS-",
+        "SARS-"
       ],
       "mechanisms": [
+        "antioxidant",
         "immune",
-        "inflammation",
         "interferon",
-        "mitochondria",
-        "oxidative stress",
-        "senescence"
+        "regeneration"
       ],
       "morpheus_flags": [
         "taxon not annotation-supported",
@@ -835,12 +990,12 @@
       "skeptic_evaluator": 47,
       "sources": [
         "PMID:42849730",
-        "PMID:42928844"
+        "PMID:43139822"
       ],
       "status": "UNVERIFIED_CANDIDATE",
       "tracks": [
         "infection_tolerance",
-        "longevity_dna"
+        "regeneration"
       ]
     },
     {
@@ -853,55 +1008,18 @@
       "ensembl_verified": false,
       "evidence_evaluator": 41,
       "genes": [
-        "D-",
-        "PRISMA-"
-      ],
-      "mechanisms": [
-        "antioxidant",
-        "coagulation",
-        "thrombosis"
-      ],
-      "morpheus_flags": [
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "The review",
-      "paper_count": 2,
-      "skeptic_evaluator": 47,
-      "sources": [
-        "PMID:43044392",
-        "PMID:43044671"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "infection_tolerance",
-        "thrombosis_immobility"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 42,
-      "blocked": false,
-      "citations": 0,
-      "disagreement": 6,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 41,
-      "genes": [
+        "AP-1",
         "EBV",
         "ETBF",
         "IFN",
+        "NF-",
         "PRR"
       ],
       "mechanisms": [
         "immune",
         "inflammation",
         "interferon",
-        "regeneration"
+        "mitochondria"
       ],
       "morpheus_flags": [
         "taxon not annotation-supported",
@@ -911,64 +1029,16 @@
         "correlation does not establish causality",
         "human functional divergence remains possible"
       ],
-      "name": "Understanding this",
+      "name": "Rather than",
       "paper_count": 2,
       "skeptic_evaluator": 47,
       "sources": [
-        "PMID:42715610",
-        "PMID:42774813"
+        "PMID:42774813",
+        "PMID:42940119"
       ],
       "status": "UNVERIFIED_CANDIDATE",
       "tracks": [
-        "infection_tolerance",
-        "longevity_dna"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 42,
-      "blocked": false,
-      "citations": 0,
-      "disagreement": 6,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 41,
-      "genes": [
-        "AI-",
-        "IND",
-        "LC3-",
-        "RNA-",
-        "SVHRSP",
-        "SVHRSP-"
-      ],
-      "mechanisms": [
-        "antioxidant",
-        "autophagy",
-        "inflammation",
-        "ion channel",
-        "neuroprotection",
-        "oxidative stress",
-        "thrombosis"
-      ],
-      "morpheus_flags": [
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "Mechanisms and",
-      "paper_count": 2,
-      "skeptic_evaluator": 47,
-      "sources": [
-        "PMID:42352053",
-        "PMID:43091899"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "pain_neuro",
-        "thrombosis_immobility"
+        "infection_tolerance"
       ]
     },
     {
@@ -1030,13 +1100,17 @@
       "ensembl_verified": false,
       "evidence_evaluator": 41,
       "genes": [
-        "RNA-"
+        "A-",
+        "M1",
+        "M2",
+        "PDA",
+        "RT-"
       ],
       "mechanisms": [
-        "autophagy",
-        "extracellular matrix",
-        "inflammation",
-        "senescence"
+        "antioxidant",
+        "fibrosis",
+        "immune",
+        "regeneration"
       ],
       "morpheus_flags": [
         "taxon not annotation-supported",
@@ -1046,16 +1120,17 @@
         "correlation does not establish causality",
         "human functional divergence remains possible"
       ],
-      "name": "The hallmarks",
+      "name": "Transcriptomic and",
       "paper_count": 2,
       "skeptic_evaluator": 47,
       "sources": [
-        "PMID:42776723",
-        "PMID:42794511"
+        "PMID:41636017",
+        "PMID:42992883"
       ],
       "status": "UNVERIFIED_CANDIDATE",
       "tracks": [
-        "longevity_dna"
+        "pain_neuro",
+        "regeneration"
       ]
     },
     {
@@ -1068,15 +1143,20 @@
       "ensembl_verified": false,
       "evidence_evaluator": 41,
       "genes": [
-        "ECMO",
-        "ECMO-",
-        "ICI-",
-        "IHN"
+        "COVID-19",
+        "DENV",
+        "JEV",
+        "SARS-",
+        "WNV",
+        "YFV",
+        "ZIKV"
       ],
       "mechanisms": [
         "coagulation",
         "immune",
         "inflammation",
+        "regeneration",
+        "stem cell",
         "thrombosis"
       ],
       "morpheus_flags": [
@@ -1087,15 +1167,16 @@
         "correlation does not establish causality",
         "human functional divergence remains possible"
       ],
-      "name": "The evidence",
+      "name": "Lessons from",
       "paper_count": 2,
       "skeptic_evaluator": 47,
       "sources": [
-        "PMID:42940760",
-        "PMID:43104549"
+        "PMID:42878876",
+        "PMID:42944079"
       ],
       "status": "UNVERIFIED_CANDIDATE",
       "tracks": [
+        "regeneration",
         "thrombosis_immobility"
       ]
     },
@@ -1153,38 +1234,176 @@
     },
     {
       "annotation_support": false,
-      "arbiter": 40,
+      "arbiter": 42,
       "blocked": false,
-      "citations": 5,
-      "disagreement": 7,
-      "ensembl_species": "myotis_lucifugus",
-      "ensembl_verified": true,
-      "evidence_evaluator": 38,
+      "citations": 0,
+      "disagreement": 6,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 41,
       "genes": [
-        "DNA-",
-        "EIF2AK2",
-        "PKR",
-        "RNA-"
+        "A2",
+        "ADP",
+        "NO",
+        "P-",
+        "PAC-1",
+        "PKC",
+        "PPT",
+        "U46619"
       ],
       "mechanisms": [
-        "immune"
+        "coagulation",
+        "regeneration",
+        "thrombosis"
       ],
       "morpheus_flags": [
-        "single-paper dependence",
         "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "weak citation signal",
         "phylogeny confound must be tested",
         "correlation does not establish causality",
         "human functional divergence remains possible"
       ],
-      "name": "Myotis lucifugus",
-      "paper_count": 1,
-      "skeptic_evaluator": 45,
+      "name": "Our results",
+      "paper_count": 2,
+      "skeptic_evaluator": 47,
       "sources": [
-        "PMID:42649300"
+        "PMID:41598274",
+        "PMID:42793169"
       ],
       "status": "UNVERIFIED_CANDIDATE",
       "tracks": [
-        "longevity_dna"
+        "regeneration",
+        "thrombosis_immobility"
+      ]
+    },
+    {
+      "annotation_support": false,
+      "arbiter": 42,
+      "blocked": false,
+      "citations": 0,
+      "disagreement": 6,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 41,
+      "genes": [
+        "A-",
+        "AI-",
+        "M1",
+        "M2",
+        "PDA"
+      ],
+      "mechanisms": [
+        "antioxidant",
+        "extracellular matrix",
+        "fibrosis",
+        "immune",
+        "regeneration"
+      ],
+      "morpheus_flags": [
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "weak citation signal",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "Achieving scarless",
+      "paper_count": 2,
+      "skeptic_evaluator": 47,
+      "sources": [
+        "PMID:41636017",
+        "PMID:42781429"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "regeneration"
+      ]
+    },
+    {
+      "annotation_support": false,
+      "arbiter": 42,
+      "blocked": false,
+      "citations": 0,
+      "disagreement": 6,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 41,
+      "genes": [
+        "AB",
+        "AB-",
+        "MN",
+        "PBD",
+        "PCNA",
+        "PCNA-",
+        "PLGA",
+        "QR",
+        "RT-PCR",
+        "SBECD",
+        "TGF-"
+      ],
+      "mechanisms": [
+        "extracellular matrix",
+        "fibrosis",
+        "inflammation",
+        "oxidative stress",
+        "regeneration"
+      ],
+      "morpheus_flags": [
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "weak citation signal",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "Burn wounds",
+      "paper_count": 2,
+      "skeptic_evaluator": 47,
+      "sources": [
+        "PMID:42702818",
+        "PMID:42949795"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "regeneration"
+      ]
+    },
+    {
+      "annotation_support": false,
+      "arbiter": 40,
+      "blocked": false,
+      "citations": 0,
+      "disagreement": 2,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 41,
+      "genes": [],
+      "mechanisms": [
+        "immune",
+        "inflammation",
+        "thrombosis"
+      ],
+      "morpheus_flags": [
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "no gene symbol candidate",
+        "weak citation signal",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "The influence",
+      "paper_count": 2,
+      "skeptic_evaluator": 39,
+      "sources": [
+        "PMID:43086279",
+        "PMID:43175086"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "regeneration",
+        "thrombosis_immobility"
       ]
     },
     {
@@ -1299,6 +1518,46 @@
       ]
     },
     {
+      "annotation_support": false,
+      "arbiter": 39,
+      "blocked": false,
+      "citations": 0,
+      "disagreement": 11,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 36,
+      "genes": [
+        "PBD",
+        "PCNA",
+        "PCNA-",
+        "RT-PCR"
+      ],
+      "mechanisms": [
+        "fibrosis",
+        "regeneration"
+      ],
+      "morpheus_flags": [
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "weak citation signal",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "Although the",
+      "paper_count": 2,
+      "skeptic_evaluator": 47,
+      "sources": [
+        "PMID:42646476",
+        "PMID:42702818"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "pain_neuro",
+        "regeneration"
+      ]
+    },
+    {
       "annotation_support": true,
       "arbiter": 38,
       "blocked": false,
@@ -1331,51 +1590,6 @@
       "status": "UNVERIFIED_CANDIDATE",
       "tracks": [
         "thrombosis_immobility"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 36,
-      "blocked": false,
-      "citations": 1,
-      "disagreement": 14,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 33,
-      "genes": [
-        "A2",
-        "CLR",
-        "ESM",
-        "FDA-",
-        "MARC",
-        "PF00068",
-        "PF01421",
-        "PF01549",
-        "PF05826",
-        "PF06607",
-        "SH-SY5Y"
-      ],
-      "mechanisms": [
-        "ion channel"
-      ],
-      "morpheus_flags": [
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "Taken together",
-      "paper_count": 2,
-      "skeptic_evaluator": 47,
-      "sources": [
-        "PMID:42164994",
-        "PMID:43083163"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "pain_neuro"
       ]
     },
     {
@@ -1424,6 +1638,256 @@
       "status": "UNVERIFIED_CANDIDATE",
       "tracks": [
         "pain_neuro"
+      ]
+    },
+    {
+      "annotation_support": false,
+      "arbiter": 34,
+      "blocked": false,
+      "citations": 7,
+      "disagreement": 5,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 38,
+      "genes": [
+        "ECM"
+      ],
+      "mechanisms": [
+        "extracellular matrix",
+        "fibrosis",
+        "immune",
+        "regeneration"
+      ],
+      "morpheus_flags": [
+        "single-paper dependence",
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "Proactive and",
+      "paper_count": 1,
+      "skeptic_evaluator": 33,
+      "sources": [
+        "PMID:41732917"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "regeneration"
+      ]
+    },
+    {
+      "annotation_support": false,
+      "arbiter": 34,
+      "blocked": false,
+      "citations": 7,
+      "disagreement": 5,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 38,
+      "genes": [
+        "ECM"
+      ],
+      "mechanisms": [
+        "extracellular matrix",
+        "fibrosis",
+        "immune",
+        "regeneration"
+      ],
+      "morpheus_flags": [
+        "single-paper dependence",
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "Pathological scarring",
+      "paper_count": 1,
+      "skeptic_evaluator": 33,
+      "sources": [
+        "PMID:41732917"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "regeneration"
+      ]
+    },
+    {
+      "annotation_support": false,
+      "arbiter": 34,
+      "blocked": false,
+      "citations": 7,
+      "disagreement": 5,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 38,
+      "genes": [
+        "ECM"
+      ],
+      "mechanisms": [
+        "extracellular matrix",
+        "fibrosis",
+        "immune",
+        "regeneration"
+      ],
+      "morpheus_flags": [
+        "single-paper dependence",
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "Building upon",
+      "paper_count": 1,
+      "skeptic_evaluator": 33,
+      "sources": [
+        "PMID:41732917"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "regeneration"
+      ]
+    },
+    {
+      "annotation_support": false,
+      "arbiter": 34,
+      "blocked": false,
+      "citations": 7,
+      "disagreement": 5,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 38,
+      "genes": [
+        "ECM"
+      ],
+      "mechanisms": [
+        "extracellular matrix",
+        "fibrosis",
+        "immune",
+        "regeneration"
+      ],
+      "morpheus_flags": [
+        "single-paper dependence",
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "Through interdisciplinary",
+      "paper_count": 1,
+      "skeptic_evaluator": 33,
+      "sources": [
+        "PMID:41732917"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "regeneration"
+      ]
+    },
+    {
+      "annotation_support": false,
+      "arbiter": 32,
+      "blocked": false,
+      "citations": 17,
+      "disagreement": 2,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 31,
+      "genes": [
+        "WIHN"
+      ],
+      "mechanisms": [
+        "inflammation"
+      ],
+      "morpheus_flags": [
+        "single-paper dependence",
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "Spatiotemporal dynamics",
+      "paper_count": 1,
+      "skeptic_evaluator": 33,
+      "sources": [
+        "PMID:41535676"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "regeneration"
+      ]
+    },
+    {
+      "annotation_support": false,
+      "arbiter": 32,
+      "blocked": false,
+      "citations": 17,
+      "disagreement": 2,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 31,
+      "genes": [
+        "WIHN"
+      ],
+      "mechanisms": [
+        "inflammation"
+      ],
+      "morpheus_flags": [
+        "single-paper dependence",
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "Mammalian wound",
+      "paper_count": 1,
+      "skeptic_evaluator": 33,
+      "sources": [
+        "PMID:41535676"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "regeneration"
+      ]
+    },
+    {
+      "annotation_support": false,
+      "arbiter": 32,
+      "blocked": false,
+      "citations": 17,
+      "disagreement": 2,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 31,
+      "genes": [
+        "WIHN"
+      ],
+      "mechanisms": [
+        "inflammation"
+      ],
+      "morpheus_flags": [
+        "single-paper dependence",
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "Special attention",
+      "paper_count": 1,
+      "skeptic_evaluator": 33,
+      "sources": [
+        "PMID:41535676"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "regeneration"
       ]
     },
     {
@@ -1578,154 +2042,6 @@
       "status": "UNVERIFIED_CANDIDATE",
       "tracks": [
         "pain_neuro"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 29,
-      "blocked": false,
-      "citations": 5,
-      "disagreement": 5,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 28,
-      "genes": [
-        "DNA-",
-        "EIF2AK2",
-        "PKR",
-        "RNA-"
-      ],
-      "mechanisms": [
-        "immune"
-      ],
-      "morpheus_flags": [
-        "single-paper dependence",
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "Myotis bat",
-      "paper_count": 1,
-      "skeptic_evaluator": 33,
-      "sources": [
-        "PMID:42649300"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "longevity_dna"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 29,
-      "blocked": false,
-      "citations": 5,
-      "disagreement": 5,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 28,
-      "genes": [
-        "DNA-",
-        "EIF2AK2",
-        "PKR",
-        "RNA-"
-      ],
-      "mechanisms": [
-        "immune"
-      ],
-      "morpheus_flags": [
-        "single-paper dependence",
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "The genus",
-      "paper_count": 1,
-      "skeptic_evaluator": 33,
-      "sources": [
-        "PMID:42649300"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "longevity_dna"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 29,
-      "blocked": false,
-      "citations": 5,
-      "disagreement": 5,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 28,
-      "genes": [
-        "DNA-",
-        "EIF2AK2",
-        "PKR",
-        "RNA-"
-      ],
-      "mechanisms": [
-        "immune"
-      ],
-      "morpheus_flags": [
-        "single-paper dependence",
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "Myotis species",
-      "paper_count": 1,
-      "skeptic_evaluator": 33,
-      "sources": [
-        "PMID:42649300"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "longevity_dna"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 29,
-      "blocked": false,
-      "citations": 5,
-      "disagreement": 5,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 28,
-      "genes": [
-        "DNA-",
-        "EIF2AK2",
-        "PKR",
-        "RNA-"
-      ],
-      "mechanisms": [
-        "immune"
-      ],
-      "morpheus_flags": [
-        "single-paper dependence",
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "Using genome-wide",
-      "paper_count": 1,
-      "skeptic_evaluator": 33,
-      "sources": [
-        "PMID:42649300"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "longevity_dna"
       ]
     },
     {
@@ -2101,19 +2417,22 @@
       "annotation_support": false,
       "arbiter": 28,
       "blocked": false,
-      "citations": 3,
-      "disagreement": 12,
+      "citations": 1,
+      "disagreement": 10,
       "ensembl_species": null,
       "ensembl_verified": false,
-      "evidence_evaluator": 37,
+      "evidence_evaluator": 35,
       "genes": [
-        "AKT",
-        "PI3K"
+        "BSNF",
+        "ECM",
+        "M2",
+        "SFMA",
+        "YAP"
       ],
       "mechanisms": [
-        "Wnt",
+        "extracellular matrix",
         "immune",
-        "p53"
+        "regeneration"
       ],
       "morpheus_flags": [
         "single-paper dependence",
@@ -2124,34 +2443,37 @@
         "correlation does not establish causality",
         "human functional divergence remains possible"
       ],
-      "name": "Neurodegeneration and",
+      "name": "Reduced wound",
       "paper_count": 1,
       "skeptic_evaluator": 25,
       "sources": [
-        "PMID:41977178"
+        "PMID:41934824"
       ],
       "status": "UNVERIFIED_CANDIDATE",
       "tracks": [
-        "longevity_dna"
+        "regeneration"
       ]
     },
     {
       "annotation_support": false,
       "arbiter": 28,
       "blocked": false,
-      "citations": 3,
-      "disagreement": 12,
+      "citations": 1,
+      "disagreement": 10,
       "ensembl_species": null,
       "ensembl_verified": false,
-      "evidence_evaluator": 37,
+      "evidence_evaluator": 35,
       "genes": [
-        "AKT",
-        "PI3K"
+        "BSNF",
+        "ECM",
+        "M2",
+        "SFMA",
+        "YAP"
       ],
       "mechanisms": [
-        "Wnt",
+        "extracellular matrix",
         "immune",
-        "p53"
+        "regeneration"
       ],
       "morpheus_flags": [
         "single-paper dependence",
@@ -2162,34 +2484,37 @@
         "correlation does not establish causality",
         "human functional divergence remains possible"
       ],
-      "name": "Understanding the",
+      "name": "The hydrogels",
       "paper_count": 1,
       "skeptic_evaluator": 25,
       "sources": [
-        "PMID:41977178"
+        "PMID:41934824"
       ],
       "status": "UNVERIFIED_CANDIDATE",
       "tracks": [
-        "longevity_dna"
+        "regeneration"
       ]
     },
     {
       "annotation_support": false,
       "arbiter": 28,
       "blocked": false,
-      "citations": 3,
-      "disagreement": 12,
+      "citations": 1,
+      "disagreement": 10,
       "ensembl_species": null,
       "ensembl_verified": false,
-      "evidence_evaluator": 37,
+      "evidence_evaluator": 35,
       "genes": [
-        "AKT",
-        "PI3K"
+        "BSNF",
+        "ECM",
+        "M2",
+        "SFMA",
+        "YAP"
       ],
       "mechanisms": [
-        "Wnt",
+        "extracellular matrix",
         "immune",
-        "p53"
+        "regeneration"
       ],
       "morpheus_flags": [
         "single-paper dependence",
@@ -2200,15 +2525,15 @@
         "correlation does not establish causality",
         "human functional divergence remains possible"
       ],
-      "name": "Pathways promoting",
+      "name": "Mechanistic studies",
       "paper_count": 1,
       "skeptic_evaluator": 25,
       "sources": [
-        "PMID:41977178"
+        "PMID:41934824"
       ],
       "status": "UNVERIFIED_CANDIDATE",
       "tracks": [
-        "longevity_dna"
+        "regeneration"
       ]
     },
     {
@@ -3177,6 +3502,46 @@
       "ensembl_verified": false,
       "evidence_evaluator": 33,
       "genes": [
+        "EBV",
+        "ETBF",
+        "IFN",
+        "PRR"
+      ],
+      "mechanisms": [
+        "immune",
+        "inflammation",
+        "interferon"
+      ],
+      "morpheus_flags": [
+        "single-paper dependence",
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "weak citation signal",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "Understanding this",
+      "paper_count": 1,
+      "skeptic_evaluator": 25,
+      "sources": [
+        "PMID:42774813"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "infection_tolerance"
+      ]
+    },
+    {
+      "annotation_support": false,
+      "arbiter": 27,
+      "blocked": false,
+      "citations": 0,
+      "disagreement": 8,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 33,
+      "genes": [
         "ALD",
         "HBV",
         "HCV",
@@ -3335,452 +3700,6 @@
       "status": "UNVERIFIED_CANDIDATE",
       "tracks": [
         "pain_neuro"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 27,
-      "blocked": false,
-      "citations": 0,
-      "disagreement": 8,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 33,
-      "genes": [
-        "SIRT2"
-      ],
-      "mechanisms": [
-        "inflammation",
-        "mitochondria",
-        "oxidative stress",
-        "senescence"
-      ],
-      "morpheus_flags": [
-        "single-paper dependence",
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "Emerging evidence",
-      "paper_count": 1,
-      "skeptic_evaluator": 25,
-      "sources": [
-        "PMID:42928844"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "longevity_dna"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 27,
-      "blocked": false,
-      "citations": 0,
-      "disagreement": 8,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 33,
-      "genes": [
-        "B-",
-        "CD4",
-        "CD8",
-        "GZMB",
-        "GZMK",
-        "NK-",
-        "NLRP3"
-      ],
-      "mechanisms": [
-        "immune",
-        "inflammation",
-        "oxidative stress",
-        "stem cell"
-      ],
-      "morpheus_flags": [
-        "single-paper dependence",
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "Supercentenarians and",
-      "paper_count": 1,
-      "skeptic_evaluator": 25,
-      "sources": [
-        "PMID:42794847"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "longevity_dna"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 27,
-      "blocked": false,
-      "citations": 0,
-      "disagreement": 8,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 33,
-      "genes": [
-        "B-",
-        "CD4",
-        "CD8",
-        "GZMB",
-        "GZMK",
-        "NK-",
-        "NLRP3"
-      ],
-      "mechanisms": [
-        "immune",
-        "inflammation",
-        "oxidative stress",
-        "stem cell"
-      ],
-      "morpheus_flags": [
-        "single-paper dependence",
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "Findings from",
-      "paper_count": 1,
-      "skeptic_evaluator": 25,
-      "sources": [
-        "PMID:42794847"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "longevity_dna"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 27,
-      "blocked": false,
-      "citations": 0,
-      "disagreement": 8,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 33,
-      "genes": [
-        "B-",
-        "CD4",
-        "CD8",
-        "GZMB",
-        "GZMK",
-        "NK-",
-        "NLRP3"
-      ],
-      "mechanisms": [
-        "immune",
-        "inflammation",
-        "oxidative stress",
-        "stem cell"
-      ],
-      "morpheus_flags": [
-        "single-paper dependence",
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "Exceptional longevity",
-      "paper_count": 1,
-      "skeptic_evaluator": 25,
-      "sources": [
-        "PMID:42794847"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "longevity_dna"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 27,
-      "blocked": false,
-      "citations": 0,
-      "disagreement": 8,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 33,
-      "genes": [
-        "PAF",
-        "SASP",
-        "SCNT"
-      ],
-      "mechanisms": [
-        "mitochondria",
-        "proteostasis",
-        "regeneration",
-        "senescence",
-        "telomere"
-      ],
-      "morpheus_flags": [
-        "single-paper dependence",
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "The polycentric",
-      "paper_count": 1,
-      "skeptic_evaluator": 25,
-      "sources": [
-        "PMID:42862118"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "longevity_dna"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 27,
-      "blocked": false,
-      "citations": 0,
-      "disagreement": 8,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 33,
-      "genes": [
-        "PAF",
-        "SASP",
-        "SCNT"
-      ],
-      "mechanisms": [
-        "mitochondria",
-        "proteostasis",
-        "regeneration",
-        "senescence",
-        "telomere"
-      ],
-      "morpheus_flags": [
-        "single-paper dependence",
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "Clock shifts",
-      "paper_count": 1,
-      "skeptic_evaluator": 25,
-      "sources": [
-        "PMID:42862118"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "longevity_dna"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 27,
-      "blocked": false,
-      "citations": 0,
-      "disagreement": 8,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 33,
-      "genes": [
-        "RNA-"
-      ],
-      "mechanisms": [
-        "autophagy",
-        "extracellular matrix",
-        "inflammation"
-      ],
-      "morpheus_flags": [
-        "single-paper dependence",
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "Experimental studies",
-      "paper_count": 1,
-      "skeptic_evaluator": 25,
-      "sources": [
-        "PMID:42794511"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "longevity_dna"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 27,
-      "blocked": false,
-      "citations": 0,
-      "disagreement": 8,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 33,
-      "genes": [
-        "RNA-"
-      ],
-      "mechanisms": [
-        "autophagy",
-        "extracellular matrix",
-        "inflammation"
-      ],
-      "morpheus_flags": [
-        "single-paper dependence",
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "Future geroscience",
-      "paper_count": 1,
-      "skeptic_evaluator": 25,
-      "sources": [
-        "PMID:42794511"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "longevity_dna"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 27,
-      "blocked": false,
-      "citations": 0,
-      "disagreement": 8,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 33,
-      "genes": [
-        "DDR",
-        "RNA-"
-      ],
-      "mechanisms": [
-        "DNA repair",
-        "genome maintenance",
-        "immune",
-        "inflammation",
-        "mitochondria"
-      ],
-      "morpheus_flags": [
-        "single-paper dependence",
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "When genomes",
-      "paper_count": 1,
-      "skeptic_evaluator": 25,
-      "sources": [
-        "PMID:43017736"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "longevity_dna"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 27,
-      "blocked": false,
-      "citations": 0,
-      "disagreement": 8,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 33,
-      "genes": [
-        "DDR",
-        "RNA-"
-      ],
-      "mechanisms": [
-        "DNA repair",
-        "genome maintenance",
-        "immune",
-        "inflammation",
-        "mitochondria"
-      ],
-      "morpheus_flags": [
-        "single-paper dependence",
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "Two central",
-      "paper_count": 1,
-      "skeptic_evaluator": 25,
-      "sources": [
-        "PMID:43017736"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "longevity_dna"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 27,
-      "blocked": false,
-      "citations": 0,
-      "disagreement": 8,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 33,
-      "genes": [
-        "DDR",
-        "RNA-"
-      ],
-      "mechanisms": [
-        "DNA repair",
-        "genome maintenance",
-        "immune",
-        "inflammation",
-        "mitochondria"
-      ],
-      "morpheus_flags": [
-        "single-paper dependence",
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "name": "Recent work",
-      "paper_count": 1,
-      "skeptic_evaluator": 25,
-      "sources": [
-        "PMID:43017736"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "longevity_dna"
       ]
     },
     {
@@ -3977,50 +3896,6 @@
         "correlation does not establish causality",
         "human functional divergence remains possible"
       ],
-      "name": "Lessons from",
-      "paper_count": 1,
-      "skeptic_evaluator": 25,
-      "sources": [
-        "PMID:42944079"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "tracks": [
-        "thrombosis_immobility"
-      ]
-    },
-    {
-      "annotation_support": false,
-      "arbiter": 27,
-      "blocked": false,
-      "citations": 0,
-      "disagreement": 8,
-      "ensembl_species": null,
-      "ensembl_verified": false,
-      "evidence_evaluator": 33,
-      "genes": [
-        "COVID-19",
-        "DENV",
-        "JEV",
-        "SARS-",
-        "WNV",
-        "YFV",
-        "ZIKV"
-      ],
-      "mechanisms": [
-        "coagulation",
-        "immune",
-        "inflammation",
-        "thrombosis"
-      ],
-      "morpheus_flags": [
-        "single-paper dependence",
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
       "name": "The framework",
       "paper_count": 1,
       "skeptic_evaluator": 25,
@@ -4114,30 +3989,184 @@
       "tracks": [
         "thrombosis_immobility"
       ]
+    },
+    {
+      "annotation_support": false,
+      "arbiter": 27,
+      "blocked": false,
+      "citations": 0,
+      "disagreement": 8,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 33,
+      "genes": [
+        "ECMO",
+        "ECMO-",
+        "IHN"
+      ],
+      "mechanisms": [
+        "coagulation",
+        "inflammation",
+        "thrombosis"
+      ],
+      "morpheus_flags": [
+        "single-paper dependence",
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "weak citation signal",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "Conventional approaches",
+      "paper_count": 1,
+      "skeptic_evaluator": 25,
+      "sources": [
+        "PMID:42940760"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "thrombosis_immobility"
+      ]
+    },
+    {
+      "annotation_support": false,
+      "arbiter": 27,
+      "blocked": false,
+      "citations": 0,
+      "disagreement": 8,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 33,
+      "genes": [
+        "ECMO",
+        "ECMO-",
+        "IHN"
+      ],
+      "mechanisms": [
+        "coagulation",
+        "inflammation",
+        "thrombosis"
+      ],
+      "morpheus_flags": [
+        "single-paper dependence",
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "weak citation signal",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "Priority was",
+      "paper_count": 1,
+      "skeptic_evaluator": 25,
+      "sources": [
+        "PMID:42940760"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "thrombosis_immobility"
+      ]
+    },
+    {
+      "annotation_support": false,
+      "arbiter": 27,
+      "blocked": false,
+      "citations": 0,
+      "disagreement": 8,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 33,
+      "genes": [
+        "ECMO",
+        "ECMO-",
+        "IHN"
+      ],
+      "mechanisms": [
+        "coagulation",
+        "inflammation",
+        "thrombosis"
+      ],
+      "morpheus_flags": [
+        "single-paper dependence",
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "weak citation signal",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "Adult and",
+      "paper_count": 1,
+      "skeptic_evaluator": 25,
+      "sources": [
+        "PMID:42940760"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "thrombosis_immobility"
+      ]
+    },
+    {
+      "annotation_support": false,
+      "arbiter": 27,
+      "blocked": false,
+      "citations": 0,
+      "disagreement": 8,
+      "ensembl_species": null,
+      "ensembl_verified": false,
+      "evidence_evaluator": 33,
+      "genes": [
+        "ECMO",
+        "ECMO-",
+        "IHN"
+      ],
+      "mechanisms": [
+        "coagulation",
+        "inflammation",
+        "thrombosis"
+      ],
+      "morpheus_flags": [
+        "single-paper dependence",
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "weak citation signal",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "name": "Willebrand factor",
+      "paper_count": 1,
+      "skeptic_evaluator": 25,
+      "sources": [
+        "PMID:42940760"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "tracks": [
+        "thrombosis_immobility"
+      ]
     }
   ],
   "claims": [
     {
-      "arbiter": 55,
-      "claim": "Insights into is a comparative-biology candidate for tracks: longevity_dna",
+      "arbiter": 64,
+      "claim": "Acomys cahirinus is a comparative-biology candidate for tracks: regeneration",
       "limitations": [
-        "taxon not annotation-supported",
         "taxon not Ensembl-verified",
         "phylogeny confound must be tested",
         "correlation does not establish causality",
         "human functional divergence remains possible"
       ],
       "sources": [
-        "PMID:41960904",
-        "PMID:42154556",
-        "PMID:42649300"
+        "PMID:41732917",
+        "PMID:43176526"
       ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "subject": "Insights into"
+      "status": "PLAUSIBLE_CANDIDATE",
+      "subject": "Acomys cahirinus"
     },
     {
       "arbiter": 50,
-      "claim": "Framework for is a comparative-biology candidate for tracks: infection_tolerance, longevity_dna, pain_neuro, thrombosis_immobility",
+      "claim": "Future research is a comparative-biology candidate for tracks: infection_tolerance, pain_neuro, regeneration",
       "limitations": [
         "taxon not annotation-supported",
         "taxon not Ensembl-verified",
@@ -4147,46 +4176,7 @@
         "human functional divergence remains possible"
       ],
       "sources": [
-        "PMID:42776723",
-        "PMID:42940119",
-        "PMID:42940760",
-        "PMID:43180865"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "subject": "Framework for"
-    },
-    {
-      "arbiter": 50,
-      "claim": "Within this is a comparative-biology candidate for tracks: infection_tolerance, longevity_dna, pain_neuro",
-      "limitations": [
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "sources": [
-        "PMID:41745735",
-        "PMID:42280674",
-        "PMID:42375388",
-        "PMID:42840963"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "subject": "Within this"
-    },
-    {
-      "arbiter": 50,
-      "claim": "Future research is a comparative-biology candidate for tracks: infection_tolerance, pain_neuro",
-      "limitations": [
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "sources": [
+        "PMID:42599176",
         "PMID:42864324",
         "PMID:43093997",
         "PMID:43095266",
@@ -4197,7 +4187,7 @@
     },
     {
       "arbiter": 50,
-      "claim": "Recent advances is a comparative-biology candidate for tracks: pain_neuro, thrombosis_immobility",
+      "claim": "Recent advances is a comparative-biology candidate for tracks: pain_neuro, regeneration, thrombosis_immobility",
       "limitations": [
         "taxon not annotation-supported",
         "taxon not Ensembl-verified",
@@ -4208,6 +4198,7 @@
       ],
       "sources": [
         "PMC:PMC13673108",
+        "PMID:42343448",
         "PMID:42506706",
         "PMID:42886412",
         "PMID:43143485"
@@ -4217,7 +4208,7 @@
     },
     {
       "arbiter": 50,
-      "claim": "The present is a comparative-biology candidate for tracks: longevity_dna, pain_neuro, thrombosis_immobility",
+      "claim": "The present is a comparative-biology candidate for tracks: pain_neuro, regeneration, thrombosis_immobility",
       "limitations": [
         "taxon not annotation-supported",
         "taxon not Ensembl-verified",
@@ -4227,9 +4218,9 @@
         "human functional divergence remains possible"
       ],
       "sources": [
+        "PMID:41598274",
         "PMID:42741776",
         "PMID:42793169",
-        "PMID:42941783",
         "PMID:43136019"
       ],
       "status": "UNVERIFIED_CANDIDATE",
@@ -4237,7 +4228,7 @@
     },
     {
       "arbiter": 48,
-      "claim": "Developmental circuits is a comparative-biology candidate for tracks: infection_tolerance, longevity_dna",
+      "claim": "The review is a comparative-biology candidate for tracks: infection_tolerance, regeneration, thrombosis_immobility",
       "limitations": [
         "taxon not annotation-supported",
         "taxon not Ensembl-verified",
@@ -4247,16 +4238,16 @@
         "human functional divergence remains possible"
       ],
       "sources": [
-        "PMID:43017736",
-        "PMID:43017737",
-        "PMID:43017742"
+        "PMID:42799204",
+        "PMID:43044392",
+        "PMID:43044671"
       ],
       "status": "UNVERIFIED_CANDIDATE",
-      "subject": "Developmental circuits"
+      "subject": "The review"
     },
     {
       "arbiter": 48,
-      "claim": "Rather than is a comparative-biology candidate for tracks: infection_tolerance, longevity_dna",
+      "claim": "Framework for is a comparative-biology candidate for tracks: infection_tolerance, pain_neuro, thrombosis_immobility",
       "limitations": [
         "taxon not annotation-supported",
         "taxon not Ensembl-verified",
@@ -4266,16 +4257,16 @@
         "human functional divergence remains possible"
       ],
       "sources": [
-        "PMID:42765942",
-        "PMID:42774813",
-        "PMID:42940119"
+        "PMID:42940119",
+        "PMID:42940760",
+        "PMID:43180865"
       ],
       "status": "UNVERIFIED_CANDIDATE",
-      "subject": "Rather than"
+      "subject": "Framework for"
     },
     {
-      "arbiter": 45,
-      "claim": "Our findings is a comparative-biology candidate for tracks: longevity_dna, pain_neuro, thrombosis_immobility",
+      "arbiter": 48,
+      "claim": "Within this is a comparative-biology candidate for tracks: infection_tolerance, pain_neuro, regeneration",
       "limitations": [
         "taxon not annotation-supported",
         "taxon not Ensembl-verified",
@@ -4285,16 +4276,54 @@
         "human functional divergence remains possible"
       ],
       "sources": [
-        "PMID:43042730",
+        "PMID:41745735",
+        "PMID:42450167",
+        "PMID:42840963"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "subject": "Within this"
+    },
+    {
+      "arbiter": 48,
+      "claim": "Mechanisms and is a comparative-biology candidate for tracks: pain_neuro, regeneration, thrombosis_immobility",
+      "limitations": [
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "weak citation signal",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "sources": [
+        "PMID:42352053",
+        "PMID:42755729",
+        "PMID:43091899"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "subject": "Mechanisms and"
+    },
+    {
+      "arbiter": 48,
+      "claim": "Our findings is a comparative-biology candidate for tracks: pain_neuro, regeneration, thrombosis_immobility",
+      "limitations": [
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "weak citation signal",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "sources": [
         "PMID:43167802",
-        "PMID:43205030"
+        "PMID:43205030",
+        "PMID:43223106"
       ],
       "status": "UNVERIFIED_CANDIDATE",
       "subject": "Our findings"
     },
     {
-      "arbiter": 45,
-      "claim": "Despite its is a comparative-biology candidate for tracks: longevity_dna, pain_neuro",
+      "arbiter": 48,
+      "claim": "Taken together is a comparative-biology candidate for tracks: pain_neuro, regeneration",
       "limitations": [
         "taxon not annotation-supported",
         "taxon not Ensembl-verified",
@@ -4304,11 +4333,31 @@
         "human functional divergence remains possible"
       ],
       "sources": [
-        "PMID:42154556",
-        "PMID:42741776"
+        "PMID:42164994",
+        "PMID:42529170",
+        "PMID:43083163"
       ],
       "status": "UNVERIFIED_CANDIDATE",
-      "subject": "Despite its"
+      "subject": "Taken together"
+    },
+    {
+      "arbiter": 48,
+      "claim": "The evidence is a comparative-biology candidate for tracks: regeneration, thrombosis_immobility",
+      "limitations": [
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "weak citation signal",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "sources": [
+        "PMID:42940760",
+        "PMID:42964994",
+        "PMID:43104549"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "subject": "The evidence"
     },
     {
       "arbiter": 45,
@@ -4365,6 +4414,24 @@
     },
     {
       "arbiter": 44,
+      "claim": "Despite the is a comparative-biology candidate for tracks: pain_neuro, regeneration",
+      "limitations": [
+        "taxon not annotation-supported",
+        "taxon not Ensembl-verified",
+        "weak citation signal",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "sources": [
+        "PMID:42164994",
+        "PMID:42450167"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "subject": "Despite the"
+    },
+    {
+      "arbiter": 44,
       "claim": "Infectious diseases is a comparative-biology candidate for tracks: infection_tolerance",
       "limitations": [
         "single-paper dependence",
@@ -4415,6 +4482,23 @@
       "subject": "Hantavirus infections"
     },
     {
+      "arbiter": 44,
+      "claim": "Cairo spiny is a comparative-biology candidate for tracks: regeneration",
+      "limitations": [
+        "single-paper dependence",
+        "taxon not Ensembl-verified",
+        "weak citation signal",
+        "phylogeny confound must be tested",
+        "correlation does not establish causality",
+        "human functional divergence remains possible"
+      ],
+      "sources": [
+        "PMID:43176526"
+      ],
+      "status": "UNVERIFIED_CANDIDATE",
+      "subject": "Cairo spiny"
+    },
+    {
       "arbiter": 43,
       "claim": "Pattern recognition is a comparative-biology candidate for tracks: infection_tolerance",
       "limitations": [
@@ -4450,7 +4534,7 @@
     },
     {
       "arbiter": 42,
-      "claim": "Understanding these is a comparative-biology candidate for tracks: infection_tolerance, longevity_dna",
+      "claim": "Understanding these is a comparative-biology candidate for tracks: infection_tolerance, regeneration",
       "limitations": [
         "taxon not annotation-supported",
         "taxon not Ensembl-verified",
@@ -4461,14 +4545,14 @@
       ],
       "sources": [
         "PMID:42849730",
-        "PMID:42928844"
+        "PMID:43139822"
       ],
       "status": "UNVERIFIED_CANDIDATE",
       "subject": "Understanding these"
     },
     {
       "arbiter": 42,
-      "claim": "The review is a comparative-biology candidate for tracks: infection_tolerance, thrombosis_immobility",
+      "claim": "Rather than is a comparative-biology candidate for tracks: infection_tolerance",
       "limitations": [
         "taxon not annotation-supported",
         "taxon not Ensembl-verified",
@@ -4478,47 +4562,11 @@
         "human functional divergence remains possible"
       ],
       "sources": [
-        "PMID:43044392",
-        "PMID:43044671"
+        "PMID:42774813",
+        "PMID:42940119"
       ],
       "status": "UNVERIFIED_CANDIDATE",
-      "subject": "The review"
-    },
-    {
-      "arbiter": 42,
-      "claim": "Understanding this is a comparative-biology candidate for tracks: infection_tolerance, longevity_dna",
-      "limitations": [
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "sources": [
-        "PMID:42715610",
-        "PMID:42774813"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "subject": "Understanding this"
-    },
-    {
-      "arbiter": 42,
-      "claim": "Mechanisms and is a comparative-biology candidate for tracks: pain_neuro, thrombosis_immobility",
-      "limitations": [
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "sources": [
-        "PMID:42352053",
-        "PMID:43091899"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "subject": "Mechanisms and"
+      "subject": "Rather than"
     },
     {
       "arbiter": 42,
@@ -4540,7 +4588,7 @@
     },
     {
       "arbiter": 42,
-      "claim": "The hallmarks is a comparative-biology candidate for tracks: longevity_dna",
+      "claim": "Transcriptomic and is a comparative-biology candidate for tracks: pain_neuro, regeneration",
       "limitations": [
         "taxon not annotation-supported",
         "taxon not Ensembl-verified",
@@ -4550,33 +4598,15 @@
         "human functional divergence remains possible"
       ],
       "sources": [
-        "PMID:42776723",
-        "PMID:42794511"
+        "PMID:41636017",
+        "PMID:42992883"
       ],
       "status": "UNVERIFIED_CANDIDATE",
-      "subject": "The hallmarks"
-    },
-    {
-      "arbiter": 42,
-      "claim": "The evidence is a comparative-biology candidate for tracks: thrombosis_immobility",
-      "limitations": [
-        "taxon not annotation-supported",
-        "taxon not Ensembl-verified",
-        "weak citation signal",
-        "phylogeny confound must be tested",
-        "correlation does not establish causality",
-        "human functional divergence remains possible"
-      ],
-      "sources": [
-        "PMID:42940760",
-        "PMID:43104549"
-      ],
-      "status": "UNVERIFIED_CANDIDATE",
-      "subject": "The evidence"
+      "subject": "Transcriptomic and"
     }
   ],
   "failures": [],
-  "finished_at": "2026-12-25T10:32:20.998554+00:00",
+  "finished_at": "2026-12-26T09:56:39.270408+00:00",
   "human_bridges": [],
   "papers": [
     {
@@ -4689,20 +4719,6 @@
     },
     {
       "citations": 0,
-      "genes": [],
-      "mechanisms": [],
-      "source_id": "PMID:43073408",
-      "species_mentions": [
-        "Prioritizing the",
-        "Bats are",
-        "Though prior"
-      ],
-      "title": "Prioritizing the next decade of research in bat infectious disease (batID).",
-      "track": "infection_tolerance",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
       "genes": [
         "PBMC",
         "PRRS",
@@ -4726,6 +4742,20 @@
         "Most transcriptomic"
       ],
       "title": "Peripheral Blood Mononuclear Cell Transcriptomics in Porcine Reproductive and Respiratory Syndrome: A Window into Innate Immune Resistance and Tolerance to Viral Disease.",
+      "track": "infection_tolerance",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [],
+      "mechanisms": [],
+      "source_id": "PMID:43073408",
+      "species_mentions": [
+        "Prioritizing the",
+        "Bats are",
+        "Though prior"
+      ],
+      "title": "Prioritizing the next decade of research in bat infectious disease (batID).",
       "track": "infection_tolerance",
       "year": "2026"
     },
@@ -5069,26 +5099,6 @@
     {
       "citations": 0,
       "genes": [
-        "IRG1",
-        "SDH",
-        "ATF3",
-        "NLRP3",
-        "TFEB"
-      ],
-      "mechanisms": [
-        "immune"
-      ],
-      "source_id": "PMID:42881518",
-      "species_mentions": [
-        "Beyond direct"
-      ],
-      "title": "Itaconate as an immunometabolic hub in host-pathogen interactions: Mechanisms, resistance, and therapeutic opportunities.",
-      "track": "infection_tolerance",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [
         "EBV",
         "ETBF",
         "PRR",
@@ -5114,6 +5124,26 @@
         "Understanding this"
       ],
       "title": "Interplay between pathogen-mediated immune evasion and innate immune negative regulation in gastrointestinal tumors.",
+      "track": "infection_tolerance",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "IRG1",
+        "SDH",
+        "ATF3",
+        "NLRP3",
+        "TFEB"
+      ],
+      "mechanisms": [
+        "immune"
+      ],
+      "source_id": "PMID:42881518",
+      "species_mentions": [
+        "Beyond direct"
+      ],
+      "title": "Itaconate as an immunometabolic hub in host-pathogen interactions: Mechanisms, resistance, and therapeutic opportunities.",
       "track": "infection_tolerance",
       "year": "2026"
     },
@@ -5298,20 +5328,6 @@
     },
     {
       "citations": 0,
-      "genes": [],
-      "mechanisms": [],
-      "source_id": "PMID:42346804",
-      "species_mentions": [
-        "Potential and",
-        "The bidirectional",
-        "Marine natural"
-      ],
-      "title": "The Potential and Prospects of Marine Drugs in Intervening Nerve-Tumor Crosstalk.",
-      "track": "pain_neuro",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
       "genes": [
         "G-50",
         "HRMS",
@@ -5337,6 +5353,20 @@
         "Mesobuthus eupeus"
       ],
       "title": "Evidence-Tiered Venomics of the BotG50 Toxic Fraction from &lt;i&gt;Buthus tunetanus&lt;/i&gt; Reveals a Diversified Neurotoxin Repertoire.",
+      "track": "pain_neuro",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [],
+      "mechanisms": [],
+      "source_id": "PMID:42346804",
+      "species_mentions": [
+        "Potential and",
+        "The bidirectional",
+        "Marine natural"
+      ],
+      "title": "The Potential and Prospects of Marine Drugs in Intervening Nerve-Tumor Crosstalk.",
       "track": "pain_neuro",
       "year": "2026"
     },
@@ -5402,29 +5432,6 @@
     {
       "citations": 0,
       "genes": [
-        "LTX",
-        "L1",
-        "ADGRL1",
-        "TRPV1",
-        "TRPA1"
-      ],
-      "mechanisms": [
-        "ion channel"
-      ],
-      "source_id": "PMID:42784317",
-      "species_mentions": [
-        "Latrotoxin and",
-        "Although its",
-        "The available",
-        "The transcript-level"
-      ],
-      "title": "α-Latrotoxin and Pain: A Nociceptor Perspective on Latrodectism.",
-      "track": "pain_neuro",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [
         "MS",
         "CIIMET"
       ],
@@ -5448,6 +5455,29 @@
         "Recombinant production"
       ],
       "title": "Proteomic characterization of &lt;i&gt;Tityus championi&lt;/i&gt; venom and recombinant expression of its major neurotoxin.",
+      "track": "pain_neuro",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "LTX",
+        "L1",
+        "ADGRL1",
+        "TRPV1",
+        "TRPA1"
+      ],
+      "mechanisms": [
+        "ion channel"
+      ],
+      "source_id": "PMID:42784317",
+      "species_mentions": [
+        "Latrotoxin and",
+        "Although its",
+        "The available",
+        "The transcript-level"
+      ],
+      "title": "α-Latrotoxin and Pain: A Nociceptor Perspective on Latrodectism.",
       "track": "pain_neuro",
       "year": "2026"
     },
@@ -5686,6 +5716,22 @@
     },
     {
       "citations": 0,
+      "genes": [],
+      "mechanisms": [],
+      "source_id": "PMID:42646476",
+      "species_mentions": [
+        "Diversity and",
+        "Proteins from",
+        "Heteractis magnifica",
+        "Sea anemone",
+        "Although the"
+      ],
+      "title": "Diversity and Bioprospection of Functional Proteins from Sea Anemone &lt;i&gt;Heteractis magnifica&lt;/i&gt; Based on Multi-Omics Approach.",
+      "track": "pain_neuro",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
       "genes": [
         "GABA",
         "KCC2",
@@ -5712,17 +5758,26 @@
     },
     {
       "citations": 0,
-      "genes": [],
-      "mechanisms": [],
-      "source_id": "PMID:42646476",
-      "species_mentions": [
-        "Diversity and",
-        "Proteins from",
-        "Heteractis magnifica",
-        "Sea anemone",
-        "Although the"
+      "genes": [
+        "CPSP",
+        "TNF-",
+        "IL-",
+        "IL-6",
+        "MAPK",
+        "NF-",
+        "JAK"
       ],
-      "title": "Diversity and Bioprospection of Functional Proteins from Sea Anemone &lt;i&gt;Heteractis magnifica&lt;/i&gt; Based on Multi-Omics Approach.",
+      "mechanisms": [
+        "inflammation",
+        "immune",
+        "ion channel"
+      ],
+      "source_id": "PMID:42904232",
+      "species_mentions": [
+        "Chronic postsurgical",
+        "Direct incision"
+      ],
+      "title": "Incision-triggered neuroimmune remodeling of nociceptor ion channels: from postoperative inflammation to pain chronification.",
       "track": "pain_neuro",
       "year": "2026"
     },
@@ -5758,31 +5813,6 @@
         "Phoneutria nigriventer"
       ],
       "title": "Pharmacological Inhibition of Cav2.2 Channels by Recombinant Phα1β Toxin (CTK01512-2).",
-      "track": "pain_neuro",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [
-        "CPSP",
-        "TNF-",
-        "IL-",
-        "IL-6",
-        "MAPK",
-        "NF-",
-        "JAK"
-      ],
-      "mechanisms": [
-        "inflammation",
-        "immune",
-        "ion channel"
-      ],
-      "source_id": "PMID:42904232",
-      "species_mentions": [
-        "Chronic postsurgical",
-        "Direct incision"
-      ],
-      "title": "Incision-triggered neuroimmune remodeling of nociceptor ion channels: from postoperative inflammation to pain chronification.",
       "track": "pain_neuro",
       "year": "2026"
     },
@@ -5872,569 +5902,6 @@
       ],
       "title": "Venom Before Specialisation? A Layered Assessment of Early Venom Evolution in Lizards and Snakes.",
       "track": "pain_neuro",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [],
-      "mechanisms": [],
-      "source_id": "PMID:43135296",
-      "species_mentions": [
-        "Rethinking the",
-        "Evolution has",
-        "Many so-called"
-      ],
-      "title": "Rethinking the premise and promise of comparative oncology: anticancer defences as general maintenance mechanisms.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [],
-      "mechanisms": [
-        "regeneration"
-      ],
-      "source_id": "PMID:42715610",
-      "species_mentions": [
-        "Organisms vary",
-        "Understanding this",
-        "Such mechanisms"
-      ],
-      "title": "How to live for centuries: common denominators of organisms with exceptional longevity.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 1,
-      "genes": [],
-      "mechanisms": [
-        "DNA repair",
-        "genome maintenance"
-      ],
-      "source_id": "PMID:41960904",
-      "species_mentions": [
-        "Insights into",
-        "The case",
-        "The more"
-      ],
-      "title": "Insights into a long life without cancer: The case of the bowhead whale.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [],
-      "mechanisms": [],
-      "source_id": "PMID:42993579",
-      "species_mentions": [
-        "Simply aging",
-        "Biological aging",
-        "The organizing",
-        "The deleteriome",
-        "Evolution does",
-        "Aging begins",
-        "Modern biomarkers",
-        "Biological age"
-      ],
-      "title": "Simply aging.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [
-        "SIRT2"
-      ],
-      "mechanisms": [
-        "inflammation",
-        "mitochondria",
-        "oxidative stress",
-        "senescence"
-      ],
-      "source_id": "PMID:42928844",
-      "species_mentions": [
-        "Emerging evidence",
-        "Understanding these"
-      ],
-      "title": "SIRT2 in metabolism, aging, and longevity.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [
-        "SIRT6",
-        "PLOS"
-      ],
-      "mechanisms": [
-        "DNA repair"
-      ],
-      "source_id": "PMID:43197735",
-      "species_mentions": [],
-      "title": "The SIRT6 dilemma: To repair or to repress.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [],
-      "mechanisms": [],
-      "source_id": "PMID:43017742",
-      "species_mentions": [
-        "Ageing integrates",
-        "Beyond the",
-        "Developmental and",
-        "Ageing appears",
-        "Ageing becomes",
-        "Ageing thus",
-        "Developmental circuits"
-      ],
-      "title": "Development, stabilization and the shaping of ageing trajectories.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [],
-      "mechanisms": [
-        "autophagy",
-        "proteostasis"
-      ],
-      "source_id": "PMID:42765942",
-      "species_mentions": [
-        "The mechanistic",
-        "Major geroprotective",
-        "Rather than"
-      ],
-      "title": "mTOR signaling in aging: from causality to geroprotective interventions and hallmark-level outcomes.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [],
-      "mechanisms": [
-        "mitochondria",
-        "proteostasis"
-      ],
-      "source_id": "PMID:42510690",
-      "species_mentions": [
-        "Insights from",
-        "Oocyte aging",
-        "While most",
-        "Balbiani body"
-      ],
-      "title": "Oocyte Aging as a Systems-Level Failure of Cellular Quality Control Networks: Insights from Comparative Biology.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [],
-      "mechanisms": [
-        "senescence",
-        "autophagy"
-      ],
-      "source_id": "PMID:42776723",
-      "species_mentions": [
-        "Framework for",
-        "Longevity science",
-        "The hallmarks",
-        "Correction fidelity"
-      ],
-      "title": "Aging as Loss of Biological Self-Correction: A Geroscience Framework for Longevity, Inflammaging, and Restored Resilience.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [],
-      "mechanisms": [],
-      "source_id": "PMC:PMC13300023",
-      "species_mentions": [
-        "Nutrigenomics and"
-      ],
-      "title": "From Longevity Genetics to Precision Interventions: Integrating Nutrigenomics and Epigenetic Mechanisms of Ageing",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [],
-      "mechanisms": [
-        "inflammation",
-        "stem cell",
-        "mitochondria",
-        "senescence",
-        "telomere",
-        "autophagy",
-        "proteostasis"
-      ],
-      "source_id": "PMID:42445133",
-      "species_mentions": [
-        "Mechanistic redundancy",
-        "Aging involves",
-        "Primary mechanisms",
-        "Although rarely",
-        "Mechanisms acting",
-        "Secondary mechanisms",
-        "Tertiary mechanisms",
-        "Complex preventive"
-      ],
-      "title": "Mechanistic redundancy and hierarchy of aging mechanisms: implications for strategies to extend healthspan and biomarker integration.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [
-        "CMLCA"
-      ],
-      "mechanisms": [],
-      "source_id": "PMID:41992042",
-      "species_mentions": [
-        "Organelle resilience",
-        "The past",
-        "Many age-associated",
-        "The pathways",
-        "Perspective proposes",
-        "Examining mammals"
-      ],
-      "title": "Organelle resilience as a comparative blueprint for longevity.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 1,
-      "genes": [
-        "SIRT6",
-        "LINE1",
-        "S10A",
-        "S10E"
-      ],
-      "mechanisms": [
-        "DNA repair"
-      ],
-      "source_id": "PMID:43191730",
-      "species_mentions": [
-        "The relative",
-        "While both"
-      ],
-      "title": "SIRT6 Serine 10 phosphorylation regulates the balance of DNA repair and LINE1 suppression to shape lifespan in mice.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [
-        "NK-",
-        "B-",
-        "CD8",
-        "CD4",
-        "GZMK",
-        "GZMB",
-        "NLRP3"
-      ],
-      "mechanisms": [
-        "inflammation",
-        "stem cell",
-        "oxidative stress",
-        "immune"
-      ],
-      "source_id": "PMID:42794847",
-      "species_mentions": [
-        "Supercentenarians and",
-        "Findings from",
-        "Exceptional longevity"
-      ],
-      "title": "Why Some People Live Past 100: The Role of the Immune System in Centenarians, Semi-Supercentenarians and Supercentenarians.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [],
-      "mechanisms": [
-        "senescence",
-        "antioxidant"
-      ],
-      "source_id": "PMID:42280674",
-      "species_mentions": [
-        "Drivers and",
-        "Within this"
-      ],
-      "title": "Integrating Intrinsic Mechanisms, Environmental Drivers and Anthropogenic Influences in Long-Lived Tree Longevity.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 5,
-      "genes": [
-        "DNA-",
-        "RNA-",
-        "EIF2AK2",
-        "PKR"
-      ],
-      "mechanisms": [
-        "immune"
-      ],
-      "source_id": "PMID:42649300",
-      "species_mentions": [
-        "Insights into",
-        "Myotis bat",
-        "The genus",
-        "Myotis species",
-        "Using genome-wide",
-        "Myotis lucifugus"
-      ],
-      "title": "Insights into longevity and virus-driven adaptation from Myotis bat genomes.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [],
-      "mechanisms": [
-        "mitochondria"
-      ],
-      "source_id": "PMID:42941783",
-      "species_mentions": [
-        "Mitogenomes and",
-        "Mitochondrial genomes",
-        "The present",
-        "The paper"
-      ],
-      "title": "Eukaryotic Mitogenomes and Their Key Insights: Architecture, Evolution, and Mitonuclear Coevolution.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [
-        "TOR-"
-      ],
-      "mechanisms": [],
-      "source_id": "PMID:42375388",
-      "species_mentions": [
-        "Integrating evolutionary",
-        "Despite decades",
-        "Soma and",
-        "Hyperfunction traditions",
-        "Within this",
-        "Onion can"
-      ],
-      "title": "Integrating evolutionary theory into a framework for the mechanistic evaluation of candidate anti-aging interventions.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [
-        "PAF",
-        "SCNT",
-        "SASP"
-      ],
-      "mechanisms": [
-        "regeneration",
-        "mitochondria",
-        "senescence",
-        "telomere",
-        "proteostasis"
-      ],
-      "source_id": "PMID:42862118",
-      "species_mentions": [
-        "The polycentric",
-        "Clock shifts"
-      ],
-      "title": "The polycentric aging framework: epigenetic regulation as a dominant lifespan-limiting center in human aging.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [],
-      "mechanisms": [],
-      "source_id": "PMID:41760805",
-      "species_mentions": [
-        "Many evolutionary"
-      ],
-      "title": "Molecular evolution of animal aging.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 1,
-      "genes": [],
-      "mechanisms": [],
-      "source_id": "PMID:42506906",
-      "species_mentions": [
-        "Aging remains",
-        "Many theories",
-        "Blagosklonny made",
-        "The discovery"
-      ],
-      "title": "A brief history of the hyperfunction theory of aging and future directions.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 2,
-      "genes": [
-        "N50",
-        "H1"
-      ],
-      "mechanisms": [
-        "DNA repair",
-        "immune"
-      ],
-      "source_id": "PMID:42154556",
-      "species_mentions": [
-        "Greenland shark",
-        "Insights into",
-        "Somniosus microcephalus",
-        "Despite its",
-        "Our analyses",
-        "Unique amino",
-        "Pacific sleeper",
-        "Somniosus pacificus"
-      ],
-      "title": "The Greenland shark genome: Insights into lifespan extremes and population dynamics.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [
-        "RNA-"
-      ],
-      "mechanisms": [
-        "inflammation",
-        "extracellular matrix",
-        "autophagy"
-      ],
-      "source_id": "PMID:42794511",
-      "species_mentions": [
-        "The hallmarks",
-        "Experimental studies",
-        "Future geroscience"
-      ],
-      "title": "The Hallmarks of Aging: From Molecular Mechanisms to Clinical Translation.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [
-        "IGF-1",
-        "IIS",
-        "UV-",
-        "UV",
-        "HRDE-1",
-        "RNA-",
-        "HRDE-1-"
-      ],
-      "mechanisms": [],
-      "source_id": "PMID:43042730",
-      "species_mentions": [
-        "Reduced insulin",
-        "Caenorhabditis elegans",
-        "Functional annotation",
-        "Our findings"
-      ],
-      "title": "Lifespan-Extending Downregulation of Insulin Signalling Reduces Germline Mutation Load.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [],
-      "mechanisms": [
-        "regeneration",
-        "oxidative stress",
-        "immune"
-      ],
-      "source_id": "PMID:43101570",
-      "species_mentions": [
-        "Dietary nucleotides",
-        "The ageing",
-        "Searching for",
-        "Nucleotides are",
-        "Dietary nucleotide",
-        "The role",
-        "Concluding remarks",
-        "Further research"
-      ],
-      "title": "Dietary nucleotides and healthy ageing: biological rationale and current evidence.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [
-        "IGF1"
-      ],
-      "mechanisms": [],
-      "source_id": "PMC:PMC13856869",
-      "species_mentions": [],
-      "title": "Molecular basis of IGF1 as a double-edged sword in longevity and cancer",
-      "track": "longevity_dna",
-      "year": null
-    },
-    {
-      "citations": 0,
-      "genes": [],
-      "mechanisms": [],
-      "source_id": "PMC:PMC12520858",
-      "species_mentions": [
-        "Genetic insights"
-      ],
-      "title": "Genetic insights from long-lived mammals: lessons for companion animal aging and health",
-      "track": "longevity_dna",
-      "year": "2025"
-    },
-    {
-      "citations": 3,
-      "genes": [
-        "PI3K",
-        "AKT"
-      ],
-      "mechanisms": [
-        "p53",
-        "Wnt",
-        "immune"
-      ],
-      "source_id": "PMID:41977178",
-      "species_mentions": [
-        "Neurodegeneration and",
-        "Understanding the",
-        "Pathways promoting"
-      ],
-      "title": "Conserved Pathways, Divergent Outcomes: A Cross-Species Genomic Perspective on the Cancer-Neurodegeneration Paradox.",
-      "track": "longevity_dna",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [
-        "DDR",
-        "RNA-"
-      ],
-      "mechanisms": [
-        "DNA repair",
-        "genome maintenance",
-        "inflammation",
-        "mitochondria",
-        "immune"
-      ],
-      "source_id": "PMID:43017736",
-      "species_mentions": [
-        "When genomes",
-        "Two central",
-        "Recent work",
-        "Developmental circuits"
-      ],
-      "title": "When genomes burn: how DNA damage ignites inflammation and fuels ageing.",
-      "track": "longevity_dna",
       "year": "2026"
     },
     {
@@ -6659,29 +6126,6 @@
     {
       "citations": 0,
       "genes": [
-        "ICI-"
-      ],
-      "mechanisms": [
-        "inflammation",
-        "immune",
-        "thrombosis",
-        "coagulation"
-      ],
-      "source_id": "PMID:43104549",
-      "species_mentions": [
-        "The expanding",
-        "The evidence",
-        "Most clinical",
-        "Strategies that",
-        "Future studies"
-      ],
-      "title": "Thrombosis in tumor immunotherapy, anticoagulant therapy, and thrombosis-based anticancer approaches.",
-      "track": "thrombosis_immobility",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [
         "CS585",
         "IP",
         "ACT-",
@@ -6705,6 +6149,29 @@
         "Our findings"
       ],
       "title": "Comparative assessment of selectivity and duration of action between CS585 and other prostacyclin receptor agonists.",
+      "track": "thrombosis_immobility",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "ICI-"
+      ],
+      "mechanisms": [
+        "inflammation",
+        "immune",
+        "thrombosis",
+        "coagulation"
+      ],
+      "source_id": "PMID:43104549",
+      "species_mentions": [
+        "The expanding",
+        "The evidence",
+        "Most clinical",
+        "Strategies that",
+        "Future studies"
+      ],
+      "title": "Thrombosis in tumor immunotherapy, anticoagulant therapy, and thrombosis-based anticancer approaches.",
       "track": "thrombosis_immobility",
       "year": "2026"
     },
@@ -7067,24 +6534,6 @@
     {
       "citations": 0,
       "genes": [
-        "LC3-",
-        "RNA-"
-      ],
-      "mechanisms": [
-        "autophagy",
-        "thrombosis"
-      ],
-      "source_id": "PMID:43091899",
-      "species_mentions": [
-        "Mechanisms and"
-      ],
-      "title": "Autophagy in Sepsis-Induced Immunothrombosis: Cell-Specific Mechanisms and Autophagy-Targeted Therapies.",
-      "track": "thrombosis_immobility",
-      "year": "2026"
-    },
-    {
-      "citations": 0,
-      "genes": [
         "LEDVT",
         "AISI",
         "SD",
@@ -7106,24 +6555,736 @@
       "title": "Association of admission aggregate index of systemic inflammation with lower-extremity deep vein thrombosis after severe trauma.",
       "track": "thrombosis_immobility",
       "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "LC3-",
+        "RNA-"
+      ],
+      "mechanisms": [
+        "autophagy",
+        "thrombosis"
+      ],
+      "source_id": "PMID:43091899",
+      "species_mentions": [
+        "Mechanisms and"
+      ],
+      "title": "Autophagy in Sepsis-Induced Immunothrombosis: Cell-Specific Mechanisms and Autophagy-Targeted Therapies.",
+      "track": "thrombosis_immobility",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "NF-",
+        "VEGF",
+        "SD-OCT",
+        "OCTA",
+        "MAPK"
+      ],
+      "mechanisms": [
+        "regeneration",
+        "Wnt",
+        "immune"
+      ],
+      "source_id": "PMID:42755729",
+      "species_mentions": [
+        "Mechanisms and",
+        "The zebrafish",
+        "Danio rerio",
+        "Advanced imaging"
+      ],
+      "title": "Mechanisms and therapeutic insights from zebrafish models of wound healing.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "AI-"
+      ],
+      "mechanisms": [
+        "fibrosis",
+        "regeneration",
+        "immune",
+        "extracellular matrix"
+      ],
+      "source_id": "PMID:42781429",
+      "species_mentions": [
+        "Antifibrotic hydrogel",
+        "Tissue repair",
+        "Achieving scarless",
+        "Recent multifunctional"
+      ],
+      "title": "Antifibrotic hydrogel strategies for scarless tissue regeneration: mechanisms, design, and application.",
+      "track": "regeneration",
+      "year": "2027"
+    },
+    {
+      "citations": 7,
+      "genes": [
+        "ECM"
+      ],
+      "mechanisms": [
+        "fibrosis",
+        "regeneration",
+        "immune",
+        "extracellular matrix"
+      ],
+      "source_id": "PMID:41732917",
+      "species_mentions": [
+        "Proactive and",
+        "Pathological scarring",
+        "Acomys cahirinus",
+        "Building upon",
+        "Through interdisciplinary"
+      ],
+      "title": "Approaching Scarless Wound Healing: From Passive Anti-Fibrotic to Proactive and Programmable Pro-Regenerative Strategies.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "ABPC-",
+        "MSC-",
+        "ADSC-",
+        "C57BL",
+        "M1",
+        "M2",
+        "SMA-",
+        "COL",
+        "III",
+        "FN1",
+        "EV",
+        "HAMA-",
+        "MN"
+      ],
+      "mechanisms": [
+        "regeneration"
+      ],
+      "source_id": "PMID:43169754",
+      "species_mentions": [
+        "Bama swine"
+      ],
+      "title": "Antler-inspired progenitor-derived nanovesicles empower functional skin restoration by orchestrating the regenerative niche.",
+      "track": "regeneration",
+      "year": "2027"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "SIFT4G",
+        "GO",
+        "KEGG"
+      ],
+      "mechanisms": [
+        "genome maintenance",
+        "fibrosis",
+        "regeneration"
+      ],
+      "source_id": "PMID:43176526",
+      "species_mentions": [
+        "Between the",
+        "Acomys cahirinus",
+        "Cairo spiny",
+        "Reactome and"
+      ],
+      "title": "Evolutionary Conservation-Based Analysis of Protein Sequence Differences Between the Regenerative Cairo Spiny Mouse (&lt;i&gt;Acomys cahirinus&lt;/i&gt;) and Other Mammals: A Signal in Primary Cilium-Associated Proteins.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [],
+      "mechanisms": [],
+      "source_id": "PMC:PMC13888945",
+      "species_mentions": [],
+      "title": "A developmental and regenerative spinal cord-like scaffold with engineered fibroblasts recapitulates scarless microenvironment and functional recovery after spinal cord injury",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [],
+      "mechanisms": [
+        "inflammation",
+        "regeneration",
+        "stem cell"
+      ],
+      "source_id": "PMID:42599176",
+      "species_mentions": [
+        "Promoting skin",
+        "Scar formation",
+        "Hydrogels promote",
+        "Future research"
+      ],
+      "title": "Promoting skin regeneration: research progress on hydrogel wound dressings related to scarless healing.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "PCNA",
+        "PBD",
+        "PCNA-",
+        "RT-PCR"
+      ],
+      "mechanisms": [
+        "fibrosis",
+        "regeneration"
+      ],
+      "source_id": "PMID:42702818",
+      "species_mentions": [
+        "Cynops pyrrhogaster",
+        "Deep burn",
+        "Although the",
+        "Japanese fire-bellied",
+        "Blood cell",
+        "Giemsa staining",
+        "Burn wounds",
+        "The wound",
+        "Histological and",
+        "Erythrocytes transiently",
+        "Adult newts"
+      ],
+      "title": "Scarless Regeneration Following Third-Degree Burns in the Japanese Fire-Bellied Newt (Cynops pyrrhogaster).",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [],
+      "mechanisms": [
+        "regeneration"
+      ],
+      "source_id": "PMID:43113764",
+      "species_mentions": [
+        "Despite their",
+        "Such knowledge"
+      ],
+      "title": "Understanding ROS signaling and evolution during animal regeneration offers promising opportunities for novel therapeutic approaches.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "MN",
+        "QR",
+        "AB-",
+        "AB",
+        "PLGA",
+        "SBECD",
+        "TGF-"
+      ],
+      "mechanisms": [
+        "inflammation",
+        "regeneration",
+        "oxidative stress",
+        "extracellular matrix"
+      ],
+      "source_id": "PMID:42949795",
+      "species_mentions": [
+        "Hydrogen and",
+        "Release for",
+        "Burn wounds",
+        "Upon exposure",
+        "Transcriptomic profiling"
+      ],
+      "title": "Phase-Programmed Microneedles Enable Sequential Hydrogen and Quercetin Release for Scar-Reduced Regeneration of Burn Wounds.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [],
+      "mechanisms": [
+        "regeneration"
+      ],
+      "source_id": "PMID:41598274",
+      "species_mentions": [
+        "Tissues from",
+        "Segment regeneration",
+        "The present",
+        "Eisenia andrei",
+        "Rapid wound",
+        "The regeneration",
+        "Coelomocytes accumulated",
+        "Transmission electron",
+        "Our results"
+      ],
+      "title": "Segment Regeneration of an Earthworm I: Formation of the Body Wall Tissues from Injury to Recovery.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "HA",
+        "AO",
+        "MRSA",
+        "MRSA-",
+        "III"
+      ],
+      "mechanisms": [
+        "regeneration",
+        "immune",
+        "extracellular matrix",
+        "angiogenesis",
+        "coagulation"
+      ],
+      "source_id": "PMID:42762838",
+      "species_mentions": [
+        "Spatiotemporally programmed",
+        "Bacterially infected",
+        "The outer",
+        "The intermediate",
+        "The inner",
+        "Staphylococcus aureus"
+      ],
+      "title": "Spatiotemporally programmed core-shell multilayer hydrogel spheres dressing for scarless infected wound healing.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "III",
+        "TGF-",
+        "SMAD",
+        "PI3K",
+        "AKT",
+        "MAPK"
+      ],
+      "mechanisms": [
+        "inflammation",
+        "fibrosis",
+        "regeneration",
+        "Wnt",
+        "immune",
+        "extracellular matrix",
+        "angiogenesis",
+        "antioxidant"
+      ],
+      "source_id": "PMID:42343448",
+      "species_mentions": [
+        "Recent advances",
+        "Scarring remains",
+        "The human"
+      ],
+      "title": "Recent advances on anti-scarring properties of amniotic membrane: emerging strategies and clinical potentials in regenerative medicine.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "WIHN",
+        "FGF9-",
+        "AKT",
+        "TNF-",
+        "IL-"
+      ],
+      "mechanisms": [
+        "regeneration",
+        "stem cell",
+        "Wnt",
+        "immune"
+      ],
+      "source_id": "PMID:42529170",
+      "species_mentions": [
+        "Beyond scarring",
+        "Notch signals",
+        "Taken together"
+      ],
+      "title": "Beyond scarring: immune-epithelial crosstalk in wound-induced hair follicle neogenesis.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [],
+      "mechanisms": [],
+      "source_id": "PMID:43086279",
+      "species_mentions": [
+        "Nerves reach",
+        "Yet almost",
+        "The influence"
+      ],
+      "title": "Evolutionary Neuroskeletal Biology.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "VEGF",
+        "RADA16"
+      ],
+      "mechanisms": [
+        "angiogenesis"
+      ],
+      "source_id": "PMID:42673945",
+      "species_mentions": [
+        "Species for",
+        "Pathological skin",
+        "Excessive reactive",
+        "With tailored"
+      ],
+      "title": "Manganese Dioxide Nanozyme-Constituted Composite Hydrogel to Scavenge Reactive Oxygen Species for Scarless Wound Healing.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 1,
+      "genes": [
+        "YAP",
+        "SFMA",
+        "BSNF",
+        "ECM",
+        "M2"
+      ],
+      "mechanisms": [
+        "regeneration",
+        "immune",
+        "extracellular matrix"
+      ],
+      "source_id": "PMID:41934824",
+      "species_mentions": [
+        "Axolotl skin",
+        "Reduced wound",
+        "The hydrogels",
+        "Mechanistic studies"
+      ],
+      "title": "Axolotl skin mechanics-biomimetic hydrogel promotes scarless wound healing associated with macrophage polarisation via Piezo1/YAP signalling.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "ROS-"
+      ],
+      "mechanisms": [
+        "regeneration",
+        "antioxidant"
+      ],
+      "source_id": "PMID:43139822",
+      "species_mentions": [
+        "The evolutionary",
+        "Understanding these"
+      ],
+      "title": "Redox Orchestration of organ regeneration.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "TCM"
+      ],
+      "mechanisms": [],
+      "source_id": "PMID:42639786",
+      "species_mentions": [
+        "Healing effects",
+        "Medicine plaster",
+        "Debridement surgery",
+        "Wagner grade",
+        "Two proprietary",
+        "The uniqueness",
+        "Complete ulcer",
+        "Treatment demonstrated",
+        "All patients",
+        "The healing",
+        "The follow-up"
+      ],
+      "title": "Healing effects of Traditional Chinese Medicine plaster Heiyu Gao on refractory diabetic foot ulcers: a case series of ultra-elderly patients with surgical contraindications.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "ECM"
+      ],
+      "mechanisms": [
+        "inflammation",
+        "regeneration",
+        "extracellular matrix"
+      ],
+      "source_id": "PMID:42799204",
+      "species_mentions": [
+        "Scaffolds for",
+        "Skin tissue",
+        "Key aspects",
+        "The review",
+        "Translational considerations",
+        "Currently available",
+        "Emerging fabrication"
+      ],
+      "title": "Advancements in Functional Polymeric Scaffolds for Scar-Free Skin Regeneration.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "MSC-"
+      ],
+      "mechanisms": [
+        "inflammation",
+        "stem cell",
+        "extracellular matrix",
+        "angiogenesis"
+      ],
+      "source_id": "PMID:42713281",
+      "species_mentions": [
+        "Laden with",
+        "Among various",
+        "Exos and",
+        "Despite these"
+      ],
+      "title": "Application of stem cell-derived exosomes in skin wound healing: mechanisms, prospects, and challenges.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [],
+      "mechanisms": [
+        "regeneration",
+        "stem cell"
+      ],
+      "source_id": "PMID:42878876",
+      "species_mentions": [
+        "Cells for",
+        "Lessons from",
+        "The origin",
+        "Two major",
+        "Because different",
+        "Enchytraeus japonensis"
+      ],
+      "title": "Cells for blastema formation: Lessons from the annelid regenerative model.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "PDA",
+        "M2",
+        "M1",
+        "A-"
+      ],
+      "mechanisms": [
+        "fibrosis",
+        "regeneration",
+        "immune",
+        "antioxidant"
+      ],
+      "source_id": "PMID:41636017",
+      "species_mentions": [
+        "Bioadhesive polydopamine-vitamin",
+        "Achieving scarless",
+        "Embedded within",
+        "Transcriptomic and"
+      ],
+      "title": "Bioadhesive polydopamine-vitamin A derivative hydrogels reprogram the wound microenvironment for scarless wound healing and hair follicle regeneration.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [],
+      "mechanisms": [
+        "stem cell",
+        "immune"
+      ],
+      "source_id": "PMID:42450167",
+      "species_mentions": [
+        "Plants and",
+        "Strategies for",
+        "Despite the",
+        "Through comparative",
+        "Within this"
+      ],
+      "title": "Comparative Wound Healing Processes in Plants and Animals: Bioinspired Strategies for Advancing Regenerative Medicine.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "ALP"
+      ],
+      "mechanisms": [
+        "regeneration"
+      ],
+      "source_id": "PMID:43223106",
+      "species_mentions": [
+        "Live imaging",
+        "Yurt during",
+        "Perionyx excavatus",
+        "Many animal",
+        "Yurt did",
+        "Our findings",
+        "Yurt are"
+      ],
+      "title": "Live imaging of autofluorescent cells and functional analysis of Sox-C and Yurt during anterior regeneration in the earthworm Perionyx excavatus.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "PI3K-",
+        "TGF-"
+      ],
+      "mechanisms": [
+        "inflammation",
+        "fibrosis",
+        "regeneration"
+      ],
+      "source_id": "PMID:42731061",
+      "species_mentions": [
+        "Technologies for",
+        "Potentials and",
+        "Unlike prior",
+        "The axolotl",
+        "Ambystoma mexicanum",
+        "Its skin",
+        "Smad and",
+        "Akt modulation",
+        "Although translation"
+      ],
+      "title": "Axolotl-Derived Skin Technologies for Cranial Wounds: Translational Potentials and Alternative Biomaterials.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "MN"
+      ],
+      "mechanisms": [
+        "inflammation",
+        "regeneration",
+        "hypoxia",
+        "oxidative stress",
+        "immune",
+        "extracellular matrix",
+        "angiogenesis"
+      ],
+      "source_id": "PMID:42964994",
+      "species_mentions": [
+        "Microneedles for",
+        "Signals into",
+        "Chronic wounds",
+        "The evidence",
+        "Endogenous triggers",
+        "Antibiofilm therapy",
+        "Clinically relevant",
+        "Not the"
+      ],
+      "title": "Adaptive Intelligent Microneedles for Sustained Wound Healing: Translating Microenvironment Signals into Stage-Specific Therapeutic Responses.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 17,
+      "genes": [
+        "WIHN"
+      ],
+      "mechanisms": [
+        "inflammation"
+      ],
+      "source_id": "PMID:41535676",
+      "species_mentions": [
+        "Spatiotemporal dynamics",
+        "Mammalian wound",
+        "Special attention"
+      ],
+      "title": "Spatiotemporal dynamics of mammalian wound healing.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "RNS",
+        "S-",
+        "ESI-QTOF-",
+        "MS",
+        "NOS",
+        "L-NAME",
+        "ECM"
+      ],
+      "mechanisms": [
+        "inflammation",
+        "regeneration",
+        "oxidative stress",
+        "extracellular matrix"
+      ],
+      "source_id": "PMID:43081775",
+      "species_mentions": [
+        "From the",
+        "Nitrosoproteome and",
+        "The main",
+        "Nitric oxide",
+        "Gecko tail",
+        "Functional perturbations",
+        "The nitrosoproteome",
+        "Sodium nitrite",
+        "Schwann cells",
+        "The study"
+      ],
+      "title": "Regulatory Roles of Reactive Nitrogen Species During Gecko Tail Regeneration: Insights From the Nitrosoproteome and Functional Perturbations.",
+      "track": "regeneration",
+      "year": "2026"
+    },
+    {
+      "citations": 0,
+      "genes": [
+        "ESC",
+        "SF-CS",
+        "M1-M2"
+      ],
+      "mechanisms": [
+        "inflammation",
+        "regeneration",
+        "angiogenesis"
+      ],
+      "source_id": "PMID:42518764",
+      "species_mentions": [
+        "Preclinical model",
+        "Skin serves",
+        "Its complex",
+        "Film groups"
+      ],
+      "title": "Preclinical model of Echinacea-functionalized silk fibroin-chitosan transparent membranes with enhanced hair follicle regeneration and antibacterial properties for wound healing.",
+      "track": "regeneration",
+      "year": "2026"
     }
   ],
   "progress": {
     "graph_edges": 12690,
     "graph_nodes": 3050,
-    "mean_arbiter": 32.81,
+    "mean_arbiter": 34.0,
     "negative_knowledge_size": 0,
     "new_candidates": 100,
-    "plausible_candidates": 0,
+    "plausible_candidates": 1,
     "verified_candidates": 0
   },
   "provider_status": {
-    "Ensembl": "PASS",
+    "Ensembl": "PARTIAL",
     "Europe PMC": "PASS"
   },
-  "run_id": "20261225T102922Z",
-  "sha256": "e217a59167cf32442e0001aac071402821af7fb761a6562881a4008c9b962953",
-  "started_at": "2026-12-25T10:29:22.124449+00:00",
+  "run_id": "20261226T095615Z",
+  "sha256": "7f2664409d8babbc9b0ae8cd129ca499c064bd0b2f41433d87f557ceed1fc245",
+  "started_at": "2026-12-26T09:56:15.923155+00:00",
   "track_metrics": {
     "infection_tolerance": {
       "mechanism_density": 0.3,
@@ -7132,19 +7293,19 @@
       "source_diversity": 30,
       "verified_species": 3
     },
-    "longevity_dna": {
-      "mechanism_density": 0.5333333333333333,
-      "novel_species": 108,
-      "policy_reward": 0.576667,
-      "source_diversity": 30,
-      "verified_species": 0
-    },
     "pain_neuro": {
       "mechanism_density": 0.3,
       "novel_species": 173,
       "policy_reward": 0.815,
       "source_diversity": 30,
       "verified_species": 5
+    },
+    "regeneration": {
+      "mechanism_density": 0.43333333333333335,
+      "novel_species": 145,
+      "policy_reward": 0.738333,
+      "source_diversity": 30,
+      "verified_species": 2
     },
     "thrombosis_immobility": {
       "mechanism_density": 0.3333333333333333,
@@ -7157,7 +7318,7 @@
   "tracks": [
     "infection_tolerance",
     "pain_neuro",
-    "longevity_dna",
-    "thrombosis_immobility"
+    "thrombosis_immobility",
+    "regeneration"
   ]
 }

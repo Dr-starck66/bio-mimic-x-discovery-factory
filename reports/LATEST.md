@@ -1,95 +1,103 @@
-# BIO-MIMIC X Daily Lab — 20261225T102922Z
+# BIO-MIMIC X Daily Lab — 20261226T095615Z
 
-**SHA-256:** `e217a59167cf32442e0001aac071402821af7fb761a6562881a4008c9b962953`
+**SHA-256:** `7f2664409d8babbc9b0ae8cd129ca499c064bd0b2f41433d87f557ceed1fc245`
 
 ## Run
-- Tracks: infection_tolerance, pain_neuro, longevity_dna, thrombosis_immobility
+- Tracks: infection_tolerance, pain_neuro, thrombosis_immobility, regeneration
 - Papers: 120
 - Novel candidates: 100
 - Verified candidates: 0
-- Plausible candidates: 0
+- Plausible candidates: 1
 - Knowledge graph: 3050 nodes / 12690 edges
-- Mean Arbiter score: 32.81
+- Mean Arbiter score: 34.0
 
 ## Top candidates
-### Insights into — UNVERIFIED_CANDIDATE — Arbiter 55
-- Papers: 3 | citations signal: 8
-- Annotation support: False | Ensembl verified: False
-- Mechanisms: DNA repair, genome maintenance, immune
-- Genes: DNA-, EIF2AK2, H1, N50, PKR, RNA-
-- Sources: PMID:41960904, PMID:42154556, PMID:42649300
-- Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
-
-### Framework for — UNVERIFIED_CANDIDATE — Arbiter 50
-- Papers: 4 | citations signal: 0
-- Annotation support: False | Ensembl verified: False
-- Mechanisms: autophagy, coagulation, immune, inflammation, mitochondria, senescence, thrombosis
-- Genes: AP-1, ECMO, ECMO-, HERB-, IHN, NF-, PPI, TCM
-- Sources: PMID:42776723, PMID:42940119, PMID:42940760, PMID:43180865
-- Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
-
-### Within this — UNVERIFIED_CANDIDATE — Arbiter 50
-- Papers: 4 | citations signal: 0
-- Annotation support: False | Ensembl verified: False
-- Mechanisms: antioxidant, immune, ion channel, mitochondria, senescence, stem cell
-- Genes: ASF, SI, TOR-
-- Sources: PMID:41745735, PMID:42280674, PMID:42375388, PMID:42840963
-- Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
+### Acomys cahirinus — PLAUSIBLE_CANDIDATE — Arbiter 64
+- Papers: 2 | citations signal: 7
+- Annotation support: True | Ensembl verified: False
+- Mechanisms: extracellular matrix, fibrosis, genome maintenance, immune, regeneration
+- Genes: ECM, GO, KEGG, SIFT4G
+- Sources: PMID:41732917, PMID:43176526
+- Morpheus: taxon not Ensembl-verified, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
 
 ### Future research — UNVERIFIED_CANDIDATE — Arbiter 50
-- Papers: 4 | citations signal: 0
+- Papers: 5 | citations signal: 0
 - Annotation support: False | Ensembl verified: False
-- Mechanisms: immune, inflammation, ion channel, stem cell
+- Mechanisms: immune, inflammation, ion channel, regeneration, stem cell
 - Genes: GABA, II, KCC2, LDH, NKCC1, PF-, TRPV1
-- Sources: PMID:42864324, PMID:43093997, PMID:43095266, PMID:43136019
+- Sources: PMID:42599176, PMID:42864324, PMID:43093997, PMID:43095266, PMID:43136019
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
 
 ### Recent advances — UNVERIFIED_CANDIDATE — Arbiter 50
-- Papers: 4 | citations signal: 0
+- Papers: 5 | citations signal: 0
 - Annotation support: False | Ensembl verified: False
-- Mechanisms: coagulation, ion channel, thrombosis
-- Genes: ACS, ARIES-HM3, MCS, XI, XII
-- Sources: PMC:PMC13673108, PMID:42506706, PMID:42886412, PMID:43143485
+- Mechanisms: Wnt, angiogenesis, antioxidant, coagulation, extracellular matrix, fibrosis, immune, inflammation
+- Genes: ACS, AKT, ARIES-HM3, III, MAPK, MCS, PI3K, SMAD
+- Sources: PMC:PMC13673108, PMID:42343448, PMID:42506706, PMID:42886412, PMID:43143485
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
 
 ### The present — UNVERIFIED_CANDIDATE — Arbiter 50
 - Papers: 4 | citations signal: 0
 - Annotation support: False | Ensembl verified: False
-- Mechanisms: coagulation, inflammation, ion channel, mitochondria, thrombosis
+- Mechanisms: coagulation, inflammation, ion channel, regeneration, thrombosis
 - Genes: A2, ADP, CIIMET, LDH, MS, NO, P-, PAC-1
-- Sources: PMID:42741776, PMID:42793169, PMID:42941783, PMID:43136019
+- Sources: PMID:41598274, PMID:42741776, PMID:42793169, PMID:43136019
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
 
-### Developmental circuits — UNVERIFIED_CANDIDATE — Arbiter 48
+### The review — UNVERIFIED_CANDIDATE — Arbiter 48
 - Papers: 3 | citations signal: 0
 - Annotation support: False | Ensembl verified: False
-- Mechanisms: DNA repair, genome maintenance, immune, inflammation, mitochondria, senescence
-- Genes: DDR, RNA-
-- Sources: PMID:43017736, PMID:43017737, PMID:43017742
+- Mechanisms: antioxidant, coagulation, extracellular matrix, inflammation, regeneration, thrombosis
+- Genes: D-, ECM, PRISMA-
+- Sources: PMID:42799204, PMID:43044392, PMID:43044671
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
 
-### Rather than — UNVERIFIED_CANDIDATE — Arbiter 48
+### Framework for — UNVERIFIED_CANDIDATE — Arbiter 48
 - Papers: 3 | citations signal: 0
 - Annotation support: False | Ensembl verified: False
-- Mechanisms: autophagy, immune, inflammation, interferon, mitochondria, proteostasis
-- Genes: AP-1, EBV, ETBF, IFN, NF-, PRR
-- Sources: PMID:42765942, PMID:42774813, PMID:42940119
+- Mechanisms: coagulation, immune, inflammation, mitochondria, thrombosis
+- Genes: AP-1, ECMO, ECMO-, HERB-, IHN, NF-, PPI, TCM
+- Sources: PMID:42940119, PMID:42940760, PMID:43180865
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
 
-### Our findings — UNVERIFIED_CANDIDATE — Arbiter 45
+### Within this — UNVERIFIED_CANDIDATE — Arbiter 48
 - Papers: 3 | citations signal: 0
 - Annotation support: False | Ensembl verified: False
-- Mechanisms: coagulation, thrombosis
-- Genes: ACT-, B12, CS585, HRDE-1, HRDE-1-, IGF-1, IIS, IP
-- Sources: PMID:43042730, PMID:43167802, PMID:43205030
+- Mechanisms: immune, ion channel, mitochondria, stem cell
+- Genes: ASF, SI
+- Sources: PMID:41745735, PMID:42450167, PMID:42840963
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
 
-### Despite its — UNVERIFIED_CANDIDATE — Arbiter 45
-- Papers: 2 | citations signal: 2
+### Mechanisms and — UNVERIFIED_CANDIDATE — Arbiter 48
+- Papers: 3 | citations signal: 0
 - Annotation support: False | Ensembl verified: False
-- Mechanisms: DNA repair, immune, inflammation, ion channel
-- Genes: CIIMET, H1, MS, N50
-- Sources: PMID:42154556, PMID:42741776
+- Mechanisms: Wnt, antioxidant, autophagy, immune, inflammation, ion channel, neuroprotection, oxidative stress
+- Genes: AI-, IND, LC3-, MAPK, NF-, OCTA, RNA-, SD-OCT
+- Sources: PMID:42352053, PMID:42755729, PMID:43091899
+- Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
+
+### Our findings — UNVERIFIED_CANDIDATE — Arbiter 48
+- Papers: 3 | citations signal: 0
+- Annotation support: False | Ensembl verified: False
+- Mechanisms: coagulation, regeneration, thrombosis
+- Genes: ACT-, ALP, B12, CS585, IP, STATEMENT
+- Sources: PMID:43167802, PMID:43205030, PMID:43223106
+- Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
+
+### Taken together — UNVERIFIED_CANDIDATE — Arbiter 48
+- Papers: 3 | citations signal: 1
+- Annotation support: False | Ensembl verified: False
+- Mechanisms: Wnt, immune, ion channel, regeneration, stem cell
+- Genes: A2, AKT, CLR, ESM, FDA-, FGF9-, IL-, MARC
+- Sources: PMID:42164994, PMID:42529170, PMID:43083163
+- Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
+
+### The evidence — UNVERIFIED_CANDIDATE — Arbiter 48
+- Papers: 3 | citations signal: 0
+- Annotation support: False | Ensembl verified: False
+- Mechanisms: angiogenesis, coagulation, extracellular matrix, hypoxia, immune, inflammation, oxidative stress, regeneration
+- Genes: ECMO, ECMO-, ICI-, IHN, MN
+- Sources: PMID:42940760, PMID:42964994, PMID:43104549
 - Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
 
 ### Tityus serrulatus — UNVERIFIED_CANDIDATE — Arbiter 45
@@ -99,11 +107,3 @@
 - Genes: AGAP, BMK, CCI, LD50, SVHRP
 - Sources: PMID:41893543
 - Morpheus: single-paper dependence, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
-
-### Peptides from — UNVERIFIED_CANDIDATE — Arbiter 44
-- Papers: 2 | citations signal: 1
-- Annotation support: False | Ensembl verified: False
-- Mechanisms: immune, inflammation, ion channel
-- Genes: A2, AGAP, BMK, CCI, CLR, LD50, PF00068, PF01421
-- Sources: PMID:41893543, PMID:43083163
-- Morpheus: taxon not annotation-supported, taxon not Ensembl-verified, weak citation signal, phylogeny confound must be tested, correlation does not establish causality, human functional divergence remains possible
