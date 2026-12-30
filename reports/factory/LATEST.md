@@ -1,12 +1,12 @@
-# BIO-MIMIC X V7 Discovery Factory — 2026-12-29T11:15:59.372552+00:00
+# BIO-MIMIC X V7 Discovery Factory — 2026-12-30T10:56:05.184031+00:00
 
 **Status:** PASS
-**Replay SHA-256:** `af3d06f1c8b8fe25acc6082befa3516d1af3f3b018b7c29be618f0a4c5bb53bc`
+**Replay SHA-256:** `bd7880cd788dc19ed35b8465ae879dffde6b781a5e0566902ae3e427a9c259e1`
 
 ## Active programs
 - PRG-c73037fcfb · Acomys cahirinus · score 58 · labs regeneration
 - PRG-4514111357 · Somniosus microcephalus · score 56 · labs longevity
-- PRG-5fdcf74e81 · Danio rerio · score 55 · labs regeneration
+- PRG-5fdcf74e81 · Danio rerio · score 49 · labs regeneration
 - PRG-14c747bea5 · Cynops pyrrhogaster · score 49 · labs regeneration
 - PRG-70175ca5b4 · Drosophila melanogaster · score 45 · labs preservation
 - PRG-28a10135e4 · Paracentrotus lividus · score 45 · labs preservation
@@ -20,7 +20,7 @@
 - Novel Species Hunter: PASS · novel_candidate_yield=7 · output=committee.portfolio
 - Deterministic Decision Engine / Scientific Investment Committee: PASS · credits_sum_to_100=100 · output=committee.allocations
 - Evidence Network / Claim Ledger: PASS · replicated_claims_with_provenance_ratio=1.0 · output=claim_ledger
-- DUALITY-X + Arbiter: PASS · mean_disagreement=7.857 · output=committee.portfolio
+- DUALITY-X + Arbiter: PASS · mean_disagreement=6.571 · output=committee.portfolio
 - Morpheus Adversarial Engine: PASS · falsifiable_failure_modes_per_program=5.333 · output=morpheus_audits
 - Ω-CAUSAL + Uncertainty Engine: PASS · claims_with_counterfactual_test=6 · output=causal_plans
 - Negative Knowledge Graph: PASS · repeated_dead_ends_prevented=0 · output=negative_filter
