@@ -1,8 +1,8 @@
-# BIO-MIMIC X V6 Scientific Investment Committee — 2026-12-29T11:13:22.549215+00:00
+# BIO-MIMIC X V6 Scientific Investment Committee — 2026-12-30T10:49:51.542890+00:00
 
 **Scientific status:** PASS (not an efficacy claim)
 **Upstream provider failures:** 0
-**Organization replay SHA-256:** `b95001fbcd3ad1e2b56e94ecb174c238cf7ed53f72eeba3b0e53de3102ca3b4e`
+**Organization replay SHA-256:** `dbe20c5365cecd46d5efc1727d2405c5b11bd474fbf72cf4d22a21bd5e722b88`
 
 ## Laboratory status
 - ONCO-X Lab: PASS · 35 papers · 0 candidates
@@ -24,10 +24,10 @@
 - Sources: 3 · mechanisms: DNA repair, genome maintenance, proteostasis, senescence
 - Challenge flags: body-size confounding, correlation does not prove causation, human functional divergence remains possible, lifespan data quality, no gene symbol candidate, phylogeny confounding
 
-### Danio rerio — Committee 55/100
+### Danio rerio — Committee 49/100
 - Labs: regeneration
 - Sources: 3 · mechanisms: Wnt, regeneration
-- Challenge flags: correlation does not prove causation, developmental-stage confounding, fibrosis tradeoffs, human functional divergence remains possible, regeneration-vs-repair ambiguity
+- Challenge flags: correlation does not prove causation, developmental-stage confounding, fibrosis tradeoffs, human functional divergence remains possible, regeneration-vs-repair ambiguity, taxonomy not annotation-supported
 
 ### Cynops pyrrhogaster — Committee 49/100
 - Labs: regeneration
@@ -52,11 +52,11 @@
 ## Research-credit allocation
 - Acomys cahirinus: 17 credits
 - Somniosus microcephalus: 16 credits
-- Danio rerio: 16 credits
+- Danio rerio: 14 credits
 - Cynops pyrrhogaster: 14 credits
 - Drosophila melanogaster: 13 credits
 - Paracentrotus lividus: 13 credits
-- Caenorhabditis elegans: 11 credits
+- Caenorhabditis elegans: 13 credits
 
 ## Cross-lab challenge plan
 - immunology challenges cancer: Re-audit the top hypothesis using the challenger lab's confounders and require at least one falsifiable counter-test.

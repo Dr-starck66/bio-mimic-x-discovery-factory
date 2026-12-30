@@ -17,12 +17,12 @@
       "research_credits": 16
     },
     {
-      "committee_score": 55,
+      "committee_score": 49,
       "labs": [
         "regeneration"
       ],
       "name": "Danio rerio",
-      "research_credits": 16
+      "research_credits": 14
     },
     {
       "committee_score": 49,
@@ -54,7 +54,7 @@
         "preservation"
       ],
       "name": "Caenorhabditis elegans",
-      "research_credits": 11
+      "research_credits": 13
     }
   ],
   "committee_rules": {
@@ -112,7 +112,7 @@
       "id": "cancer",
       "name": "ONCO-X Lab",
       "paper_count": 35,
-      "sha256": "e55bfd8e7d0589703f5e171e0ab97df0183ae91a6d6e42413a1d33f6e89b3fcc",
+      "sha256": "9d79e7feb810f8fab6f11a30328f898419365720a1aa2e31a5a9bc848315f05c",
       "status": "PASS"
     },
     {
@@ -120,7 +120,7 @@
       "id": "immunology",
       "name": "IMMUNO-X Lab",
       "paper_count": 35,
-      "sha256": "b34adbc1b96e6dc3fe8c295ff55a61ab93abd74b1966e27b2583fe0c6bd77756",
+      "sha256": "43651837dedf8450b9c72c70d1d4cbafc8959f7de05375a0c877df55617039ae",
       "status": "PASS"
     },
     {
@@ -128,7 +128,7 @@
       "id": "longevity",
       "name": "LONGEVITY-X Lab",
       "paper_count": 35,
-      "sha256": "ffa8f90745efca6dd21a0fb5355688c7c373d26b3d987385ea276382bf1598db",
+      "sha256": "5330e783f9563bfb6ab65e4ac20b207775220b8bc0748f46e5f306b7d90ca769",
       "status": "PASS"
     },
     {
@@ -136,7 +136,7 @@
       "id": "metabolism",
       "name": "METABOLIC-X Lab",
       "paper_count": 35,
-      "sha256": "c05d83b3fd666a18ec7a4bdfba33efebb1b10003c09121f3988e4cdd09cbc964",
+      "sha256": "c4a0678eeff0b3a36565f586f4dcead05396cb3b898dd6ca0921d51a4c69ee5e",
       "status": "PASS"
     },
     {
@@ -144,7 +144,7 @@
       "id": "neuro",
       "name": "NEURO-X Lab",
       "paper_count": 35,
-      "sha256": "2c1d6964b97fa84e962d1a1b25841ce073e5975ff8ac987d456c5156d312aa41",
+      "sha256": "5334c11dbe545bfe5d8a09e1fa8d1081b3cdd6da41b0dfb4fa5bb92fe7650c4e",
       "status": "PASS"
     },
     {
@@ -152,7 +152,7 @@
       "id": "preservation",
       "name": "PRESERVE-X Lab",
       "paper_count": 35,
-      "sha256": "a38170db2bc967154840ace68ca7d948ff14779462684d19ce775875d7de464b",
+      "sha256": "a5113369d14affa2532daa01159da5911b236ceb059b1a6d4bf63059d88c59a8",
       "status": "PASS"
     },
     {
@@ -160,7 +160,7 @@
       "id": "regeneration",
       "name": "REGEN-X Lab",
       "paper_count": 35,
-      "sha256": "ad1a529133466989b8d47690e9dc1c7fccb731b3fec6bfcdec1fabf2f7826ac6",
+      "sha256": "c8c2acc89a4dde56d854b703256f5380061baebc9ad4fc784f4a4870b4a87564",
       "status": "PASS"
     }
   ],
@@ -265,15 +265,16 @@
       "taxon_verified": true
     },
     {
-      "annotation_support": true,
+      "annotation_support": false,
       "challenges": [
         "correlation does not prove causation",
         "developmental-stage confounding",
         "fibrosis tradeoffs",
         "human functional divergence remains possible",
-        "regeneration-vs-repair ambiguity"
+        "regeneration-vs-repair ambiguity",
+        "taxonomy not annotation-supported"
       ],
-      "committee_score": 55,
+      "committee_score": 49,
       "genes": [
         "MAPK",
         "NF-",
@@ -286,7 +287,7 @@
       "labs": [
         "regeneration"
       ],
-      "mean_arbiter": 67.0,
+      "mean_arbiter": 52.0,
       "mechanisms": [
         "Wnt",
         "regeneration"
@@ -510,8 +511,8 @@
     }
   ],
   "schema": "biomimic-v6-org-run-v1",
-  "sha256": "b95001fbcd3ad1e2b56e94ecb174c238cf7ed53f72eeba3b0e53de3102ca3b4e",
+  "sha256": "dbe20c5365cecd46d5efc1727d2405c5b11bd474fbf72cf4d22a21bd5e722b88",
   "status": "PASS",
-  "time": "2026-12-29T11:13:22.549215+00:00",
+  "time": "2026-12-30T10:49:51.542890+00:00",
   "upstream_failures": []
 }
