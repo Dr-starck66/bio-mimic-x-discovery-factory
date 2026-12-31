@@ -13,8 +13,8 @@ def load_memory(path):
         return {"schema":"biomimic-scientific-memory-v1","updated_at":None,"programs":{},"hypotheses":{},"events":[]}
     try:
         return json.loads(path.read_text(encoding="utf-8"))
-    except Exception:
-        return {"schema":"biomimic-scientific-memory-v1","updated_at":None,"programs":{},"hypotheses":{},"events":[]}
+    except (OSError, ValueError) as exc:
+        raise ValueError(f"Scientific memory unreadable: {path}") from exc
 
 def update_scientific_memory(path,dossiers,max_events=1000):
     """Persist hypothesis lineage without rewriting hypotheses into facts."""
