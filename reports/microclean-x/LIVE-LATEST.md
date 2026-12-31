@@ -2,14 +2,14 @@
 
 - Status: **PASS**
 - Microplastic records: **75**
-- Material signals: **10**
+- Material signals: **9**
 - Review queue signals: **5**
 - Source errors: **0**
-- Evidence fingerprint: `48126d1f6bd9526261f8a7fdaa122cf71e8b61ccd86b47d68b37d7f38df7ce4d`
+- Evidence fingerprint: `a30ea417a2c3da9f65034256cb5bd4ed1a896612f87363562376adab871133e9`
 
 ## Highest-evidence material signals
 
-- **biochar** — REVIEW_QUEUE — 14 independent records, 4 magnetic-context records
+- **biochar** — REVIEW_QUEUE — 14 independent records, 5 magnetic-context records
 - **ferrite** — REVIEW_QUEUE — 5 independent records, 5 magnetic-context records
 - **MOF** — REVIEW_QUEUE — 5 independent records, 4 magnetic-context records
 - **chitosan** — REVIEW_QUEUE — 4 independent records, 1 magnetic-context records
