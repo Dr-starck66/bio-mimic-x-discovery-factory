@@ -5,7 +5,7 @@
 - Material signals: **9**
 - Review queue signals: **5**
 - Source errors: **0**
-- Evidence fingerprint: `a30ea417a2c3da9f65034256cb5bd4ed1a896612f87363562376adab871133e9`
+- Evidence fingerprint: `d6c7572b9f53e5a50c76ad74b360847e48de78e8b49b1cb945104ffcbe1af00c`
 
 ## Highest-evidence material signals
 
