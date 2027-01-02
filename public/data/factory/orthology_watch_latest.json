@@ -3,17 +3,17 @@
   "pending_targets": 1,
   "promotion_ready_targets": 0,
   "schema": "biomimic-orthology-watch-v1",
-  "sha256": "e1f857f91f7dbd74c615b68692b255b35952fc72f9de1ba0a5c602fe44aa9ccf",
+  "sha256": "0e625bb885f5d75599731d813b0d2bc5c2ab00256c9ad877c223e89330b7bd4f",
   "status": "WATCHING",
   "targets": [
     {
       "bridges": [],
       "candidate_status": [
         {
-          "bridges": 0,
+          "bridges": 1,
           "candidate": "Paracentrotus lividus",
           "direct_orthology_seed_records_checked": 1,
-          "direct_orthology_strict_bridges": 0,
+          "direct_orthology_strict_bridges": 1,
           "ensembl_species": null,
           "functional_orthology_context_validated": 0,
           "functional_orthology_evidence_validated": 0,
@@ -31,7 +31,7 @@
           "orthodb_seed_genes_checked": 1,
           "phylogenetic_seed_records_checked": 0,
           "phylogenetic_strict_bridges": 0,
-          "status": "NO_SUPPORTED_ORTHOLOGY_PROVIDER_MATCH",
+          "status": "BRIDGED",
           "uniprot_annotation_candidates": 10,
           "uniprot_candidates": 10,
           "uniprot_species_gene_candidates": 0,
@@ -57,13 +57,13 @@
       "promotion_rule": "Require exact Paracentrotus lividus sequence identity/provenance plus a paralogue-aware orthology chain to human AQP3 from an accepted provider or an explicit phylogenetic dossier, followed by Open Targets validation. Genome presence, inherited Strongylocentrotus gene_name, BLAST similarity, antibody cross-reactivity, or AQP-family membership alone must fail closed.",
       "provider_status": {
         "Ensembl homology": "PARTIAL",
-        "Ensembl species": "PASS",
+        "Ensembl species": "FAIL: The read operation timed out",
         "Europe PMC annotations": "PASS",
         "NCBI Ortholog": "PARTIAL",
         "OMA orthology": "PARTIAL",
-        "Open Targets": "PARTIAL",
+        "Open Targets": "PASS",
         "OrthoDB v12": "PARTIAL",
-        "Peer-reviewed direct orthology": "PARTIAL",
+        "Peer-reviewed direct orthology": "PASS",
         "Peer-reviewed functional orthology": "PARTIAL",
         "Peer-reviewed phylogenetic orthology": "PARTIAL"
       },
@@ -73,5 +73,5 @@
       "strict_providers": []
     }
   ],
-  "time": "2027-01-01T12:38:28.875631+00:00"
+  "time": "2027-01-02T11:19:05.373991+00:00"
 }
